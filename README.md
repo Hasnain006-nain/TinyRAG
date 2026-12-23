@@ -40,7 +40,7 @@ in `experiments/`.
 | Hybrid (RRF) top-1 → SmolLM2 | GPU, quality only | 39.4% | +2.2 points; not significant after Holm correction (adjusted p = 0.106) |
 | Gold passage → SmolLM2 (oracle) | GPU, quality only | 43.8% | Retrieval accounts for about 6.6 points of loss |
 | MiniLM top-1 → extractive reader | GPU, quality only | **58.2%** | Reader is supervised on SQuAD-style training data; generator is zero-shot — a bounded deployment observation, not a general verdict |
-| MiniLM top-1 → Qwen2.5-1.5B-Instruct | GPU, quality only | **51.4%** | Second generator; headline difference vs SmolLM2 is unpaired |
+| MiniLM top-1 → Qwen2.5-1.5B-Instruct | GPU, quality only | **51.4%** | Second generator; paired +14.2 points vs SmolLM2 (95% CI 10.2 to 18.2; Holm-adjusted p = 6.7 × 10⁻¹¹) |
 
 Corpus scaling (VM CPU, retrieval only): growing the corpus from 447 to
 20,958 passages drops MiniLM Recall@1 from 80.2% to 55.6%, BM25 from 84.2%
@@ -166,7 +166,9 @@ reader, SQuAD, SciQ) from their original sources.
 - The SQuAD extractive comparison has a training asymmetry (supervised
   reader vs zero-shot generator, span-answer benchmark); the SciQ arm
   bounds it without removing span-answer favourability.
-- The Qwen-vs-SmolLM2 headline difference is unpaired.
+- The Qwen-vs-SmolLM2 comparison is paired on the same 500 questions,
+  but each generator used its native chat template, so template
+  differences are part of the measured contrast.
 - Error taxonomy is automatic pre-coding with AI second coding only — no
   human evaluation has been done.
 - Some absolute CPU costs come from a shared VM CPU, not the target laptop;
