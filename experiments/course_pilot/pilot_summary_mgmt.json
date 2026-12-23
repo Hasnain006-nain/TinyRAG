@@ -1,0 +1,54 @@
+{
+ "corpus": {
+  "slides_total": 46,
+  "corpus_slides": "2-45",
+  "n_slide_units": 44,
+  "n_chunks": 44,
+  "words": 1818,
+  "short_slides": [
+   16,
+   17
+  ],
+  "index_embed_s": 1.56
+ },
+ "retrieval": {
+  "dense": {
+   "R@1": 80.0,
+   "R@3": 90.0,
+   "R@5": 96.0,
+   "MRR": 0.854
+  },
+  "bm25": {
+   "R@1": 70.0,
+   "R@3": 92.0,
+   "R@5": 96.0,
+   "MRR": 0.812
+  },
+  "hybrid": {
+   "R@1": 78.0,
+   "R@3": 96.0,
+   "R@5": 96.0,
+   "MRR": 0.865
+  },
+  "slide_dense": {
+   "R@1": 80.0,
+   "R@3": 90.0,
+   "R@5": 96.0
+  }
+ },
+ "extractive": {
+  "em_pct": 34.0,
+  "f1": 0.5557,
+  "median_ms": 13.5
+ },
+ "q4_top1": {
+  "em_pct": 4.0,
+  "f1": 0.1559,
+  "median_ms": 6186.0
+ },
+ "q4_norag": {
+  "em_pct": 2.0,
+  "f1": 0.0721,
+  "median_ms": 4022.0
+ }
+}

@@ -1,0 +1,36 @@
+{
+  "hardware": "VM: AMD EPYC 9D25 shared vCPUs (4), 7.8GB RAM total; NOT i7-10610U laptop",
+  "threads": 4,
+  "n_questions": 100,
+  "n_chunks": 529,
+  "index_embed_s": 25.69,
+  "stages": {
+    "embed_query": {
+      "n": 100,
+      "median_ms": 2.29,
+      "p95_ms": 66.71,
+      "mean_ms": 8.74
+    },
+    "retrieve_dense": {
+      "n": 100,
+      "median_ms": 0.05,
+      "p95_ms": 0.07,
+      "mean_ms": 0.05
+    },
+    "retrieve_bm25": {
+      "n": 100,
+      "median_ms": 1.94,
+      "p95_ms": 3.36,
+      "mean_ms": 3.19
+    },
+    "prompt_build": {
+      "n": 100,
+      "median_ms": 0.01,
+      "p95_ms": 0.01,
+      "mean_ms": 0.01
+    }
+  },
+  "peak_rss_mb_sampled": 822.0,
+  "peak_rss_mb_ru_maxrss": 784.3,
+  "wall_s": 27.4
+}

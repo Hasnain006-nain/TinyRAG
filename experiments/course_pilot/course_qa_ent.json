@@ -1,0 +1,202 @@
+[
+ {
+  "qid": 1,
+  "question": "What is entrepreneurship in simple words?",
+  "gold_answer": "The process of starting new businesses",
+  "source_slide": 2,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 2,
+  "question": "How is an entrepreneur different from a small-business owner in ambition?",
+  "gold_answer": "Wants to change the world",
+  "source_slide": 2,
+  "type": "difference",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 3,
+  "question": "What example is given of seeing opportunity where others see risk?",
+  "gold_answer": "a bike-sharing app and fleet",
+  "source_slide": 2,
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 4,
+  "question": "What is a technopreneur?",
+  "gold_answer": "an entrepreneur that uses technology",
+  "source_slide": 2,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 5,
+  "question": "How many new US businesses were formed in 2021?",
+  "gold_answer": "5.4M",
+  "source_slide": 2,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 6,
+  "question": "What does creative destruction make entrepreneurial firms?",
+  "gold_answer": "agents of change",
+  "source_slide": 4,
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 7,
+  "question": "What share of new jobs since 1995 came from small businesses?",
+  "gold_answer": "63%",
+  "source_slide": 4,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 8,
+  "question": "What is social entrepreneurship?",
+  "gold_answer": "Business with an embedded social purpose",
+  "source_slide": 4,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 9,
+  "question": "What does microfinance in Bangladesh do?",
+  "gold_answer": "tiny loans help reduce rural poverty",
+  "source_slide": 4,
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 10,
+  "question": "Around what share of start-ups fail in year one?",
+  "gold_answer": "Around 20%",
+  "source_slide": 4,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 11,
+  "question": "What are the four steps of the entrepreneurial process?",
+  "gold_answer": "Explore the context, Identify opportunities, Start the venture, Manage the venture",
+  "source_slide": 5,
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 12,
+  "question": "What does exploring the context set?",
+  "gold_answer": "the rules of the game",
+  "source_slide": 5,
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 13,
+  "question": "What is an entrepreneurial mindset?",
+  "gold_answer": "an inclination to discover, evaluate, and take advantage of opportunities",
+  "source_slide": 6,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 14,
+  "question": "Name four entrepreneur skills from the slides.",
+  "gold_answer": "Vision, Passion, Creativity, Taking Risks",
+  "source_slide": 7,
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 15,
+  "question": "What is creativity?",
+  "gold_answer": "the ability to develop new ideas",
+  "source_slide": 9,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 16,
+  "question": "How is innovation different from creativity?",
+  "gold_answer": "the ability to apply creative solutions",
+  "source_slide": 9,
+  "type": "difference",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 17,
+  "question": "When finding opportunities, what should you look for?",
+  "gold_answer": "pain points",
+  "source_slide": 12,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 18,
+  "question": "What Zipcar example shows design thinking?",
+  "gold_answer": "a car as transport, not a possession",
+  "source_slide": 12,
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 19,
+  "question": "What are two financing options for a small business?",
+  "gold_answer": "own savings, credit cards",
+  "source_slide": 12,
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 20,
+  "question": "What should an entrepreneur identify before starting a business?",
+  "gold_answer": "a market opportunity",
+  "source_slide": 13,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 21,
+  "question": "What campus example of a customer need is given?",
+  "gold_answer": "Students need affordable meals near campus",
+  "source_slide": 13,
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 22,
+  "question": "What does assessing business feasibility check?",
+  "gold_answer": "whether the business idea can be implemented with the available resources, skills and funding",
+  "source_slide": 14,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 23,
+  "question": "What is SWOT analysis used to identify?",
+  "gold_answer": "internal strengths and weaknesses and external opportunities and threats",
+  "source_slide": 15,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 24,
+  "question": "How can a small bakery use its loyal customers, in the example?",
+  "gold_answer": "introduce online ordering",
+  "source_slide": 16,
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 25,
+  "question": "What are Porter's three competitive strategies?",
+  "gold_answer": "Cost Leadership Strategy, Differentiation Strategy, Focus Strategy",
+  "source_slide": 17,
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ }
+]

@@ -1,0 +1,402 @@
+[
+ {
+  "qid": 1,
+  "question": "What is a decision?",
+  "gold_answer": "a conclusion or resolution made after considering alternatives",
+  "source_slide": 4,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 2,
+  "question": "How many steps are in the decision-making process?",
+  "gold_answer": "eight steps",
+  "source_slide": 5,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 3,
+  "question": "What is the first step in decision making?",
+  "gold_answer": "Identifying a problem",
+  "source_slide": 5,
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 4,
+  "question": "What is a problem in decision making?",
+  "gold_answer": "an obstacle that makes it difficult to achieve a desired goal",
+  "source_slide": 6,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 5,
+  "question": "Every decision starts with a discrepancy between what?",
+  "gold_answer": "an existing and a desired condition",
+  "source_slide": 6,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 6,
+  "question": "What are decision criteria?",
+  "gold_answer": "factors that are important to resolving the problem",
+  "source_slide": 7,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 7,
+  "question": "Which criteria did Amanda use for standing desks?",
+  "gold_answer": "durability, height range, electronic controls, and customization",
+  "source_slide": 7,
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 8,
+  "question": "What weight was given to durability in the example?",
+  "gold_answer": "10",
+  "source_slide": 8,
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 9,
+  "question": "Why allocate weights to criteria?",
+  "gold_answer": "give them the correct priority in the decision",
+  "source_slide": 9,
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 10,
+  "question": "How many standing desk alternatives did Amanda identify?",
+  "gold_answer": "five standing desks",
+  "source_slide": 11,
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 11,
+  "question": "In step 5, what do you analyze alternatives with?",
+  "gold_answer": "the criteria established in step 2",
+  "source_slide": 12,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 12,
+  "question": "Which alternative should be selected in step 6?",
+  "gold_answer": "the alternative that generates the highest total",
+  "source_slide": 12,
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 13,
+  "question": "Which desk had the highest total score?",
+  "gold_answer": "VertDesk v3",
+  "source_slide": 13,
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 14,
+  "question": "What does implementing the alternative involve besides action?",
+  "gold_answer": "Convey the decision to those affected and get their commitment",
+  "source_slide": 14,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 15,
+  "question": "What does evaluating decision effectiveness check?",
+  "gold_answer": "whether the problem was resolved",
+  "source_slide": 15,
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 16,
+  "question": "What is rational decision making?",
+  "gold_answer": "choices that are logical and consistent and maximize value",
+  "source_slide": 18,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 17,
+  "question": "Rationality assumes the problem faced is what?",
+  "gold_answer": "clear and unambiguous",
+  "source_slide": 18,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 18,
+  "question": "Decisions are made in whose best interest under rationality?",
+  "gold_answer": "the best interest of the organization",
+  "source_slide": 18,
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 19,
+  "question": "What is intuitive decision making based on?",
+  "gold_answer": "experience, feelings, and accumulated judgment",
+  "source_slide": 19,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 20,
+  "question": "What are structured problems?",
+  "gold_answer": "straightforward, familiar, and easily defined problems",
+  "source_slide": 21,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 21,
+  "question": "What are programmed decisions?",
+  "gold_answer": "repetitive decisions that can be handled by a routine approach",
+  "source_slide": 21,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 22,
+  "question": "What is a procedure?",
+  "gold_answer": "a series of sequential steps used to respond to a well-structured problem",
+  "source_slide": 22,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 23,
+  "question": "What is a rule in programmed decisions?",
+  "gold_answer": "an explicit statement that tells managers what can or cannot be done",
+  "source_slide": 22,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 24,
+  "question": "What is a policy?",
+  "gold_answer": "a guideline for making decisions",
+  "source_slide": 22,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 25,
+  "question": "What are unstructured problems?",
+  "gold_answer": "problems that are new or unusual",
+  "source_slide": 23,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 26,
+  "question": "Nonprogrammed decisions involve what kind of solutions?",
+  "gold_answer": "custom-made solutions",
+  "source_slide": 23,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 27,
+  "question": "At which managerial level are nonprogrammed decisions made?",
+  "gold_answer": "Upper levels",
+  "source_slide": 24,
+  "type": "difference",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 28,
+  "question": "What information is available for programmed decisions?",
+  "gold_answer": "Readily available",
+  "source_slide": 24,
+  "type": "difference",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 29,
+  "question": "On what two dimensions do decision-making styles differ?",
+  "gold_answer": "way of thinking, tolerance for ambiguity",
+  "source_slide": 25,
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 30,
+  "question": "Name the four decision-making styles.",
+  "gold_answer": "directive, analytic, conceptual, and behavioral",
+  "source_slide": 25,
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 31,
+  "question": "What is the directive style?",
+  "gold_answer": "low tolerance for ambiguity and seek rationality",
+  "source_slide": 27,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 32,
+  "question": "How is analytic style different from directive?",
+  "gold_answer": "higher tolerance for ambiguity",
+  "source_slide": 27,
+  "type": "difference",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 33,
+  "question": "Conceptual decision makers are intuitive with what tolerance?",
+  "gold_answer": "high tolerance for ambiguity",
+  "source_slide": 27,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 34,
+  "question": "How many common decision-making biases are identified?",
+  "gold_answer": "12 common decision errors",
+  "source_slide": 28,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 35,
+  "question": "What is overconfidence bias?",
+  "gold_answer": "holding unrealistically positive views of oneself",
+  "source_slide": 29,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 36,
+  "question": "What is the anchoring effect?",
+  "gold_answer": "fixating on initial information",
+  "source_slide": 29,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 37,
+  "question": "What is confirmation bias?",
+  "gold_answer": "seeking out information that reaffirms past choices",
+  "source_slide": 30,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 38,
+  "question": "What is availability bias?",
+  "gold_answer": "focusing on the most recent events",
+  "source_slide": 31,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 39,
+  "question": "What is randomness bias?",
+  "gold_answer": "creating unfounded meaning out of random events",
+  "source_slide": 31,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 40,
+  "question": "Sunk costs errors forget that current actions cannot do what?",
+  "gold_answer": "cannot influence past events",
+  "source_slide": 32,
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 41,
+  "question": "What is hindsight bias?",
+  "gold_answer": "mistakenly believing that an event could have been predicted",
+  "source_slide": 32,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 42,
+  "question": "What is big data?",
+  "gold_answer": "the vast amount of quantifiable data",
+  "source_slide": 34,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 43,
+  "question": "Why is collecting data for its own sake a problem?",
+  "gold_answer": "wasted effort",
+  "source_slide": 34,
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 44,
+  "question": "What does AI use to solve complex problems?",
+  "gold_answer": "computing power",
+  "source_slide": 35,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 45,
+  "question": "What is machine learning?",
+  "gold_answer": "a method of data analysis that automates analytical model building",
+  "source_slide": 36,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 46,
+  "question": "Deep learning is a subset of what?",
+  "gold_answer": "machine learning",
+  "source_slide": 36,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 47,
+  "question": "What is analytics?",
+  "gold_answer": "the use of mathematics, statistics, predictive modeling, and machine learning",
+  "source_slide": 36,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 48,
+  "question": "Why not rely entirely on AI for unstructured decisions?",
+  "gold_answer": "not wise for companies to rely entirely on AI",
+  "source_slide": 37,
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 49,
+  "question": "What approach integrates human judgment and AI?",
+  "gold_answer": "Using AI to augment decisions",
+  "source_slide": 37,
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 50,
+  "question": "What is satisficing?",
+  "gold_answer": "accept solutions that are good enough",
+  "source_slide": 40,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ }
+]

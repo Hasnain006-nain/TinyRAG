@@ -1,0 +1,402 @@
+[
+ {
+  "qid": 1,
+  "question": "What should students be able to construct after this course?",
+  "gold_answer": "high-quality software: reliable",
+  "source_slide": 2,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 2,
+  "question": "Name three places software has a huge impact, from the slides.",
+  "gold_answer": "Space launch systems, Aircraft, Social media (Facebook)",
+  "source_slide": 3,
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 3,
+  "question": "What conclusion do the slides draw about where software is?",
+  "gold_answer": "software is almost everywhere",
+  "source_slide": 4,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 4,
+  "question": "What is one problem when final software does not match the customer?",
+  "gold_answer": "does not fulfill the needs of the customer",
+  "source_slide": 5,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 5,
+  "question": "Why can adding features later be a problem?",
+  "gold_answer": "Hard to extend and improve",
+  "source_slide": 5,
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 6,
+  "question": "What does bad quality software look like?",
+  "gold_answer": "frequent errors, hard to use",
+  "source_slide": 5,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 7,
+  "question": "According to Deming, what must you do before doing your best?",
+  "gold_answer": "you must know what to do",
+  "source_slide": 6,
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 8,
+  "question": "What does Einstein's quote say a wise person does?",
+  "gold_answer": "A wise person avoids it",
+  "source_slide": 6,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 9,
+  "question": "What is the IEEE definition of software engineering?",
+  "gold_answer": "The application of a systematic, disciplined, quantifiable approach to the development, operation, and maintenance of software",
+  "source_slide": 7,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 10,
+  "question": "Software should be delivered at what time?",
+  "gold_answer": "Delivered at the established date",
+  "source_slide": 7,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 11,
+  "question": "What does reliable software not do?",
+  "gold_answer": "Does not crash",
+  "source_slide": 7,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 12,
+  "question": "Complete software should have what kind of documentation?",
+  "gold_answer": "Good documentation",
+  "source_slide": 7,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 13,
+  "question": "Software engineering is concerned with what, from specification to maintenance?",
+  "gold_answer": "all aspects of software production",
+  "source_slide": 8,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 14,
+  "question": "What do engineers apply selectively?",
+  "gold_answer": "theories, methods and tools",
+  "source_slide": 8,
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 15,
+  "question": "Within what constraints must engineers work?",
+  "gold_answer": "organizational and financial constraints",
+  "source_slide": 8,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 16,
+  "question": "Besides development, what else counts as all aspects of production?",
+  "gold_answer": "software project management",
+  "source_slide": 8,
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 17,
+  "question": "What is generic software?",
+  "gold_answer": "Stand-alone systems sold on the open market",
+  "source_slide": 9,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 18,
+  "question": "Who is generic software sold to?",
+  "gold_answer": "governments, businesses and consumers",
+  "source_slide": 9,
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 19,
+  "question": "What is custom software?",
+  "gold_answer": "Commissioned by a particular customer",
+  "source_slide": 9,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 20,
+  "question": "Who can build custom software?",
+  "gold_answer": "an in-house team or an external company",
+  "source_slide": 9,
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 21,
+  "question": "Why were project-based methods a poor fit for products?",
+  "gold_answer": "Project-based and product-based development differ fundamentally",
+  "source_slide": 10,
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 22,
+  "question": "In project-based SE, who owns the requirements?",
+  "gold_answer": "requirements owned by an external client",
+  "source_slide": 11,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 23,
+  "question": "In project-based work, who designs and implements the system?",
+  "gold_answer": "a software company (the contractor)",
+  "source_slide": 11,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 24,
+  "question": "Who decides when a project-based system's lifetime ends?",
+  "gold_answer": "the customer pays for support and decides when it ends",
+  "source_slide": 11,
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 25,
+  "question": "What is the starting point of product software engineering?",
+  "gold_answer": "a business opportunity identified by individuals or a company",
+  "source_slide": 12,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 26,
+  "question": "Why is rapid delivery essential for products?",
+  "gold_answer": "to capture the market",
+  "source_slide": 12,
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 27,
+  "question": "What do products in a product line share?",
+  "gold_answer": "a common core",
+  "source_slide": 13,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 28,
+  "question": "What is a platform, with the example given?",
+  "gold_answer": "Functionality on which new applications are built",
+  "source_slide": 13,
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 29,
+  "question": "Where do stand-alone products run?",
+  "gold_answer": "entirely on the customer's computer",
+  "source_slide": 14,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 30,
+  "question": "In service-based software, where are functionality and user data?",
+  "gold_answer": "Product functionality, User data",
+  "source_slide": 14,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 31,
+  "question": "Name three kinds of development with no external customer.",
+  "gold_answer": "Student projects, Research software, Internal tools",
+  "source_slide": 15,
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 32,
+  "question": "What three questions should a product vision answer?",
+  "gold_answer": "What, Who, Why",
+  "source_slide": 16,
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 33,
+  "question": "In Moore's template, what comes after FOR?",
+  "gold_answer": "(target customer)",
+  "source_slide": 17,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 34,
+  "question": "Who is iLearn for?",
+  "gold_answer": "teachers and educators",
+  "source_slide": 18,
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 35,
+  "question": "What does iLearn let teachers do?",
+  "gold_answer": "easily configure the resources used by their classes and students",
+  "source_slide": 18,
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 36,
+  "question": "Unlike Moodle, what does iLearn focus on?",
+  "gold_answer": "the learning process rather than administration",
+  "source_slide": 18,
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 37,
+  "question": "What can domain experience show developers?",
+  "gold_answer": "the software support people need",
+  "source_slide": 19,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 38,
+  "question": "Why talk to prospective customers for a product vision?",
+  "gold_answer": "reveal the problems and constraints that limit buying new software",
+  "source_slide": 19,
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 39,
+  "question": "What should you build before committing to a product?",
+  "gold_answer": "Build a prototype as an experiment",
+  "source_slide": 19,
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 40,
+  "question": "What are product managers responsible for overall?",
+  "gold_answer": "planning, development and marketing",
+  "source_slide": 20,
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 41,
+  "question": "Why must engineers care about the passage of time?",
+  "gold_answer": "eventual need for change",
+  "source_slide": 21,
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 42,
+  "question": "Why can software systems become expensive to change?",
+  "gold_answer": "extremely complex, difficult to understand and expensive to change",
+  "source_slide": 22,
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 43,
+  "question": "Professional software is intended for use by whom?",
+  "gold_answer": "someone other than its developer",
+  "source_slide": 23,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 44,
+  "question": "What four attributes make good software?",
+  "gold_answer": "Maintainability, Dependability and security, Efficiency, Acceptability",
+  "source_slide": 24,
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 45,
+  "question": "Why is maintainability critical?",
+  "gold_answer": "change is inevitable in a changing business environment",
+  "source_slide": 24,
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 46,
+  "question": "What must efficiency avoid wasting?",
+  "gold_answer": "memory and processor cycles",
+  "source_slide": 24,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 47,
+  "question": "Why is software engineering cheaper in the long run?",
+  "gold_answer": "Most costs come from changing software after it goes into use",
+  "source_slide": 25,
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 48,
+  "question": "What are the four fundamental software process activities?",
+  "gold_answer": "Software specification, Software development, Software validation, Software evolution",
+  "source_slide": 25,
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 49,
+  "question": "What does systems engineering include besides software?",
+  "gold_answer": "hardware, policy and process design, and deployment",
+  "source_slide": 26,
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 50,
+  "question": "Name the four ethics areas listed.",
+  "gold_answer": "Confidentiality, Competence, Intellectual property rights, Computer misuse",
+  "source_slide": 29,
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ }
+]

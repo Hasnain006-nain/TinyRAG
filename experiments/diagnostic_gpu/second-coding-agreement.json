@@ -1,0 +1,21 @@
+{
+  "n": 100,
+  "agreement_pct": 85,
+  "cohens_kappa": 0.7949,
+  "second_counts": {
+    "retrieval_miss_top1_hit_top5": 22,
+    "answer_in_context_wrong_extraction": 25,
+    "partial_or_verbose_overlap": 41,
+    "numeric_or_date_format": 5,
+    "retrieval_miss_top5": 7
+  },
+  "auto_counts": {
+    "retrieval_miss_top1_hit_top5": 23,
+    "answer_in_context_wrong_extraction": 26,
+    "partial_or_verbose_overlap": 35,
+    "numeric_or_date_format": 9,
+    "retrieval_miss_top5": 7
+  },
+  "coder": "Muse (AI), independent second coding blinded to auto_bucket",
+  "human_coding": false
+}

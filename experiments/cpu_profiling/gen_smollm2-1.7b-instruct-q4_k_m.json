@@ -1,0 +1,18 @@
+{
+  "gguf": "smollm2-1.7b-instruct-q4_k_m.gguf",
+  "gguf_mb": 1055.6,
+  "hardware": "VM AMD EPYC 9D25 shared vCPUs x4; NOT i7-10610U laptop",
+  "n": 50,
+  "threads": 4,
+  "load_s": 1.43,
+  "generate": {
+    "n": 50,
+    "median_ms": 6555.25,
+    "p95_ms": 9803.85,
+    "mean_ms": 6762.53
+  },
+  "mean_completion_tokens": 7.0,
+  "em_subset_pct": 32.0,
+  "peak_rss_mb_sampled": 2248.9,
+  "peak_rss_mb_ru_maxrss": 2144.5
+}

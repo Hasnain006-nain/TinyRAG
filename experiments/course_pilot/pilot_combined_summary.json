@@ -1,0 +1,254 @@
+{
+ "per_course": {
+  "OS": {
+   "corpus": {
+    "slides_total": 50,
+    "corpus_slides": "3-49",
+    "n_slide_units": 47,
+    "n_chunks": 47,
+    "words": 2203,
+    "short_slides": [
+     3,
+     5,
+     7,
+     8,
+     9,
+     10,
+     21,
+     28,
+     30,
+     42
+    ],
+    "index_embed_s": 3.6
+   },
+   "retrieval": {
+    "dense": {
+     "R@1": 68.0,
+     "R@3": 82.0,
+     "R@5": 92.0,
+     "MRR": 0.779
+    },
+    "bm25": {
+     "R@1": 68.0,
+     "R@3": 86.0,
+     "R@5": 94.0,
+     "MRR": 0.775
+    },
+    "hybrid": {
+     "R@1": 74.0,
+     "R@3": 96.0,
+     "R@5": 100.0,
+     "MRR": 0.841
+    },
+    "slide_dense": {
+     "R@1": 68.0,
+     "R@3": 82.0,
+     "R@5": 92.0
+    }
+   },
+   "extractive": {
+    "em_pct": 24.0,
+    "f1": 0.5107,
+    "median_ms": 15.4
+   },
+   "q4_top1": {
+    "em_pct": 12.0,
+    "f1": 0.3365,
+    "median_ms": 6815.0
+   },
+   "q4_norag": {
+    "em_pct": 2.0,
+    "f1": 0.1256,
+    "median_ms": 4393.0
+   }
+  },
+  "SE": {
+   "corpus": {
+    "slides_total": 31,
+    "corpus_slides": "2-29",
+    "n_slide_units": 28,
+    "n_chunks": 28,
+    "words": 1772,
+    "short_slides": [],
+    "index_embed_s": 1.74
+   },
+   "retrieval": {
+    "dense": {
+     "R@1": 76.0,
+     "R@3": 92.0,
+     "R@5": 96.0,
+     "MRR": 0.844
+    },
+    "bm25": {
+     "R@1": 78.0,
+     "R@3": 96.0,
+     "R@5": 100.0,
+     "MRR": 0.873
+    },
+    "hybrid": {
+     "R@1": 88.0,
+     "R@3": 100.0,
+     "R@5": 100.0,
+     "MRR": 0.93
+    },
+    "slide_dense": {
+     "R@1": 76.0,
+     "R@3": 92.0,
+     "R@5": 96.0
+    }
+   },
+   "extractive": {
+    "em_pct": 22.0,
+    "f1": 0.4832,
+    "median_ms": 58.5
+   },
+   "q4_top1": {
+    "em_pct": 6.0,
+    "f1": 0.2244,
+    "median_ms": 7350.0
+   },
+   "q4_norag": {
+    "em_pct": 0.0,
+    "f1": 0.1073,
+    "median_ms": 4218.0
+   }
+  },
+  "ENT": {
+   "corpus": {
+    "slides_total": 20,
+    "corpus_slides": "2-19",
+    "n_slide_units": 18,
+    "n_chunks": 18,
+    "words": 1079,
+    "short_slides": [
+     8,
+     10,
+     11
+    ],
+    "index_embed_s": 0.92
+   },
+   "retrieval": {
+    "dense": {
+     "R@1": 72.0,
+     "R@3": 88.0,
+     "R@5": 100.0,
+     "MRR": 0.83
+    },
+    "bm25": {
+     "R@1": 80.0,
+     "R@3": 100.0,
+     "R@5": 100.0,
+     "MRR": 0.88
+    },
+    "hybrid": {
+     "R@1": 92.0,
+     "R@3": 100.0,
+     "R@5": 100.0,
+     "MRR": 0.953
+    },
+    "slide_dense": {
+     "R@1": 72.0,
+     "R@3": 88.0,
+     "R@5": 100.0
+    }
+   },
+   "extractive": {
+    "em_pct": 40.0,
+    "f1": 0.5462,
+    "median_ms": 84.0
+   },
+   "q4_top1": {
+    "em_pct": 8.0,
+    "f1": 0.307,
+    "median_ms": 7483.0
+   },
+   "q4_norag": {
+    "em_pct": 0.0,
+    "f1": 0.0662,
+    "median_ms": 4019.0
+   }
+  },
+  "MGMT": {
+   "corpus": {
+    "slides_total": 46,
+    "corpus_slides": "2-45",
+    "n_slide_units": 44,
+    "n_chunks": 44,
+    "words": 1818,
+    "short_slides": [
+     16,
+     17
+    ],
+    "index_embed_s": 1.56
+   },
+   "retrieval": {
+    "dense": {
+     "R@1": 80.0,
+     "R@3": 90.0,
+     "R@5": 96.0,
+     "MRR": 0.854
+    },
+    "bm25": {
+     "R@1": 70.0,
+     "R@3": 92.0,
+     "R@5": 96.0,
+     "MRR": 0.812
+    },
+    "hybrid": {
+     "R@1": 78.0,
+     "R@3": 96.0,
+     "R@5": 96.0,
+     "MRR": 0.865
+    },
+    "slide_dense": {
+     "R@1": 80.0,
+     "R@3": 90.0,
+     "R@5": 96.0
+    }
+   },
+   "extractive": {
+    "em_pct": 34.0,
+    "f1": 0.5557,
+    "median_ms": 13.5
+   },
+   "q4_top1": {
+    "em_pct": 4.0,
+    "f1": 0.1559,
+    "median_ms": 6186.0
+   },
+   "q4_norag": {
+    "em_pct": 2.0,
+    "f1": 0.0721,
+    "median_ms": 4022.0
+   }
+  }
+ },
+ "combined": {
+  "n": 175,
+  "dense_r1": 74.3,
+  "dense_r3": 88.0,
+  "dense_r5": 95.4,
+  "bm25_r1": 73.1,
+  "bm25_r3": 92.6,
+  "bm25_r5": 97.1,
+  "hybrid_r1": 81.7,
+  "hybrid_r3": 97.7,
+  "hybrid_r5": 98.9,
+  "extractive_em": 28.6,
+  "extractive_f1": 0.5208,
+  "q4_em": 7.4,
+  "q4_f1": 0.2486,
+  "norag_em": 1.1,
+  "norag_f1": 0.0966,
+  "f1_ge_05": {
+   "extractive": 53.7,
+   "q4": 22.9,
+   "norag": 4.6
+  }
+ },
+ "labels": {
+  "questions": "authored by Muse (AI) from slides, not students/instructor",
+  "generator": "SmolLM2 Q4_K_M GGUF, VM CPU, greedy, verbatim prompt; not i7/FP32",
+  "extractive": "deepset ONNX best span <=30 tokens, VM CPU"
+ }
+}

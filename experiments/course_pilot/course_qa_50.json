@@ -1,0 +1,402 @@
+[
+ {
+  "qid": 1,
+  "question": "In simple words, what is a program before it runs?",
+  "gold_answer": "a static collection of code and data stored on disk",
+  "source_slide": 6,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 2,
+  "question": "Where is a program usually stored?",
+  "gold_answer": "on disk, usually as an executable file",
+  "source_slide": 6,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 3,
+  "question": "Who writes the instructions that make up a program?",
+  "gold_answer": "a developer",
+  "source_slide": 6,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 4,
+  "question": "When does a program start doing something?",
+  "gold_answer": "until it is loaded into memory",
+  "source_slide": 6,
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 5,
+  "question": "What do we call a program that is actually being executed?",
+  "gold_answer": "an independent program or task being executed",
+  "source_slide": 11,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 6,
+  "question": "What three things does a process consist of?",
+  "gold_answer": "the program's code, its data, and the various system resources",
+  "source_slide": 11,
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 7,
+  "question": "Why can two processes run at the same time without disturbing each other?",
+  "gold_answer": "Each process has its own memory space and runs independently",
+  "source_slide": 11,
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 8,
+  "question": "Who gives CPU time and resources to processes?",
+  "gold_answer": "the operating system",
+  "source_slide": 12,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 9,
+  "question": "How do processes talk to each other?",
+  "gold_answer": "inter-process communication mechanisms",
+  "source_slide": 12,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 10,
+  "question": "What four things can happen to a process during its life?",
+  "gold_answer": "created, terminated, paused, and resumed",
+  "source_slide": 12,
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 11,
+  "question": "In Microsoft Word, what becomes a separate process?",
+  "gold_answer": "Each document you open",
+  "source_slide": 13,
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 12,
+  "question": "Why does one Chrome tab crashing not close the other tabs?",
+  "gold_answer": "the isolation and independence of processes",
+  "source_slide": 14,
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 13,
+  "question": "In VLC, what is loaded into a separate process?",
+  "gold_answer": "The video or audio file",
+  "source_slide": 15,
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 14,
+  "question": "What are the four main sections of a process in memory?",
+  "gold_answer": "Text, Data, Heap, Stack",
+  "source_slide": 16,
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 15,
+  "question": "Which section holds the instructions the CPU will execute?",
+  "gold_answer": "The text section",
+  "source_slide": 17,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 16,
+  "question": "Why is the text section usually read-only?",
+  "gold_answer": "to prevent accidental modification of the program's code",
+  "source_slide": 17,
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 17,
+  "question": "In a word processor, what kind of code sits in the text section?",
+  "gold_answer": "opening, saving, and formatting documents",
+  "source_slide": 17,
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 18,
+  "question": "Which variables live in the data section?",
+  "gold_answer": "global and static variables",
+  "source_slide": 18,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 19,
+  "question": "In a game, what might the data section store?",
+  "gold_answer": "the player's score, game settings, and the state of the game world",
+  "source_slide": 18,
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 20,
+  "question": "Which memory area grows and shrinks while the program runs?",
+  "gold_answer": "The heap",
+  "source_slide": 19,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 21,
+  "question": "In a web browser, what is the heap used for?",
+  "gold_answer": "rendering web pages, images, and other content",
+  "source_slide": 19,
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 22,
+  "question": "What does the stack manage?",
+  "gold_answer": "function calls and local variables",
+  "source_slide": 20,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 23,
+  "question": "In what order does the stack give things back?",
+  "gold_answer": "Last-In-First-Out (LIFO)",
+  "source_slide": 20,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 24,
+  "question": "What is created when a function is called?",
+  "gold_answer": "a new stack frame",
+  "source_slide": 20,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 25,
+  "question": "What happens to the stack frame when a function exits?",
+  "gold_answer": "the stack frame is removed",
+  "source_slide": 20,
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 26,
+  "question": "What are the five process states in this topic?",
+  "gold_answer": "New, Ready, Running, Waiting, Terminated",
+  "source_slide": 22,
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 27,
+  "question": "In the New state, has the process started executing instructions?",
+  "gold_answer": "it hasn't started executing any instructions yet",
+  "source_slide": 23,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 28,
+  "question": "What is a Ready process waiting for?",
+  "gold_answer": "waiting to use the CPU",
+  "source_slide": 24,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 29,
+  "question": "Where does the OS keep processes that are ready to run?",
+  "gold_answer": "a ready queue",
+  "source_slide": 24,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 30,
+  "question": "How many processes can run on one CPU core at the same time?",
+  "gold_answer": "only one process can be in the running state on a CPU core",
+  "source_slide": 25,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 31,
+  "question": "Give an example of why a process enters the Waiting state.",
+  "gold_answer": "needs to read data from a disk",
+  "source_slide": 26,
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 32,
+  "question": "After the event it was waiting for happens, which state does a process return to?",
+  "gold_answer": "the ready state",
+  "source_slide": 26,
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 33,
+  "question": "What happens to a process's resources when it terminates?",
+  "gold_answer": "All resources associated with it are released",
+  "source_slide": 27,
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 34,
+  "question": "Why does a terminated process stay around briefly?",
+  "gold_answer": "for cleanup before it is completely removed",
+  "source_slide": 27,
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 35,
+  "question": "What is a suspended process and where is it stored?",
+  "gold_answer": "temporarily paused and stored in secondary memory",
+  "source_slide": 29,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 36,
+  "question": "What is the PCB in simple words?",
+  "gold_answer": "a data structure that is used to store the information of a process",
+  "source_slide": 31,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 37,
+  "question": "Name two things stored in a PCB.",
+  "gold_answer": "program counter, registers",
+  "source_slide": 32,
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 38,
+  "question": "When you give a print command, what does the OS create for that job?",
+  "gold_answer": "a PCB is created for that process",
+  "source_slide": 34,
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 39,
+  "question": "What makes each Process ID special?",
+  "gold_answer": "a unique identifier assigned to each process",
+  "source_slide": 35,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 40,
+  "question": "What does the Program Counter store?",
+  "gold_answer": "the address of the next instruction to be executed",
+  "source_slide": 35,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 41,
+  "question": "Why must CPU register values be saved during a context switch?",
+  "gold_answer": "to maintain the process's state",
+  "source_slide": 36,
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 42,
+  "question": "What scheduling details does the PCB keep?",
+  "gold_answer": "the process's priority, scheduling state, and time quantum",
+  "source_slide": 36,
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 43,
+  "question": "How does memory information in the PCB protect processes?",
+  "gold_answer": "prevent processes from accessing each other's memory",
+  "source_slide": 37,
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 44,
+  "question": "What resource usage does accounting information track?",
+  "gold_answer": "CPU time, clock time, and the number of I/O operations",
+  "source_slide": 37,
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 45,
+  "question": "What does I/O status information in the PCB maintain?",
+  "gold_answer": "the status of open files, devices, and any pending I/O requests",
+  "source_slide": 38,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 46,
+  "question": "What is process scheduling about?",
+  "gold_answer": "the management of multiple processes competing for CPU time",
+  "source_slide": 43,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 47,
+  "question": "What is the main goal of process scheduling?",
+  "gold_answer": "maximize CPU utilization while minimizing response time",
+  "source_slide": 44,
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 48,
+  "question": "Name the five scheduling policies in the slides.",
+  "gold_answer": "First-Come, First-Served (FCFS), Shortest Job Next (SJN), Round Robin, Priority-based, Multilevel Feedback Queues (MLFQ)",
+  "source_slide": 45,
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 49,
+  "question": "How does Round Robin share the CPU?",
+  "gold_answer": "each process is allocated a fixed time quantum (time slice)",
+  "source_slide": 46,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ },
+ {
+  "qid": 50,
+  "question": "In MLFQ, where do processes start and where do they move?",
+  "gold_answer": "Processes start in the highest-priority queue and move to lower-priority queues",
+  "source_slide": 47,
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor"
+ }
+]
