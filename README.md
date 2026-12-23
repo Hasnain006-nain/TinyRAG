@@ -231,6 +231,10 @@ TinyRAG/
 │   ├── 22_make_figures.py           # Publication figure generation (600 DPI)
 │   ├── 23_make_paper_tables.py      # Camera-ready paper table export
 │   └── 24_system_profile.py         # Hardware telemetry and memory logging
+├── experiments/                     # Dec 2026 diagnostics (hardware-labelled)
+│   ├── diagnostic_gpu/              # Oracle/noise/BM25 controls (T4 GPU, quality only)
+│   ├── experiment2_gpu/             # Top-k, hybrid RRF, extractive reader (T4 GPU)
+│   └── corpus_scaling_cpu/          # 447 -> 20,958 passages (VM CPU)
 ├── requirements.txt                 # Pinned dependencies
 ├── LICENSE                          # MIT License
 └── README.md                        # Project documentation
@@ -290,6 +294,37 @@ python scripts/24_system_profile.py
 ```
 
 ---
+
+---
+
+## 🧪 December 2026 Diagnostic Update
+
+The original CPU results above are unchanged. A follow-up diagnostic
+programme (23 Dec 2026) asked *which components earn their cost*, using
+oracle/noise controls, a lexical baseline, top-k and hybrid variants, an
+extractive reader, and corpus scaling. **Hardware is labelled per folder
+and never mixed:**
+
+| Folder | What it contains | Hardware |
+|---|---|---|
+| [`experiments/diagnostic_gpu/`](experiments/diagnostic_gpu/) | Gold-passage oracle (EM 43.8%), random-passage floor (3.2%), BM25 end-to-end (39.0%, n.s. vs MiniLM), hit/miss decomposition (45.1% vs 5.1%), failure taxonomy | Colab Tesla T4 **GPU**, quality only |
+| [`experiments/experiment2_gpu/`](experiments/experiment2_gpu/) | Top-3/top-5 context, hybrid BM25+MiniLM RRF (Recall@1 87.8%, EM 39.4%), extractive reader (EM 58.2%) | Colab Tesla T4 **GPU**, quality only |
+| [`experiments/corpus_scaling_cpu/`](experiments/corpus_scaling_cpu/) | Retrieval at 447 → 20,958 passages: MiniLM R@1 80.2% → 55.6%, BM25 84.2% → 70.0%, hybrid most robust | Cloud **VM CPU** (not the laptop) |
+| [`paper/`](paper/) | Revised manuscript draft, verified 2021–2026 reference list, justification brief, journal shortlist | — |
+
+Headline findings: retrieval misses cost only ~6.6 EM points while ~56
+points are a small-generator extraction ceiling; BM25 and dense retrieval
+are statistically equivalent end-to-end with complementary errors, so the
+hybrid is the robust default; passing more chunks to this generator does
+not help (top-5 is worse than top-1). The extractive reader is
+**supervised** (fine-tuned on SQuAD v2 train) versus the zero-shot
+generator — that asymmetry is stated wherever the comparison appears.
+GPU timings in these folders are named `*_seconds_gpu` and are **not**
+CPU latency; CPU latency/memory claims rest only on the original laptop
+run above. Model revisions for the reruns are pinned in each folder's
+`run_metadata.json`. New publication figures (600 DPI, with editable
+draw.io sources) are `figures/Figure1_TinyRAG_Architecture_v7.png` and
+`figures/Figure{2..5}_*_v3.png`.
 
 ## 📖 Citation
 

@@ -1,0 +1,56 @@
+{
+  "config": {
+    "chunk_overlap": 128,
+    "chunk_size": 1024,
+    "conditions": [
+      "minilm_top1",
+      "bm25_top1",
+      "gold_passage",
+      "random_passage",
+      "no_rag"
+    ],
+    "decoding": "greedy, num_beams=1",
+    "eval_size": 500,
+    "generator": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "generator_dtype": "float32",
+    "limit": null,
+    "max_new_tokens": 32,
+    "retriever": "sentence-transformers/all-MiniLM-L6-v2",
+    "seed": 42,
+    "top_k_to_generator": 1
+  },
+  "created_utc": "2026-12-22T18:08:54.031639+00:00",
+  "cuda": "13.0",
+  "device": "cuda",
+  "gpu_name": "Tesla T4",
+  "hardware": "GPU (Colab T4) for generation; timings labelled _gpu, not CPU latency/memory",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "python": "3.13.18",
+  "retrieval": {
+    "bm25_1024": {
+      "mean_first_gold_rank": 2.578,
+      "mrr": 0.8961859673399214,
+      "recall_at_1": 0.842,
+      "recall_at_10": 0.974,
+      "recall_at_5": 0.956
+    },
+    "minilm_1024": {
+      "mean_first_gold_rank": 2.482,
+      "mrr": 0.8695692829865271,
+      "recall_at_1": 0.802,
+      "recall_at_10": 0.972,
+      "recall_at_5": 0.952
+    }
+  },
+  "revisions": {
+    "generator": "31b70e2e869a7173562077fd711b654946d38674",
+    "retriever": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+  },
+  "sample_check": {
+    "chunks_1024": 529,
+    "contexts": 447,
+    "questions": 500
+  },
+  "torch": "2.14.1+cu130"
+}

@@ -1,0 +1,71 @@
+{
+  "config": {
+    "baseline_csv_arg": null,
+    "chunk_overlap": 128,
+    "chunk_size": 1024,
+    "conditions": [
+      "minilm_top3",
+      "minilm_top5",
+      "hybrid_rrf_top1",
+      "extractive_reader",
+      "extractive_gold"
+    ],
+    "decoding": "greedy, num_beams=1",
+    "eval_size": 500,
+    "extractive_reader": "deepset/minilm-uncased-squad2",
+    "generator": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "generator_dtype": "float32",
+    "limit": null,
+    "max_new_tokens": 32,
+    "passage_separator": "[Passage i] headers, blank-line separated",
+    "reader_note": "Fine-tuned on SQuAD v2 train (supervised reader); best non-empty span <=30 tokens always returned",
+    "retriever": "sentence-transformers/all-MiniLM-L6-v2",
+    "rrf_k": 60,
+    "seed": 42
+  },
+  "created_utc": "2026-12-22T19:18:07.583008+00:00",
+  "cuda": "13.0",
+  "device": "cuda",
+  "gpu_name": "Tesla T4",
+  "hardware": "GPU (Colab T4) for inference; timings labelled _gpu, not CPU latency/memory",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "python": "3.13.18",
+  "retrieval": {
+    "bm25_1024": {
+      "mean_first_gold_rank": 2.578,
+      "mrr": 0.8961859673399214,
+      "recall_at_1": 0.842,
+      "recall_at_10": 0.974,
+      "recall_at_3": 0.94,
+      "recall_at_5": 0.956
+    },
+    "hybrid_rrf_k60_1024": {
+      "mean_first_gold_rank": 1.494,
+      "mrr": 0.920596292498924,
+      "recall_at_1": 0.878,
+      "recall_at_10": 0.988,
+      "recall_at_3": 0.954,
+      "recall_at_5": 0.974
+    },
+    "minilm_1024": {
+      "mean_first_gold_rank": 2.482,
+      "mrr": 0.8695692829865271,
+      "recall_at_1": 0.802,
+      "recall_at_10": 0.972,
+      "recall_at_3": 0.932,
+      "recall_at_5": 0.952
+    }
+  },
+  "revisions": {
+    "extractive_reader": "934656cdda79824eabf503ed56e15c01ddbdbe3f",
+    "generator": "31b70e2e869a7173562077fd711b654946d38674",
+    "retriever": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+  },
+  "sample_check": {
+    "chunks_1024": 529,
+    "contexts": 447,
+    "questions": 500
+  },
+  "torch": "2.14.1+cu130"
+}
