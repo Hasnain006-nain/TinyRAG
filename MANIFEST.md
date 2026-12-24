@@ -1,4 +1,12 @@
-# MANIFEST — TinyRAG GitHub update package (staged locally, NOT pushed)
+# MANIFEST — TinyRAG GitHub update package
+
+> **2026-12-25: manuscript removed from the repository at the author's
+> instruction.** The whole remote `paper/` folder was deleted from
+> `main` and the manuscript must NOT be re-staged or re-pushed here.
+> The master manuscript lives outside this staging folder. This
+> staging folder intentionally contains no `paper/` directory.
+> Historical mentions below are records of earlier staging rounds only.
+
 
 Prepared 2026-12-23 (Asia/Kuala_Lumpur) on Muse's own PC. Nothing was pushed.
 Staging folder mirrors the repository layout of `Hasnain006-nain/TinyRAG`;

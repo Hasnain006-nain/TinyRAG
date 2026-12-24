@@ -12,7 +12,6 @@
 ![No GPU required](https://img.shields.io/badge/GPU-not%20required-brightgreen.svg)
 ![Status](https://img.shields.io/badge/Paper-manuscript%20in%20preparation-orange.svg)
 
-[📄 Read the paper](paper/paper-final.md) ·
 [🧪 Experiments](#-experiments) ·
 [📊 Results](#-results) ·
 [🌳 Repository tree](#-repository-tree) ·
@@ -183,7 +182,6 @@ every caveat attached to its number.
 | [`experiments/course_pilot/`](experiments/course_pilot/) | Does the ordering hold on real course slides? (175 questions) | VM CPU |
 | [`experiments/course_nonextractive/`](experiments/course_nonextractive/) | What if answers can't be copied? Multi-span baseline + blind human eval | VM CPU |
 | [`figures/`](figures/) | Journal figure sources (`.drawio`) + generation script | — |
-| [`paper/`](paper/) | 📄 The manuscript — every claim, bound and caveat | — |
 
 ## 🌳 Repository tree
 
@@ -191,8 +189,6 @@ every caveat attached to its number.
 TinyRAG/
 ├── 📄 README.md                  ← you are here
 ├── 📄 MANIFEST.md                ← file-by-file inventory
-├── 📚 paper/
-│   └── paper-final.md            ← the manuscript (start here for claims)
 ├── 🧪 experiments/
 │   ├── diagnostic_gpu/           ← SQuAD diagnostics + error second-coding
 │   ├── experiment3_gpu/          ← SciQ replication + Qwen arm
@@ -221,8 +217,10 @@ git clone https://github.com/Hasnain006-nain/TinyRAG.git
 cd TinyRAG
 ```
 
-1. **Read first:** [`paper/paper-final.md`](paper/paper-final.md) — setup,
-   seeds, statistics and bounds for every number above.
+1. **Start with the results above**, then inspect the experiment folders —
+   each ships its summary, seeds, statistics and bounds next to the
+   script that produced them. The manuscript itself is not included in
+   this repository.
 2. **Inspect results without running anything:** each `experiments/*/`
    folder ships its summary/result JSON and CSV files next to the script
    that produced them, with hardware and caveats stated in its README or
@@ -277,18 +275,20 @@ included; third-party models/datasets remain under their own licences.
 
 ## 📝 Paper status & AI-use disclosure
 
-The manuscript in [`paper/paper-final.md`](paper/paper-final.md) —
-*"When Is Generation Worth Its Cost? A Component Study of
-Retrieval-Augmented Question Answering for a CPU-Only Laptop"* — is a
-**manuscript in preparation**. It has not been published; no venue
-acceptance is claimed anywhere in this repository.
+The accompanying manuscript — *"When Is Generation Worth Its Cost? A
+Component Study of Retrieval-Augmented Question Answering for a
+CPU-Only Laptop"* — is a **manuscript in preparation** and is **not
+included in this repository**. It will be shared after publication, or
+on request. It has not been published; no venue acceptance is claimed
+anywhere in this repository. This repository contains the experiments,
+results and figure sources behind it.
 
 Generative AI tools assisted with literature organisation, experiment
 scripting, figure preparation and draft editing, performed the labelled
 AI second coding / judging, and drafted the course-pilot questions
 (author-reviewed against the slides before reruns). All experiments were
 run as described and numbers checked against the underlying outputs.
-Full disclosure: see the paper.
+Full disclosure will accompany the manuscript.
 
 ## 📚 Citation
 
