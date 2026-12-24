@@ -1,0 +1,94 @@
+{
+ "corpus": {
+  "slides_total": 20,
+  "corpus_slides": "2-19",
+  "n_slide_units": 18,
+  "n_chunks": 18,
+  "words": 1079,
+  "short_slides": [
+   8,
+   10,
+   11
+  ],
+  "index_embed_s": 1.39
+ },
+ "n": 25,
+ "n_strict_answerable": 24,
+ "strict_impossible_qids": [
+  161
+ ],
+ "dense": {
+  "R@1": 68.0,
+  "R@3": 84.0,
+  "R@5": 96.0,
+  "MRR_strict_answerable_only": 0.823
+ },
+ "dense_src_slide": {
+  "R@1": 72.0,
+  "R@3": 88.0,
+  "R@5": 100.0
+ },
+ "dense_strict_answerable_only": {
+  "R@1": 70.8,
+  "R@3": 87.5,
+  "R@5": 100.0
+ },
+ "bm25": {
+  "R@1": 76.0,
+  "R@3": 96.0,
+  "R@5": 96.0,
+  "MRR_strict_answerable_only": 0.875
+ },
+ "bm25_src_slide": {
+  "R@1": 80.0,
+  "R@3": 100.0,
+  "R@5": 100.0
+ },
+ "bm25_strict_answerable_only": {
+  "R@1": 79.2,
+  "R@3": 100.0,
+  "R@5": 100.0
+ },
+ "hybrid": {
+  "R@1": 88.0,
+  "R@3": 96.0,
+  "R@5": 96.0,
+  "MRR_strict_answerable_only": 0.951
+ },
+ "hybrid_src_slide": {
+  "R@1": 92.0,
+  "R@3": 100.0,
+  "R@5": 100.0
+ },
+ "hybrid_strict_answerable_only": {
+  "R@1": 91.7,
+  "R@3": 100.0,
+  "R@5": 100.0
+ },
+ "extractive": {
+  "em_pct": 40.0,
+  "f1": 0.5462,
+  "em_full_pct": 40.0,
+  "f1_full": 0.5462,
+  "median_ms": 112.5
+ },
+ "q4_top1": {
+  "em_pct": 8.0,
+  "f1": 0.307,
+  "em_full_pct": 8.0,
+  "f1_full": 0.307,
+  "median_ms": null
+ },
+ "q4_norag": {
+  "em_pct": 0.0,
+  "f1": 0.0662,
+  "em_full_pct": 0.0,
+  "f1_full": 0.072,
+  "median_ms": null
+ },
+ "f1_ge_05": {
+  "extractive": 52.0,
+  "q4": 36.0,
+  "norag": 4.0
+ }
+}

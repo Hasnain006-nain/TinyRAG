@@ -1,0 +1,1212 @@
+[
+ {
+  "qid": 1,
+  "global_qid": 1,
+  "course": "OS",
+  "question": "In simple words, what is a program before it runs?",
+  "gold_answer": "a static collection of code and data stored on disk",
+  "full_answer": "a static collection of code and data stored on disk",
+  "source_slide": 6,
+  "source_slides": [
+   6
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "In simple words, what is a program before it runs?",
+  "old_gold_answer": "a static collection of code and data stored on disk",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   6
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 2,
+  "global_qid": 2,
+  "course": "OS",
+  "question": "Where is a program usually stored?",
+  "gold_answer": "on disk, usually as an executable file",
+  "full_answer": "on disk, usually as an executable file",
+  "source_slide": 6,
+  "source_slides": [
+   6
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Where is a program usually stored?",
+  "old_gold_answer": "on disk, usually as an executable file",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   6
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 3,
+  "global_qid": 3,
+  "course": "OS",
+  "question": "Who writes the instructions that make up a program?",
+  "gold_answer": "a developer",
+  "full_answer": "a developer",
+  "source_slide": 6,
+  "source_slides": [
+   6
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Who writes the instructions that make up a program?",
+  "old_gold_answer": "a developer",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   6
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 4,
+  "global_qid": 4,
+  "course": "OS",
+  "question": "When does a program start doing something?",
+  "gold_answer": "until it is loaded into memory",
+  "full_answer": "When it is loaded into memory.",
+  "source_slide": 6,
+  "source_slides": [
+   6
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "must_fix",
+  "correction_note": "Hasnain gold; full wording not verbatim ('when' vs slide 'until'), verbatim span kept as gold_answer.",
+  "old_question": "When does a program start doing something?",
+  "old_gold_answer": "until it is loaded into memory",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   6
+  ],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 5,
+  "global_qid": 5,
+  "course": "OS",
+  "question": "What do we call a program that is actually being executed?",
+  "gold_answer": "a process",
+  "full_answer": "A process.",
+  "source_slide": 11,
+  "source_slides": [
+   11
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "must_fix",
+  "correction_note": "Hasnain gold; verbatim in slide title 'What is a process?'. Old gold was the definition, not the name.",
+  "old_question": "What do we call a program that is actually being executed?",
+  "old_gold_answer": "an independent program or task being executed",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   22,
+   23,
+   24,
+   26,
+   27,
+   29,
+   31,
+   34,
+   36,
+   39
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 6,
+  "global_qid": 6,
+  "course": "OS",
+  "question": "What three things does a process consist of?",
+  "gold_answer": "the program's code, its data, and the various system resources",
+  "full_answer": "the program's code, its data, and the various system resources",
+  "source_slide": 11,
+  "source_slides": [
+   11
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What three things does a process consist of?",
+  "old_gold_answer": "the program's code, its data, and the various system resources",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   11
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 7,
+  "global_qid": 7,
+  "course": "OS",
+  "question": "Why can two processes run at the same time without disturbing each other?",
+  "gold_answer": "Each process has its own memory space and runs independently",
+  "full_answer": "Each process has its own memory space and runs independently",
+  "source_slide": 11,
+  "source_slides": [
+   11
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Why can two processes run at the same time without disturbing each other?",
+  "old_gold_answer": "Each process has its own memory space and runs independently",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   11
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 8,
+  "global_qid": 8,
+  "course": "OS",
+  "question": "Who gives CPU time and resources to processes?",
+  "gold_answer": "the operating system",
+  "full_answer": "the operating system",
+  "source_slide": 12,
+  "source_slides": [
+   12
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Who gives CPU time and resources to processes?",
+  "old_gold_answer": "the operating system",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   12,
+   23,
+   27,
+   32,
+   34,
+   35,
+   36,
+   39
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 9,
+  "global_qid": 9,
+  "course": "OS",
+  "question": "How do processes talk to each other?",
+  "gold_answer": "inter-process communication mechanisms",
+  "full_answer": "inter-process communication mechanisms",
+  "source_slide": 12,
+  "source_slides": [
+   12
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "How do processes talk to each other?",
+  "old_gold_answer": "inter-process communication mechanisms",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   12
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 10,
+  "global_qid": 10,
+  "course": "OS",
+  "question": "What four things can happen to a process during its life?",
+  "gold_answer": "created, terminated, paused, and resumed",
+  "full_answer": "created, terminated, paused, and resumed",
+  "source_slide": 12,
+  "source_slides": [
+   12
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What four things can happen to a process during its life?",
+  "old_gold_answer": "created, terminated, paused, and resumed",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   12
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 11,
+  "global_qid": 11,
+  "course": "OS",
+  "question": "In Microsoft Word, what becomes a separate process?",
+  "gold_answer": "Each document you open",
+  "full_answer": "Each document you open",
+  "source_slide": 13,
+  "source_slides": [
+   13
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "In Microsoft Word, what becomes a separate process?",
+  "old_gold_answer": "Each document you open",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   13
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 12,
+  "global_qid": 12,
+  "course": "OS",
+  "question": "Why does one Chrome tab crashing not close the other tabs?",
+  "gold_answer": "the isolation and independence of processes",
+  "full_answer": "the isolation and independence of processes",
+  "source_slide": 14,
+  "source_slides": [
+   14
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Why does one Chrome tab crashing not close the other tabs?",
+  "old_gold_answer": "the isolation and independence of processes",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   14
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 13,
+  "global_qid": 13,
+  "course": "OS",
+  "question": "In VLC, what is loaded into a separate process?",
+  "gold_answer": "The video or audio file",
+  "full_answer": "The video or audio file",
+  "source_slide": 15,
+  "source_slides": [
+   15
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "In VLC, what is loaded into a separate process?",
+  "old_gold_answer": "The video or audio file",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   15
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 14,
+  "global_qid": 14,
+  "course": "OS",
+  "question": "What are the four main sections of a process in memory?",
+  "gold_answer": "Text, Data, Heap, Stack",
+  "full_answer": "Text, Data, Heap, Stack",
+  "source_slide": 16,
+  "source_slides": [
+   16
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What are the four main sections of a process in memory?",
+  "old_gold_answer": "Text, Data, Heap, Stack",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   16
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 15,
+  "global_qid": 15,
+  "course": "OS",
+  "question": "Which section holds the instructions the CPU will execute?",
+  "gold_answer": "The text section",
+  "full_answer": "The text section",
+  "source_slide": 17,
+  "source_slides": [
+   17
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Which section holds the instructions the CPU will execute?",
+  "old_gold_answer": "The text section",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   17
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 16,
+  "global_qid": 16,
+  "course": "OS",
+  "question": "Why is the text section usually read-only?",
+  "gold_answer": "to prevent accidental modification of the program's code",
+  "full_answer": "to prevent accidental modification of the program's code",
+  "source_slide": 17,
+  "source_slides": [
+   17
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Why is the text section usually read-only?",
+  "old_gold_answer": "to prevent accidental modification of the program's code",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 17,
+  "global_qid": 17,
+  "course": "OS",
+  "question": "In a word processor, what kind of code sits in the text section?",
+  "gold_answer": "opening, saving, and formatting documents",
+  "full_answer": "opening, saving, and formatting documents",
+  "source_slide": 17,
+  "source_slides": [
+   17
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "In a word processor, what kind of code sits in the text section?",
+  "old_gold_answer": "opening, saving, and formatting documents",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   17
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 18,
+  "global_qid": 18,
+  "course": "OS",
+  "question": "Which variables live in the data section?",
+  "gold_answer": "global and static variables",
+  "full_answer": "global and static variables",
+  "source_slide": 18,
+  "source_slides": [
+   18
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Which variables live in the data section?",
+  "old_gold_answer": "global and static variables",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   18
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 19,
+  "global_qid": 19,
+  "course": "OS",
+  "question": "In a game, what might the data section store?",
+  "gold_answer": "the player's score, game settings, and the state of the game world",
+  "full_answer": "the player's score, game settings, and the state of the game world",
+  "source_slide": 18,
+  "source_slides": [
+   18
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "In a game, what might the data section store?",
+  "old_gold_answer": "the player's score, game settings, and the state of the game world",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   18
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 20,
+  "global_qid": 20,
+  "course": "OS",
+  "question": "Which memory area is used for dynamic memory allocation during program execution, with data allocated and deallocated as needed, rather than for function-call stack frames?",
+  "gold_answer": "The heap",
+  "full_answer": "The heap is a dynamic memory area used for allocating memory during the program's execution.",
+  "source_slide": 19,
+  "source_slides": [
+   19
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "ambiguous",
+  "correction_note": "Question now specifies dynamic allocation (heap) vs stack frames; gold/full verbatim.",
+  "old_question": "Which memory area grows and shrinks while the program runs?",
+  "old_gold_answer": "The heap",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   19
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 21,
+  "global_qid": 21,
+  "course": "OS",
+  "question": "In a web browser, what is the heap used for?",
+  "gold_answer": "rendering web pages, images, and other content",
+  "full_answer": "rendering web pages, images, and other content",
+  "source_slide": 19,
+  "source_slides": [
+   19
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "In a web browser, what is the heap used for?",
+  "old_gold_answer": "rendering web pages, images, and other content",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   19
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 22,
+  "global_qid": 22,
+  "course": "OS",
+  "question": "What does the stack manage?",
+  "gold_answer": "function calls and local variables",
+  "full_answer": "function calls and local variables",
+  "source_slide": 20,
+  "source_slides": [
+   20
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What does the stack manage?",
+  "old_gold_answer": "function calls and local variables",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   20
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 23,
+  "global_qid": 23,
+  "course": "OS",
+  "question": "What ordering principle does the stack follow for managing function calls and local variables?",
+  "gold_answer": "Last-In-First-Out (LIFO)",
+  "full_answer": "Last-In-First-Out (LIFO): when a function exits, its stack frame is removed.",
+  "source_slide": 20,
+  "source_slides": [
+   20
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "ambiguous",
+  "correction_note": "Informal 'give things back' wording replaced; gold verbatim, full second clause visually verbatim (column-interleaved).",
+  "old_question": "In what order does the stack give things back?",
+  "old_gold_answer": "Last-In-First-Out (LIFO)",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   20
+  ],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 24,
+  "global_qid": 24,
+  "course": "OS",
+  "question": "What is created when a function is called?",
+  "gold_answer": "a new stack frame",
+  "full_answer": "a new stack frame",
+  "source_slide": 20,
+  "source_slides": [
+   20
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is created when a function is called?",
+  "old_gold_answer": "a new stack frame",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   20
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 25,
+  "global_qid": 25,
+  "course": "OS",
+  "question": "What happens to the stack frame when a function exits?",
+  "gold_answer": "the stack frame is removed",
+  "full_answer": "the stack frame is removed",
+  "source_slide": 20,
+  "source_slides": [
+   20
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What happens to the stack frame when a function exits?",
+  "old_gold_answer": "the stack frame is removed",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 26,
+  "global_qid": 26,
+  "course": "OS",
+  "question": "What are the five process states in this topic?",
+  "gold_answer": "New, Ready, Running, Waiting, Terminated",
+  "full_answer": "New, Ready, Running, Waiting, Terminated",
+  "source_slide": 22,
+  "source_slides": [
+   22
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What are the five process states in this topic?",
+  "old_gold_answer": "New, Ready, Running, Waiting, Terminated",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 27,
+  "global_qid": 27,
+  "course": "OS",
+  "question": "In the New state, has the process started executing instructions?",
+  "gold_answer": "it hasn't started executing any instructions yet",
+  "full_answer": "it hasn't started executing any instructions yet",
+  "source_slide": 23,
+  "source_slides": [
+   23
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "In the New state, has the process started executing instructions?",
+  "old_gold_answer": "it hasn't started executing any instructions yet",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   23
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 28,
+  "global_qid": 28,
+  "course": "OS",
+  "question": "What is a Ready process waiting for?",
+  "gold_answer": "waiting to use the CPU",
+  "full_answer": "waiting to use the CPU",
+  "source_slide": 24,
+  "source_slides": [
+   24
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is a Ready process waiting for?",
+  "old_gold_answer": "waiting to use the CPU",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   24
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 29,
+  "global_qid": 29,
+  "course": "OS",
+  "question": "Where does the OS keep processes that are ready to run?",
+  "gold_answer": "a ready queue",
+  "full_answer": "a ready queue",
+  "source_slide": 24,
+  "source_slides": [
+   24
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Where does the OS keep processes that are ready to run?",
+  "old_gold_answer": "a ready queue",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   24
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 30,
+  "global_qid": 30,
+  "course": "OS",
+  "question": "How many processes can run on one CPU core at the same time?",
+  "gold_answer": "only one process can be in the running state on a CPU core",
+  "full_answer": "only one process can be in the running state on a CPU core",
+  "source_slide": 25,
+  "source_slides": [
+   25
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "How many processes can run on one CPU core at the same time?",
+  "old_gold_answer": "only one process can be in the running state on a CPU core",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   25
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 31,
+  "global_qid": 31,
+  "course": "OS",
+  "question": "Give an example of why a process enters the Waiting state.",
+  "gold_answer": "needs to read data from a disk but the data isn't immediately available",
+  "full_answer": "It needs to read data from a disk, but the disk data is not immediately available.",
+  "source_slide": 26,
+  "source_slides": [
+   26
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "incomplete",
+  "correction_note": "Added missing detail; expanded gold verbatim (slide curly apostrophe normalised).",
+  "old_question": "Give an example of why a process enters the Waiting state.",
+  "old_gold_answer": "needs to read data from a disk",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   26
+  ],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 32,
+  "global_qid": 32,
+  "course": "OS",
+  "question": "After the event it was waiting for happens, which state does a process return to?",
+  "gold_answer": "the ready state",
+  "full_answer": "the ready state",
+  "source_slide": 26,
+  "source_slides": [
+   26
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "After the event it was waiting for happens, which state does a process return to?",
+  "old_gold_answer": "the ready state",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   24,
+   26
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 33,
+  "global_qid": 33,
+  "course": "OS",
+  "question": "What happens to a process's resources when it terminates?",
+  "gold_answer": "All resources associated with it are released",
+  "full_answer": "All resources associated with it are released",
+  "source_slide": 27,
+  "source_slides": [
+   27
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What happens to a process's resources when it terminates?",
+  "old_gold_answer": "All resources associated with it are released",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   27
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 34,
+  "global_qid": 34,
+  "course": "OS",
+  "question": "Why does a terminated process stay around briefly?",
+  "gold_answer": "for cleanup before it is completely removed",
+  "full_answer": "for cleanup before it is completely removed",
+  "source_slide": 27,
+  "source_slides": [
+   27
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Why does a terminated process stay around briefly?",
+  "old_gold_answer": "for cleanup before it is completely removed",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   27
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 35,
+  "global_qid": 35,
+  "course": "OS",
+  "question": "What is a suspended process and where is it stored?",
+  "gold_answer": "temporarily paused and stored in secondary memory",
+  "full_answer": "temporarily paused and stored in secondary memory",
+  "source_slide": 29,
+  "source_slides": [
+   29
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is a suspended process and where is it stored?",
+  "old_gold_answer": "temporarily paused and stored in secondary memory",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   29
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 36,
+  "global_qid": 36,
+  "course": "OS",
+  "question": "What is the PCB in simple words?",
+  "gold_answer": "a data structure that is used to store the information of a process",
+  "full_answer": "a data structure that is used to store the information of a process",
+  "source_slide": 31,
+  "source_slides": [
+   31
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is the PCB in simple words?",
+  "old_gold_answer": "a data structure that is used to store the information of a process",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   31
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 37,
+  "global_qid": 37,
+  "course": "OS",
+  "question": "Name two things stored in a PCB.",
+  "gold_answer": "program counter, registers",
+  "full_answer": "program counter, registers",
+  "source_slide": 32,
+  "source_slides": [
+   32
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Name two things stored in a PCB.",
+  "old_gold_answer": "program counter, registers",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   32
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 38,
+  "global_qid": 38,
+  "course": "OS",
+  "question": "When you give a print command, what does the OS create for that job?",
+  "gold_answer": "a PCB is created for that process",
+  "full_answer": "a PCB is created for that process",
+  "source_slide": 34,
+  "source_slides": [
+   34
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "When you give a print command, what does the OS create for that job?",
+  "old_gold_answer": "a PCB is created for that process",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   34
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 39,
+  "global_qid": 39,
+  "course": "OS",
+  "question": "What makes each Process ID special?",
+  "gold_answer": "a unique identifier assigned to each process",
+  "full_answer": "a unique identifier assigned to each process",
+  "source_slide": 35,
+  "source_slides": [
+   35
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What makes each Process ID special?",
+  "old_gold_answer": "a unique identifier assigned to each process",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   35
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 40,
+  "global_qid": 40,
+  "course": "OS",
+  "question": "What does the Program Counter store?",
+  "gold_answer": "the address of the next instruction to be executed",
+  "full_answer": "the address of the next instruction to be executed",
+  "source_slide": 35,
+  "source_slides": [
+   35
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What does the Program Counter store?",
+  "old_gold_answer": "the address of the next instruction to be executed",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   35
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 41,
+  "global_qid": 41,
+  "course": "OS",
+  "question": "Why must CPU register values be saved during a context switch?",
+  "gold_answer": "to maintain the process's state",
+  "full_answer": "to maintain the process's state",
+  "source_slide": 36,
+  "source_slides": [
+   36
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Why must CPU register values be saved during a context switch?",
+  "old_gold_answer": "to maintain the process's state",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   36
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 42,
+  "global_qid": 42,
+  "course": "OS",
+  "question": "What scheduling details does the PCB keep?",
+  "gold_answer": "the process's priority, scheduling state, and time quantum",
+  "full_answer": "The process's priority, scheduling state, and time quantum, which applies in a pre-emptive scheduling system.",
+  "source_slide": 36,
+  "source_slides": [
+   36
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "incomplete",
+  "correction_note": "Added pre-emptive qualifier; slide 'time quantum if it's a pre-emptive scheduling system' is column-interleaved in layout extraction, so verbatim span stops before qualifier.",
+  "old_question": "What scheduling details does the PCB keep?",
+  "old_gold_answer": "the process's priority, scheduling state, and time quantum",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   36
+  ],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 43,
+  "global_qid": 43,
+  "course": "OS",
+  "question": "How does memory information in the PCB protect processes?",
+  "gold_answer": "prevent processes from accessing each other's memory",
+  "full_answer": "Base and limit registers define the memory boundaries for the process, helping prevent processes from accessing each other's memory.",
+  "source_slide": 37,
+  "source_slides": [
+   37
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "incomplete",
+  "correction_note": "Added base/limit registers; that clause is column-interleaved in layout extraction, old verbatim span kept as gold_answer.",
+  "old_question": "How does memory information in the PCB protect processes?",
+  "old_gold_answer": "prevent processes from accessing each other's memory",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   37
+  ],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 44,
+  "global_qid": 44,
+  "course": "OS",
+  "question": "What resource usage does accounting information track?",
+  "gold_answer": "CPU time, clock time, and the number of I/O operations",
+  "full_answer": "CPU time, clock time, and the number of I/O operations",
+  "source_slide": 37,
+  "source_slides": [
+   37
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What resource usage does accounting information track?",
+  "old_gold_answer": "CPU time, clock time, and the number of I/O operations",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 45,
+  "global_qid": 45,
+  "course": "OS",
+  "question": "What does I/O status information in the PCB maintain?",
+  "gold_answer": "the status of open files, devices, and any pending I/O requests",
+  "full_answer": "the status of open files, devices, and any pending I/O requests",
+  "source_slide": 38,
+  "source_slides": [
+   38
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What does I/O status information in the PCB maintain?",
+  "old_gold_answer": "the status of open files, devices, and any pending I/O requests",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 46,
+  "global_qid": 46,
+  "course": "OS",
+  "question": "What is process scheduling about?",
+  "gold_answer": "the management of multiple processes competing for CPU time",
+  "full_answer": "the management of multiple processes competing for CPU time",
+  "source_slide": 43,
+  "source_slides": [
+   43
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is process scheduling about?",
+  "old_gold_answer": "the management of multiple processes competing for CPU time",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   43
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 47,
+  "global_qid": 47,
+  "course": "OS",
+  "question": "What is the main goal of process scheduling?",
+  "gold_answer": "maximize CPU utilization while minimizing response time and ensuring fairness among processes",
+  "full_answer": "Maximize CPU utilization while minimizing response time and ensuring fairness among processes.",
+  "source_slide": 44,
+  "source_slides": [
+   44
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "incomplete",
+  "correction_note": "Added fairness; expanded gold verbatim.",
+  "old_question": "What is the main goal of process scheduling?",
+  "old_gold_answer": "maximize CPU utilization while minimizing response time",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   44
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 48,
+  "global_qid": 48,
+  "course": "OS",
+  "question": "Name the five scheduling policies in the slides.",
+  "gold_answer": "First-Come, First-Served (FCFS), Shortest Job Next (SJN), Round Robin, Priority-based, Multilevel Feedback Queues (MLFQ)",
+  "full_answer": "First-Come, First-Served (FCFS), Shortest Job Next (SJN), Round Robin, Priority-based, Multilevel Feedback Queues (MLFQ)",
+  "source_slide": 45,
+  "source_slides": [
+   45
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Name the five scheduling policies in the slides.",
+  "old_gold_answer": "First-Come, First-Served (FCFS), Shortest Job Next (SJN), Round Robin, Priority-based, Multilevel Feedback Queues (MLFQ)",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 49,
+  "global_qid": 49,
+  "course": "OS",
+  "question": "How does Round Robin share the CPU?",
+  "gold_answer": "each process is allocated a fixed time quantum (time slice)",
+  "full_answer": "each process is allocated a fixed time quantum (time slice)",
+  "source_slide": 46,
+  "source_slides": [
+   46
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "How does Round Robin share the CPU?",
+  "old_gold_answer": "each process is allocated a fixed time quantum (time slice)",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 50,
+  "global_qid": 50,
+  "course": "OS",
+  "question": "In MLFQ, where do processes start and where do they move?",
+  "gold_answer": "Processes start in the highest-priority queue and move to lower-priority queues",
+  "full_answer": "Processes start in the highest-priority queue and move to lower-priority queues",
+  "source_slide": 47,
+  "source_slides": [
+   47
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "In MLFQ, where do processes start and where do they move?",
+  "old_gold_answer": "Processes start in the highest-priority queue and move to lower-priority queues",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   47
+  ],
+  "full_answer_in_source_chunk": true
+ }
+]

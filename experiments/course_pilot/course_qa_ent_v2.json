@@ -1,0 +1,606 @@
+[
+ {
+  "qid": 1,
+  "global_qid": 151,
+  "course": "ENT",
+  "question": "What is entrepreneurship in simple words?",
+  "gold_answer": "The process of starting new businesses",
+  "full_answer": "The process of starting new businesses",
+  "source_slide": 2,
+  "source_slides": [
+   2
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is entrepreneurship in simple words?",
+  "old_gold_answer": "The process of starting new businesses",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   2,
+   3
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 2,
+  "global_qid": 152,
+  "course": "ENT",
+  "question": "How is an entrepreneur different from a small-business owner in ambition?",
+  "gold_answer": "Wants to change the world",
+  "full_answer": "An entrepreneur wants to change the world, while a small-business owner wants to make a living.",
+  "source_slide": 2,
+  "source_slides": [
+   2
+  ],
+  "type": "difference",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "incomplete",
+  "correction_note": "Added small-business-owner contrast; both clauses verbatim on slide but not contiguous, entrepreneur span kept as gold_answer.",
+  "old_question": "How is an entrepreneur different from a small-business owner in ambition?",
+  "old_gold_answer": "Wants to change the world",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   2,
+   3
+  ],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 3,
+  "global_qid": 153,
+  "course": "ENT",
+  "question": "What example is given of seeing opportunity where others see risk?",
+  "gold_answer": "a bike-sharing app and fleet",
+  "full_answer": "a bike-sharing app and fleet",
+  "source_slide": 2,
+  "source_slides": [
+   2
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What example is given of seeing opportunity where others see risk?",
+  "old_gold_answer": "a bike-sharing app and fleet",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   2,
+   3
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 4,
+  "global_qid": 154,
+  "course": "ENT",
+  "question": "What is a technopreneur?",
+  "gold_answer": "an entrepreneur that uses technology",
+  "full_answer": "an entrepreneur that uses technology",
+  "source_slide": 2,
+  "source_slides": [
+   2
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is a technopreneur?",
+  "old_gold_answer": "an entrepreneur that uses technology",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   2,
+   3
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 5,
+  "global_qid": 155,
+  "course": "ENT",
+  "question": "How many new US businesses were formed in 2021?",
+  "gold_answer": "5.4M",
+  "full_answer": "5.4M",
+  "source_slide": 2,
+  "source_slides": [
+   2
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "How many new US businesses were formed in 2021?",
+  "old_gold_answer": "5.4M",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   2,
+   3
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 6,
+  "global_qid": 156,
+  "course": "ENT",
+  "question": "What does creative destruction make entrepreneurial firms?",
+  "gold_answer": "agents of change",
+  "full_answer": "agents of change",
+  "source_slide": 4,
+  "source_slides": [
+   4
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What does creative destruction make entrepreneurial firms?",
+  "old_gold_answer": "agents of change",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   4
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 7,
+  "global_qid": 157,
+  "course": "ENT",
+  "question": "What share of new jobs since 1995 came from small businesses?",
+  "gold_answer": "63%",
+  "full_answer": "63%",
+  "source_slide": 4,
+  "source_slides": [
+   4
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What share of new jobs since 1995 came from small businesses?",
+  "old_gold_answer": "63%",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   4
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 8,
+  "global_qid": 158,
+  "course": "ENT",
+  "question": "What is social entrepreneurship?",
+  "gold_answer": "Business with an embedded social purpose",
+  "full_answer": "Business with an embedded social purpose",
+  "source_slide": 4,
+  "source_slides": [
+   4
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is social entrepreneurship?",
+  "old_gold_answer": "Business with an embedded social purpose",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   4
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 9,
+  "global_qid": 159,
+  "course": "ENT",
+  "question": "What does microfinance in Bangladesh do?",
+  "gold_answer": "tiny loans help reduce rural poverty",
+  "full_answer": "tiny loans help reduce rural poverty",
+  "source_slide": 4,
+  "source_slides": [
+   4
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What does microfinance in Bangladesh do?",
+  "old_gold_answer": "tiny loans help reduce rural poverty",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   4
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 10,
+  "global_qid": 160,
+  "course": "ENT",
+  "question": "Around what share of start-ups fail in year one?",
+  "gold_answer": "Around 20%",
+  "full_answer": "Around 20%",
+  "source_slide": 4,
+  "source_slides": [
+   4
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Around what share of start-ups fail in year one?",
+  "old_gold_answer": "Around 20%",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   4
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 11,
+  "global_qid": 161,
+  "course": "ENT",
+  "question": "What are the four steps of the entrepreneurial process?",
+  "gold_answer": "Explore the context, Identify opportunities, Start the venture, Manage the venture",
+  "full_answer": "Explore the context, Identify opportunities, Start the venture, Manage the venture",
+  "source_slide": 5,
+  "source_slides": [
+   5
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What are the four steps of the entrepreneurial process?",
+  "old_gold_answer": "Explore the context, Identify opportunities, Start the venture, Manage the venture",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 12,
+  "global_qid": 162,
+  "course": "ENT",
+  "question": "What does exploring the context set?",
+  "gold_answer": "the rules of the game",
+  "full_answer": "the rules of the game",
+  "source_slide": 5,
+  "source_slides": [
+   5
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What does exploring the context set?",
+  "old_gold_answer": "the rules of the game",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   5
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 13,
+  "global_qid": 163,
+  "course": "ENT",
+  "question": "What is an entrepreneurial mindset?",
+  "gold_answer": "an inclination to discover, evaluate, and take advantage of opportunities",
+  "full_answer": "an inclination to discover, evaluate, and take advantage of opportunities",
+  "source_slide": 6,
+  "source_slides": [
+   6
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is an entrepreneurial mindset?",
+  "old_gold_answer": "an inclination to discover, evaluate, and take advantage of opportunities",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   6
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 14,
+  "global_qid": 164,
+  "course": "ENT",
+  "question": "Name four entrepreneur skills from the slides.",
+  "gold_answer": "Vision, Passion, Creativity, Taking Risks",
+  "full_answer": "Vision, Passion, Creativity, Taking Risks",
+  "source_slide": 7,
+  "source_slides": [
+   7
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Name four entrepreneur skills from the slides.",
+  "old_gold_answer": "Vision, Passion, Creativity, Taking Risks",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   7
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 15,
+  "global_qid": 165,
+  "course": "ENT",
+  "question": "What is creativity?",
+  "gold_answer": "the ability to develop new ideas",
+  "full_answer": "the ability to develop new ideas",
+  "source_slide": 9,
+  "source_slides": [
+   9
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is creativity?",
+  "old_gold_answer": "the ability to develop new ideas",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   9
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 16,
+  "global_qid": 166,
+  "course": "ENT",
+  "question": "How is innovation different from creativity?",
+  "gold_answer": "the ability to apply creative solutions",
+  "full_answer": "the ability to apply creative solutions",
+  "source_slide": 9,
+  "source_slides": [
+   9
+  ],
+  "type": "difference",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "How is innovation different from creativity?",
+  "old_gold_answer": "the ability to apply creative solutions",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   9
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 17,
+  "global_qid": 167,
+  "course": "ENT",
+  "question": "When finding opportunities, what should you look for?",
+  "gold_answer": "pain points",
+  "full_answer": "pain points",
+  "source_slide": 12,
+  "source_slides": [
+   12
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "When finding opportunities, what should you look for?",
+  "old_gold_answer": "pain points",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   5,
+   12
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 18,
+  "global_qid": 168,
+  "course": "ENT",
+  "question": "What Zipcar example shows design thinking?",
+  "gold_answer": "a car as transport, not a possession",
+  "full_answer": "a car as transport, not a possession",
+  "source_slide": 12,
+  "source_slides": [
+   12
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What Zipcar example shows design thinking?",
+  "old_gold_answer": "a car as transport, not a possession",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   12
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 19,
+  "global_qid": 169,
+  "course": "ENT",
+  "question": "What are two financing options for a small business?",
+  "gold_answer": "own savings, credit cards",
+  "full_answer": "own savings, credit cards",
+  "source_slide": 12,
+  "source_slides": [
+   12
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What are two financing options for a small business?",
+  "old_gold_answer": "own savings, credit cards",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   12
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 20,
+  "global_qid": 170,
+  "course": "ENT",
+  "question": "What should an entrepreneur identify before starting a business?",
+  "gold_answer": "a market opportunity",
+  "full_answer": "a market opportunity",
+  "source_slide": 13,
+  "source_slides": [
+   13
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What should an entrepreneur identify before starting a business?",
+  "old_gold_answer": "a market opportunity",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   13
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 21,
+  "global_qid": 171,
+  "course": "ENT",
+  "question": "What campus example of a customer need is given?",
+  "gold_answer": "Students need affordable meals near campus",
+  "full_answer": "Students need affordable meals near campus",
+  "source_slide": 13,
+  "source_slides": [
+   13
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What campus example of a customer need is given?",
+  "old_gold_answer": "Students need affordable meals near campus",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   13
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 22,
+  "global_qid": 172,
+  "course": "ENT",
+  "question": "What does assessing business feasibility check?",
+  "gold_answer": "whether the business idea can be implemented with the available resources, skills and funding",
+  "full_answer": "whether the business idea can be implemented with the available resources, skills and funding",
+  "source_slide": 14,
+  "source_slides": [
+   14
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What does assessing business feasibility check?",
+  "old_gold_answer": "whether the business idea can be implemented with the available resources, skills and funding",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   14
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 23,
+  "global_qid": 173,
+  "course": "ENT",
+  "question": "What is SWOT analysis used to identify?",
+  "gold_answer": "internal strengths and weaknesses and external opportunities and threats",
+  "full_answer": "internal strengths and weaknesses and external opportunities and threats",
+  "source_slide": 15,
+  "source_slides": [
+   15
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is SWOT analysis used to identify?",
+  "old_gold_answer": "internal strengths and weaknesses and external opportunities and threats",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   15
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 24,
+  "global_qid": 174,
+  "course": "ENT",
+  "question": "How can a small bakery use its loyal customers, in the example?",
+  "gold_answer": "introduce online ordering",
+  "full_answer": "introduce online ordering",
+  "source_slide": 16,
+  "source_slides": [
+   16
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "How can a small bakery use its loyal customers, in the example?",
+  "old_gold_answer": "introduce online ordering",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   16
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 25,
+  "global_qid": 175,
+  "course": "ENT",
+  "question": "What are Porter's three competitive strategies?",
+  "gold_answer": "Cost Leadership Strategy, Differentiation Strategy, Focus Strategy",
+  "full_answer": "Cost Leadership Strategy, Differentiation Strategy, Focus Strategy",
+  "source_slide": 17,
+  "source_slides": [
+   17,
+   18,
+   19
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "multi_slide",
+  "correction_note": "Answer correct per Hasnain; source slides 17 (Cost Leadership), 18 (Differentiation), 19 (Focus). No single chunk contains full gold; retrieval credit = any of slides 17-19 (labelled exception). Readers get dense top-1 single-slide context, so full-list EM from context alone is impossible unless model supplies other strategies from prior knowledge; disclosed.",
+  "old_question": "What are Porter's three competitive strategies?",
+  "old_gold_answer": "Cost Leadership Strategy, Differentiation Strategy, Focus Strategy",
+  "verbatim_status": "multi_slide_no_single_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ }
+]

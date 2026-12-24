@@ -1,0 +1,512 @@
+{
+ "version": "v2 corrected QA (Hasnain review 24 Dec 2026), strict gold-containing-chunk retrieval",
+ "per_course": {
+  "OS": {
+   "corpus": {
+    "slides_total": 50,
+    "corpus_slides": "3-49",
+    "n_slide_units": 47,
+    "n_chunks": 47,
+    "words": 2203,
+    "short_slides": [
+     3,
+     5,
+     7,
+     8,
+     9,
+     10,
+     21,
+     28,
+     30,
+     42
+    ],
+    "index_embed_s": 3.87
+   },
+   "n": 50,
+   "n_strict_answerable": 43,
+   "strict_impossible_qids": [
+    16,
+    25,
+    26,
+    44,
+    45,
+    48,
+    49
+   ],
+   "dense": {
+    "R@1": 60.0,
+    "R@3": 70.0,
+    "R@5": 80.0,
+    "MRR_strict_answerable_only": 0.79
+   },
+   "dense_src_slide": {
+    "R@1": 70.0,
+    "R@3": 82.0,
+    "R@5": 92.0
+   },
+   "dense_strict_answerable_only": {
+    "R@1": 69.8,
+    "R@3": 81.4,
+    "R@5": 93.0
+   },
+   "bm25": {
+    "R@1": 58.0,
+    "R@3": 74.0,
+    "R@5": 80.0,
+    "MRR_strict_answerable_only": 0.768
+   },
+   "bm25_src_slide": {
+    "R@1": 68.0,
+    "R@3": 86.0,
+    "R@5": 94.0
+   },
+   "bm25_strict_answerable_only": {
+    "R@1": 67.4,
+    "R@3": 86.0,
+    "R@5": 93.0
+   },
+   "hybrid": {
+    "R@1": 62.0,
+    "R@3": 82.0,
+    "R@5": 86.0,
+    "MRR_strict_answerable_only": 0.827
+   },
+   "hybrid_src_slide": {
+    "R@1": 74.0,
+    "R@3": 96.0,
+    "R@5": 100.0
+   },
+   "hybrid_strict_answerable_only": {
+    "R@1": 72.1,
+    "R@3": 95.3,
+    "R@5": 100.0
+   },
+   "extractive": {
+    "em_pct": 26.0,
+    "f1": 0.5264,
+    "em_full_pct": 24.0,
+    "f1_full": 0.4932,
+    "median_ms": 193.6
+   },
+   "q4_top1": {
+    "em_pct": 14.0,
+    "f1": 0.3548,
+    "em_full_pct": 12.0,
+    "f1_full": 0.3408,
+    "median_ms": 27710.0
+   },
+   "q4_norag": {
+    "em_pct": 6.0,
+    "f1": 0.1622,
+    "em_full_pct": 2.0,
+    "f1_full": 0.1379,
+    "median_ms": 21096.0
+   },
+   "f1_ge_05": {
+    "extractive": 52.0,
+    "q4": 32.0,
+    "norag": 10.0
+   }
+  },
+  "SE": {
+   "corpus": {
+    "slides_total": 31,
+    "corpus_slides": "2-29",
+    "n_slide_units": 28,
+    "n_chunks": 28,
+    "words": 1772,
+    "short_slides": [],
+    "index_embed_s": 1.3
+   },
+   "n": 50,
+   "n_strict_answerable": 37,
+   "strict_impossible_qids": [
+    60,
+    67,
+    68,
+    70,
+    71,
+    86,
+    88,
+    94,
+    95,
+    97,
+    98,
+    99,
+    100
+   ],
+   "dense": {
+    "R@1": 56.0,
+    "R@3": 68.0,
+    "R@5": 70.0,
+    "MRR_strict_answerable_only": 0.843
+   },
+   "dense_src_slide": {
+    "R@1": 76.0,
+    "R@3": 92.0,
+    "R@5": 96.0
+   },
+   "dense_strict_answerable_only": {
+    "R@1": 75.7,
+    "R@3": 91.9,
+    "R@5": 94.6
+   },
+   "bm25": {
+    "R@1": 56.0,
+    "R@3": 70.0,
+    "R@5": 74.0,
+    "MRR_strict_answerable_only": 0.856
+   },
+   "bm25_src_slide": {
+    "R@1": 78.0,
+    "R@3": 94.0,
+    "R@5": 100.0
+   },
+   "bm25_strict_answerable_only": {
+    "R@1": 75.7,
+    "R@3": 94.6,
+    "R@5": 100.0
+   },
+   "hybrid": {
+    "R@1": 64.0,
+    "R@3": 74.0,
+    "R@5": 74.0,
+    "MRR_strict_answerable_only": 0.923
+   },
+   "hybrid_src_slide": {
+    "R@1": 88.0,
+    "R@3": 100.0,
+    "R@5": 100.0
+   },
+   "hybrid_strict_answerable_only": {
+    "R@1": 86.5,
+    "R@3": 100.0,
+    "R@5": 100.0
+   },
+   "extractive": {
+    "em_pct": 22.0,
+    "f1": 0.4904,
+    "em_full_pct": 18.0,
+    "f1_full": 0.4801,
+    "median_ms": 100.0
+   },
+   "q4_top1": {
+    "em_pct": 6.0,
+    "f1": 0.23,
+    "em_full_pct": 2.0,
+    "f1_full": 0.2203,
+    "median_ms": 27470.0
+   },
+   "q4_norag": {
+    "em_pct": 0.0,
+    "f1": 0.1066,
+    "em_full_pct": 0.0,
+    "f1_full": 0.108,
+    "median_ms": 23417.0
+   },
+   "f1_ge_05": {
+    "extractive": 52.0,
+    "q4": 18.0,
+    "norag": 6.0
+   }
+  },
+  "MGMT": {
+   "corpus": {
+    "slides_total": 46,
+    "corpus_slides": "2-45",
+    "n_slide_units": 44,
+    "n_chunks": 44,
+    "words": 1818,
+    "short_slides": [
+     16,
+     17
+    ],
+    "index_embed_s": 1.71
+   },
+   "n": 50,
+   "n_strict_answerable": 49,
+   "strict_impossible_qids": [
+    129
+   ],
+   "dense": {
+    "R@1": 80.0,
+    "R@3": 88.0,
+    "R@5": 94.0,
+    "MRR_strict_answerable_only": 0.861
+   },
+   "dense_src_slide": {
+    "R@1": 80.0,
+    "R@3": 90.0,
+    "R@5": 96.0
+   },
+   "dense_strict_answerable_only": {
+    "R@1": 81.6,
+    "R@3": 89.8,
+    "R@5": 95.9
+   },
+   "bm25": {
+    "R@1": 74.0,
+    "R@3": 90.0,
+    "R@5": 94.0,
+    "MRR_strict_answerable_only": 0.843
+   },
+   "bm25_src_slide": {
+    "R@1": 70.0,
+    "R@3": 92.0,
+    "R@5": 96.0
+   },
+   "bm25_strict_answerable_only": {
+    "R@1": 75.5,
+    "R@3": 91.8,
+    "R@5": 95.9
+   },
+   "hybrid": {
+    "R@1": 78.0,
+    "R@3": 94.0,
+    "R@5": 94.0,
+    "MRR_strict_answerable_only": 0.872
+   },
+   "hybrid_src_slide": {
+    "R@1": 80.0,
+    "R@3": 96.0,
+    "R@5": 96.0
+   },
+   "hybrid_strict_answerable_only": {
+    "R@1": 79.6,
+    "R@3": 95.9,
+    "R@5": 95.9
+   },
+   "extractive": {
+    "em_pct": 46.0,
+    "f1": 0.5874,
+    "em_full_pct": 42.0,
+    "f1_full": 0.5731,
+    "median_ms": 88.2
+   },
+   "q4_top1": {
+    "em_pct": 4.0,
+    "f1": 0.1502,
+    "em_full_pct": 4.0,
+    "f1_full": 0.1446,
+    "median_ms": 24256.0
+   },
+   "q4_norag": {
+    "em_pct": 2.0,
+    "f1": 0.05,
+    "em_full_pct": 2.0,
+    "f1_full": 0.0563,
+    "median_ms": 23658.0
+   },
+   "f1_ge_05": {
+    "extractive": 60.0,
+    "q4": 14.0,
+    "norag": 2.0
+   }
+  },
+  "ENT": {
+   "corpus": {
+    "slides_total": 20,
+    "corpus_slides": "2-19",
+    "n_slide_units": 18,
+    "n_chunks": 18,
+    "words": 1079,
+    "short_slides": [
+     8,
+     10,
+     11
+    ],
+    "index_embed_s": 1.39
+   },
+   "n": 25,
+   "n_strict_answerable": 24,
+   "strict_impossible_qids": [
+    161
+   ],
+   "dense": {
+    "R@1": 68.0,
+    "R@3": 84.0,
+    "R@5": 96.0,
+    "MRR_strict_answerable_only": 0.823
+   },
+   "dense_src_slide": {
+    "R@1": 72.0,
+    "R@3": 88.0,
+    "R@5": 100.0
+   },
+   "dense_strict_answerable_only": {
+    "R@1": 70.8,
+    "R@3": 87.5,
+    "R@5": 100.0
+   },
+   "bm25": {
+    "R@1": 76.0,
+    "R@3": 96.0,
+    "R@5": 96.0,
+    "MRR_strict_answerable_only": 0.875
+   },
+   "bm25_src_slide": {
+    "R@1": 80.0,
+    "R@3": 100.0,
+    "R@5": 100.0
+   },
+   "bm25_strict_answerable_only": {
+    "R@1": 79.2,
+    "R@3": 100.0,
+    "R@5": 100.0
+   },
+   "hybrid": {
+    "R@1": 88.0,
+    "R@3": 96.0,
+    "R@5": 96.0,
+    "MRR_strict_answerable_only": 0.951
+   },
+   "hybrid_src_slide": {
+    "R@1": 92.0,
+    "R@3": 100.0,
+    "R@5": 100.0
+   },
+   "hybrid_strict_answerable_only": {
+    "R@1": 91.7,
+    "R@3": 100.0,
+    "R@5": 100.0
+   },
+   "extractive": {
+    "em_pct": 40.0,
+    "f1": 0.5462,
+    "em_full_pct": 40.0,
+    "f1_full": 0.5462,
+    "median_ms": 112.5
+   },
+   "q4_top1": {
+    "em_pct": 8.0,
+    "f1": 0.307,
+    "em_full_pct": 8.0,
+    "f1_full": 0.307,
+    "median_ms": null
+   },
+   "q4_norag": {
+    "em_pct": 0.0,
+    "f1": 0.0662,
+    "em_full_pct": 0.0,
+    "f1_full": 0.072,
+    "median_ms": null
+   },
+   "f1_ge_05": {
+    "extractive": 52.0,
+    "q4": 36.0,
+    "norag": 4.0
+   }
+  }
+ },
+ "combined": {
+  "n": 175,
+  "n_strict_answerable": 153,
+  "strict_impossible_qids": [
+   16,
+   25,
+   26,
+   44,
+   45,
+   48,
+   49,
+   60,
+   67,
+   68,
+   70,
+   71,
+   86,
+   88,
+   94,
+   95,
+   97,
+   98,
+   99,
+   100,
+   129,
+   161
+  ],
+  "dense": {
+   "R@1": 65.7,
+   "R@3": 76.6,
+   "R@5": 83.4,
+   "MRR_strict_answerable_only": 0.831
+  },
+  "dense_src_slide": {
+   "R@1": 74.9,
+   "R@3": 88.0,
+   "R@5": 95.4
+  },
+  "dense_strict_answerable_only": {
+   "R@1": 75.2,
+   "R@3": 87.6,
+   "R@5": 95.4
+  },
+  "bm25": {
+   "R@1": 64.6,
+   "R@3": 80.6,
+   "R@5": 84.6,
+   "MRR_strict_answerable_only": 0.83
+  },
+  "bm25_src_slide": {
+   "R@1": 73.1,
+   "R@3": 92.0,
+   "R@5": 97.1
+  },
+  "bm25_strict_answerable_only": {
+   "R@1": 73.9,
+   "R@3": 92.2,
+   "R@5": 96.7
+  },
+  "hybrid": {
+   "R@1": 70.9,
+   "R@3": 85.1,
+   "R@5": 86.3,
+   "MRR_strict_answerable_only": 0.884
+  },
+  "hybrid_src_slide": {
+   "R@1": 82.3,
+   "R@3": 97.7,
+   "R@5": 98.9
+  },
+  "hybrid_strict_answerable_only": {
+   "R@1": 81.0,
+   "R@3": 97.4,
+   "R@5": 98.7
+  },
+  "extractive": {
+   "em_pct": 32.6,
+   "f1": 0.5364,
+   "em_full_pct": 29.7,
+   "f1_full": 0.5198,
+   "median_ms": 103.9
+  },
+  "q4_top1": {
+   "em_pct": 8.0,
+   "f1": 0.2539,
+   "em_full_pct": 6.3,
+   "f1_full": 0.2455,
+   "median_ms": 27254.0
+  },
+  "q4_norag": {
+   "em_pct": 2.3,
+   "f1": 0.1006,
+   "em_full_pct": 1.1,
+   "f1_full": 0.0966,
+   "median_ms": 22201.0
+  },
+  "f1_ge_05": {
+   "extractive": 54.3,
+   "q4": 23.4,
+   "norag": 5.7
+  }
+ },
+ "labels": {
+  "questions": "authored by Muse (AI) from slides, not students/instructor; reviewed/corrected by Hasnain 24 Dec 2026 (146 correct, 29 corrected/labelled)",
+  "generator": "SmolLM2 Q4_K_M GGUF, VM CPU, greedy, verbatim prompt; not i7/FP32",
+  "extractive": "deepset ONNX best span <=30 tokens, VM CPU",
+  "retrieval_strict": "credit iff retrieved chunk contains normalized gold_answer; Q175 any slide 17-19",
+  "retrieval_src_slide": "credit iff retrieved chunk is from source slide(s) (= v1 definition incl. fallback)",
+  "generator_source_counts": "Counter({'reused_v1_identical_prompt': 151, 'regenerated_v2': 24})",
+  "generator_reuse_note": "--reuse-identical-prompts: predictions carried from v1 ONLY where question and dense top-1 chunk identical to v1 (same model/prompt/greedy/max_tokens); 18 regenerated v2 predictions for unchanged prompts were byte-identical to v1 (36/36 q4+norag). Changed prompts regenerated. Full regeneration resumable from pilot_checkpoint_v2.json by rerunning without the flag."
+ }
+}

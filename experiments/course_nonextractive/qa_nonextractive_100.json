@@ -1,0 +1,1770 @@
+[
+ {
+  "qid": 1,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "OS_CCC2123",
+  "type": "synthesis",
+  "source_slides": [
+   6,
+   11,
+   12
+  ],
+  "question": "Trace what changes when a program stored on disk is opened and starts running, and explain who manages it while it runs.",
+  "reference_answer": "On disk a program is a static, inactive collection of code and data (usually an executable file) that does nothing until loaded into memory. Once executing it is a process: the program's code plus its data and the system resources it needs, with its own memory space, running independently of other processes. The operating system manages processes, allocating CPU time and resources, and can create, pause, resume and terminate them.",
+  "key_points": [
+   "program on disk is static code/data, inactive until loaded into memory",
+   "process = program/task being executed, consisting of code, data and system resources",
+   "each process has its own memory space and runs independently",
+   "OS allocates CPU time/resources and can create, pause, resume, terminate processes"
+  ]
+ },
+ {
+  "qid": 2,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "OS_CCC2123",
+  "type": "synthesis",
+  "source_slides": [
+   24,
+   25,
+   43,
+   44
+  ],
+  "question": "Several processes are ready but only one is running. Explain this situation and what process scheduling is trying to achieve in it.",
+  "reference_answer": "Ready processes are fully prepared and have every resource except the CPU, so the OS keeps them in a ready queue. Only one process can run on a CPU core at a time, actively executing its instructions. Scheduling manages this competition for CPU time, aiming to maximise CPU utilisation while minimising response time and keeping fairness among processes.",
+  "key_points": [
+   "ready = prepared, has all resources except CPU, waits in ready queue",
+   "only one process running per CPU core at a time",
+   "scheduling manages multiple processes competing for CPU time",
+   "goals: maximise CPU utilisation, minimise response time, fairness"
+  ]
+ },
+ {
+  "qid": 3,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "OS_CCC2123",
+  "type": "synthesis",
+  "source_slides": [
+   26,
+   38,
+   39
+  ],
+  "question": "A process asks to read data from disk and the data is not ready yet. Explain what state it enters, what the OS records about its I/O, and where it goes when the data arrives.",
+  "reference_answer": "The process enters the waiting state until the event/resource becomes available. Its PCB records I/O status information: open files, devices and pending I/O requests, and the PCB state field shows its current state (e.g. Blocked/Waiting). When the data is ready the process returns to the ready state, not straight to running, and waits to be scheduled on the CPU.",
+  "key_points": [
+   "enters waiting state until event/resource available",
+   "PCB I/O status information tracks open files/devices/pending I/O requests",
+   "PCB state field records current state such as Blocked/Waiting",
+   "on event completion returns to ready state (then scheduled), not directly running"
+  ]
+ },
+ {
+  "qid": 4,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "OS_CCC2123",
+  "type": "synthesis",
+  "source_slides": [
+   32,
+   35,
+   36
+  ],
+  "question": "When the OS switches from one process to another and later switches back, how does the first process continue exactly where it left off?",
+  "reference_answer": "Each process has a PCB storing its program counter, registers and other essential details. The program counter holds the address of the next instruction to execute, and the CPU registers component stores current register values (accumulator, index register, stack pointer). Saving and restoring these during context switches lets the OS manage and switch processes efficiently so execution resumes from the saved point.",
+  "key_points": [
+   "PCB stores program counter, registers and essential process details",
+   "program counter = address of next instruction to execute",
+   "CPU register values (e.g. accumulator, index register, stack pointer) saved/restored",
+   "save/restore during context switch lets process continue where it left off"
+  ]
+ },
+ {
+  "qid": 5,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "OS_CCC2123",
+  "type": "synthesis",
+  "source_slides": [
+   16,
+   17,
+   19,
+   20
+  ],
+  "question": "Using the four sections of a process, explain where the instructions, dynamically allocated data, and function-call information of a running program each live, and one protection or size property of these sections.",
+  "reference_answer": "A loaded process is divided into text, data, heap and stack. The text section holds the executable instructions the CPU executes and is typically read-only to prevent accidental modification. The heap is dynamic memory allocated and deallocated as needed during execution with no predetermined size. The stack manages function calls and local variables as a LIFO structure: a stack frame is created per call (locals and parameters) and removed when the function exits.",
+  "key_points": [
+   "four sections: text, data, heap, stack",
+   "text = executable instructions, typically read-only against accidental modification",
+   "heap = dynamic allocation/deallocation during execution, no predetermined size",
+   "stack = LIFO function calls/local variables; frame created on call, removed on exit"
+  ]
+ },
+ {
+  "qid": 6,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "OS_CCC2123",
+  "type": "synthesis",
+  "source_slides": [
+   11,
+   14,
+   37
+  ],
+  "question": "Why does one browser tab crashing not bring down the other tabs? Connect the process idea, memory isolation, and the PCB information that enforces it.",
+  "reference_answer": "Each tab is a separate process, and each process has its own memory space and runs independently, which gives isolation between tabs. The PCB's memory management information (base and limit registers) defines each process's memory boundaries and helps prevent processes from accessing each other's memory. So a crash in one tab's process does not affect the others.",
+  "key_points": [
+   "each tab is a separate process",
+   "each process has its own memory space / runs independently (isolation)",
+   "PCB memory management info: base and limit registers define memory boundaries",
+   "boundaries help prevent processes accessing each other's memory"
+  ]
+ },
+ {
+  "qid": 7,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "OS_CCC2123",
+  "type": "synthesis",
+  "source_slides": [
+   44,
+   46,
+   47,
+   48
+  ],
+  "question": "A lab wants fairness and responsiveness for interactive users, while a batch system wants minimum average waiting time. Using the scheduling policies in the slides, recommend a policy for each and justify the choice.",
+  "reference_answer": "Scheduling aims to maximise CPU utilisation, minimise response time and ensure fairness, and each policy has advantages/drawbacks depending on the environment. Round Robin is a time-sharing policy giving each process a fixed time quantum, then moving it to the end of the ready queue, which suits fairness/responsiveness. Shortest Job Next selects the shortest expected CPU burst and optimises minimum average waiting time, suiting batch processing.",
+  "key_points": [
+   "scheduling goals include fairness, response time, CPU utilisation; policy choice depends on environment/needs",
+   "Round Robin: fixed time quantum, then to end of ready queue (time-sharing/fairness)",
+   "Shortest Job Next: shortest expected execution/CPU burst next",
+   "SJN optimises minimum average waiting time, suitable for batch processing"
+  ]
+ },
+ {
+  "qid": 8,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "SE_CCC2143",
+  "type": "synthesis",
+  "source_slides": [
+   5,
+   7
+  ],
+  "question": "Software projects often end up late, over budget, hard to extend and not meeting customer needs. Explain how the IEEE definition and objectives of software engineering respond to these problems.",
+  "reference_answer": "The problems listed are: not fulfilling customer needs, hard to extend/improve, bad documentation, bad quality (frequent errors, hard to use), and more time and cost than expected. Software engineering is the systematic, disciplined, quantifiable application of engineering to development, operation and maintenance. Its stated objective is software delivered on time, at the established date, that is reliable (does not crash), complete (fulfils customer needs) and with good documentation; the slide does not state a separate cost objective, so cost overrun is a problem the discipline responds to, not a stated objective.",
+  "key_points": [
+   "problems: unmet customer needs, hard to extend, bad documentation/quality, time and cost overruns",
+   "SE = systematic, disciplined, quantifiable engineering approach to development, operation, maintenance",
+   "objectives: on time / delivered at the established date (no separate cost objective stated)",
+   "reliable, complete/fulfils customer needs, good documentation"
+  ]
+ },
+ {
+  "qid": 9,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "SE_CCC2143",
+  "type": "synthesis",
+  "source_slides": [
+   16,
+   17,
+   18
+  ],
+  "question": "A product vision must answer What, Who and Why. Show how Moore's template forces those answers, using the iLearn example.",
+  "reference_answer": "The vision is a simple statement of the product's essence answering what is to be developed, who the target customers/users are, and why customers should buy it. Moore's template structures this as FOR (target customer) WHO (need/opportunity) THE (product) is a (category) THAT (key benefit) UNLIKE (competitive alternative) OUR PRODUCT (differentiation). In iLearn: FOR teachers/educators WHO need to help students use web-based learning resources, THE iLearn system is an open learning environment THAT lets teachers configure resources, UNLIKE VLEs such as Moodle it focuses on the learning process rather than administration.",
+  "key_points": [
+   "vision answers What (product), Who (target customers/users), Why (reason to buy)",
+   "template: FOR/WHO/THE...is a/THAT/UNLIKE/OUR PRODUCT structure",
+   "iLearn: for teachers/educators needing web-based learning resources for students",
+   "differentiation vs Moodle-like VLEs: learning process focus, not administration; teacher-configured resources"
+  ]
+ },
+ {
+  "qid": 10,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "SE_CCC2143",
+  "type": "synthesis",
+  "source_slides": [
+   19,
+   20
+  ],
+  "question": "How should a product manager use domain experience, customer experience and prototyping when deciding what a product should become?",
+  "reference_answer": "Domain experience shows the support people need, from frustration with deficiencies and opportunities for improvement; customer experience from discussions with prospective customers reveals problems, constraints on buying, and needed attributes; prototyping lets the team explore an idea and its variations as an experiment before committing. The product manager, responsible for planning, development and marketing and acting as interface between team, organisation and customers, stays in regular contact with customers and makes developers aware of technology issues important to customers, balancing business, technology and customer experience.",
+  "key_points": [
+   "domain experience: frustration with deficiencies shows needed support/improvement opportunities",
+   "customer experience: discussions reveal problems, buying constraints, needed attributes",
+   "prototyping: explore idea/variations as experiment before committing",
+   "PM = interface team/organisation/customers, regular customer contact, balances business/technology/customer experience"
+  ]
+ },
+ {
+  "qid": 11,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "SE_CCC2143",
+  "type": "synthesis",
+  "source_slides": [
+   24,
+   25
+  ],
+  "question": "Why do the slides treat maintainability as critical and claim software engineering is cheaper in the long run?",
+  "reference_answer": "Maintainability means software can evolve to meet changing customer needs, critical because change is inevitable in a changing business environment. Most costs come from changing software after it goes into use, so SE methods that support evolution pay off over the life of the system; society also relies on software, so reliable, trustworthy systems must be produced economically and quickly.",
+  "key_points": [
+   "maintainability = can evolve to meet changing customer needs",
+   "change is inevitable in a changing business environment",
+   "most costs come from changing software after it goes into use",
+   "therefore SE methods pay off / cheaper in long run; reliable systems needed economically and quickly"
+  ]
+ },
+ {
+  "qid": 12,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "SE_CCC2143",
+  "type": "synthesis",
+  "source_slides": [
+   8,
+   23,
+   25
+  ],
+  "question": "Explain why professional software engineering is much more than writing code, connecting the scope of the discipline, who the software is for, and the fundamental process activities.",
+  "reference_answer": "SE is an engineering discipline concerned with all aspects of software production, from system specification through maintaining the system after use, including project management and developing supporting tools/methods/theories, within organisational and financial constraints. Professional software is used by someone other than its developer, usually built by teams and maintained/changed through its life, so extra information beyond code (guides, design documentation) is needed. All software processes share specification, development, validation and evolution.",
+  "key_points": [
+   "all aspects of production: specification through maintenance after use, incl. project management and supporting tools/methods",
+   "work within organisational and financial constraints",
+   "professional software: for others, team-built, maintained/changed through life; needs documentation/design info beyond code",
+   "four fundamental activities: specification, development, validation, evolution"
+  ]
+ },
+ {
+  "qid": 13,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "SE_CCC2143",
+  "type": "synthesis",
+  "source_slides": [
+   9,
+   13
+  ],
+  "question": "How do product lines and platforms let a company serve many different customers without building every system from scratch, and how does this relate to generic versus custom software?",
+  "reference_answer": "Generic software is stand-alone, sold on the open market to any customer; custom software is commissioned by one customer who specifies what it must do. Product lines share a common core with customer-specific adaptations per member, so custom systems can be built that generic products cannot, by adding customer-specific additions to the core. Platforms provide functionality on which new applications are built, e.g. Facebook and its apps adding features for businesses or groups.",
+  "key_points": [
+   "generic = open-market stand-alone for any customer; custom = commissioned/specified by one customer",
+   "product lines: common core plus customer-specific adaptations",
+   "core + additions enables custom systems generic products cannot provide",
+   "platforms: functionality others build apps on, e.g. Facebook apps"
+  ]
+ },
+ {
+  "qid": 14,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "ENT_BBC1033",
+  "type": "synthesis",
+  "source_slides": [
+   5,
+   12
+  ],
+  "question": "Map the four stages of the entrepreneurial process onto the practical steps of starting a small business given in the slides.",
+  "reference_answer": "Stage-by-stage mapping. (1) Explore the context (economic, political/legal, social and work environments, the rules of the game) maps to looking for pain points and analysing opportunity and context. (2) Identify opportunities (positive trends, pain points, competitive advantages) maps to generating ideas (design thinking) and evaluating them for personal fit, market and feasibility. (3) Start the venture (research feasibility, plan and organise, launch goals/marketing/systems) maps to arranging financing (own savings, credit cards, borrowing, selling part of ownership) and writing the business plan (executive summary, opportunity and context analysis, business description, financial projections, supporting documents). (4) Manage the venture (decide/adapt/measure, hire/train/motivate, growth finance/value/exit) has no direct counterpart in the small-business start-up steps, which end at the business plan; it is what follows launch.",
+  "key_points": [
+   "explore context -> find pain points, analyse opportunity/context",
+   "identify opportunities -> generate ideas (design thinking), evaluate personal fit/market/feasibility",
+   "start venture -> financing options + business plan areas, launch",
+   "manage venture (decide/adapt/measure, people, growth/exit) follows launch; no direct start-up-step counterpart"
+  ]
+ },
+ {
+  "qid": 15,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "ENT_BBC1033",
+  "type": "synthesis",
+  "source_slides": [
+   13,
+   14
+  ],
+  "question": "A student wants to sell affordable meals near campus. Walk through the four small-business strategy steps in the slides for this idea and state the key point at the end.",
+  "reference_answer": "1 Identify a business opportunity: students need affordable meals near campus. 2 Understand the market: target customers, preferences (affordable lunch sets, healthy meals or delivery) and competitors. 3 Assess feasibility: whether available resources, skills and funding (equipment, suppliers, capital) can implement it. 4 Evaluate economic viability: whether revenue covers costs and makes profit, estimating selling price, ingredient, packaging and delivery costs and expected sales. Key point: a good idea must address customer needs and have potential to operate sustainably.",
+  "key_points": [
+   "identify opportunity: customer need/problem (affordable meals near campus)",
+   "understand market: target customers, preferences, competitors",
+   "assess feasibility: resources, skills, funding/equipment/suppliers/capital available",
+   "evaluate viability: revenue vs costs/profit (price, ingredient/packaging/delivery costs, expected sales); must meet needs and operate sustainably"
+  ]
+ },
+ {
+  "qid": 16,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "ENT_BBC1033",
+  "type": "synthesis",
+  "source_slides": [
+   15,
+   16
+  ],
+  "question": "A small bakery has loyal customers but limited capital, online delivery demand is growing, and ingredient prices are rising. Build a SWOT-based action plan from the slides.",
+  "reference_answer": "From the scenario only: strength (internal) loyal customers; weakness (internal) limited capital; opportunity (external) growing online delivery demand; threat (external) rising ingredient prices. Action plan using the slides' SWOT uses: use the strength to take the opportunity - offer online ordering to the existing loyal base first, which needs little capital; address the weakness limiting performance - choose a low-cost ordering route and limit the online menu so capital and ingredient exposure stay small; respond to the threat - reprice or redesign items whose ingredient costs rose and track which online items stay profitable; use the findings to support planning and decision-making, checking after launch whether online orders cover their costs.",
+  "key_points": [
+   "scenario facts classified: loyal customers internal strength; limited capital internal weakness; online demand external opportunity; rising ingredient prices external threat (no assumed owner experience, workforce or competition)",
+   "use strength for opportunity: online ordering offered to loyal base",
+   "address weakness: low-cost route / limited menu under limited capital",
+   "respond to threat and measure: reprice/redesign costly items, check profitability; findings support planning"
+  ]
+ },
+ {
+  "qid": 17,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "ENT_BBC1033",
+  "type": "synthesis",
+  "source_slides": [
+   2,
+   6
+  ],
+  "question": "How does an entrepreneurial mindset explain why an entrepreneur sees a bike-sharing app opportunity where a small-business owner sees only a bike rental shop?",
+  "reference_answer": "An entrepreneurial mindset is an inclination to discover, evaluate and take advantage of opportunities, with curiosity to explore, ability to make connections and find resources, and interest in creating value for others; it shapes thinking, actions and feelings so opportunities are understood and acted on. The entrepreneur wants to change the world, thinks big with passion beyond profit and sees opportunity where others see risk (bike-sharing app and fleet), while the small-business owner wants to make a living, does what others already do and sees risk (bike rental shop).",
+  "key_points": [
+   "mindset = inclination to discover, evaluate, take advantage of opportunities",
+   "curiosity, making connections/finding resources, creating value for others; affects thinking/actions/feelings",
+   "entrepreneur: change the world, thinks big, passion beyond profit, sees opportunity where others see risk",
+   "small-business owner: make a living, does what others do, sees risk; bike-sharing app vs rental shop example"
+  ]
+ },
+ {
+  "qid": 18,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "ENT_BBC1033",
+  "type": "synthesis",
+  "source_slides": [
+   4,
+   5
+  ],
+  "question": "Given the failure statistics in the slides, explain why a side hustle can be a sensible path and what managing the venture then requires.",
+  "reference_answer": "Around 20% of start-ups fail in year one, often due to cash, while nearly 40% of US adults have a side hustle. Keeping the day job lowers risk, gives steady funding and higher survival - a hybrid path. Managing the venture then requires processes (decide, adapt, measure), people (hire, train, motivate) and growth decisions (finance, value, exit).",
+  "key_points": [
+   "around 20% of start-ups fail in year one, often cash",
+   "side hustle hybrid: keep day job, lower risk, steady funding, higher survival",
+   "nearly 40% of US adults have a side hustle (context statistic)",
+   "manage venture: decide/adapt/measure; hire/train/motivate; finance/value/exit"
+  ]
+ },
+ {
+  "qid": 19,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "ENT_BBC1033",
+  "type": "synthesis",
+  "source_slides": [
+   17,
+   18,
+   19
+  ],
+  "question": "Three small businesses - a retailer cutting overheads, a bakery making customised cakes, and a stall selling affordable meals only to university students - each use a different Porter strategy. Identify each strategy and how it creates advantage.",
+  "reference_answer": "Porter's framework gives cost leadership, differentiation and focus. The retailer uses cost leadership: lower operating costs than competitors via simple store layout and efficient inventory, reducing expenses/waste/overheads. The bakery uses differentiation: products perceived as distinctive and valuable, e.g. customised cakes and personalised service, quality, innovation and brand image. The student-meal stall uses focus: concentrating on a specific segment (university students), here cost focus with affordable meals rather than targeting all groups (differentiation focus would offer specialised products to the segment).",
+  "key_points": [
+   "Porter three strategies: cost leadership, differentiation, focus",
+   "retailer = cost leadership: lower operating costs, efficiency, less waste/overhead, simple layout/inventory",
+   "bakery = differentiation: distinctive/valuable offer, customised cakes, personalised service/quality/brand",
+   "student meals = focus (cost focus): specific segment, affordable, not all customer groups"
+  ]
+ },
+ {
+  "qid": 20,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "MGMT_RobbinsCh3",
+  "type": "synthesis",
+  "source_slides": [
+   5,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "question": "Use Amanda's standing-desk purchase to walk through the decision-making process from criteria to checking whether the decision worked.",
+  "reference_answer": "The eight steps are identify a problem, identify decision criteria, allocate weights, develop alternatives, analyse alternatives, select an alternative, implement it, and evaluate effectiveness. Amanda's criteria were durability, height range, electronic controls and customisation, weighted by importance (10/8/6/4); five desk alternatives were analysed against the weighted criteria and the highest-total alternative selected. Implementation means putting it into action, conveying it to those affected and getting commitment; evaluation checks whether the problem was resolved and, if not, what went wrong.",
+  "key_points": [
+   "eight steps in order (problem, criteria, weights, alternatives, analyse, select, implement, evaluate)",
+   "Amanda criteria durability/height range/electronic controls/customisation, weighted by priority",
+   "analyse alternatives with criteria; select highest total",
+   "implement: convey to affected people, get commitment; evaluate: problem resolved? if not, what went wrong"
+  ]
+ },
+ {
+  "qid": 21,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "MGMT_RobbinsCh3",
+  "type": "synthesis",
+  "source_slides": [
+   18,
+   40
+  ],
+  "question": "The rational model assumes a clear problem, a single goal and known alternatives and consequences. Explain what managers do instead when those assumptions fail, using the other approaches in the slides.",
+  "reference_answer": "Rational decision making is logical, consistent and value-maximising under assumptions: clear unambiguous problem, clear specific goal, awareness of all alternatives and consequences, best-interest choice. When that fails, managers satisfice (accept solutions that are good enough), use intuitive decision making based on experience, feelings and accumulated judgment, or use evidence-based management, deciding on the best available evidence.",
+  "key_points": [
+   "rational assumptions: clear problem, single clear goal, all alternatives/consequences known, maximise goal/organisation interest",
+   "satisficing: accept good-enough solutions",
+   "intuitive: experience, feelings, accumulated judgment",
+   "evidence-based management: best available evidence"
+  ]
+ },
+ {
+  "qid": 22,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "MGMT_RobbinsCh3",
+  "type": "synthesis",
+  "source_slides": [
+   21,
+   23,
+   24
+  ],
+  "question": "Classify two cases - a supervisor reordering standard supplies by a routine procedure, and a CEO entering an unfamiliar market with ambiguous information - and justify each classification with several characteristics from the slides.",
+  "reference_answer": "Reordering is a structured problem (straightforward, familiar, easily defined) handled by a programmed decision: repetitive/routine, lower managerial level, readily available information, clear specific goals, short time frame, relying on procedures/rules/policies. Market entry is unstructured (new/unusual, ambiguous or incomplete information) needing a nonprogrammed decision: unique/nonrecurring custom-made solution, upper level, vague goals, relatively long time frame, relying on judgment and creativity.",
+  "key_points": [
+   "structured problem + programmed decision: repetitive routine, procedure",
+   "programmed traits: lower level, information readily available, clear goals, short timeframe, procedures/rules/policies",
+   "unstructured problem + nonprogrammed: new/unusual, ambiguous/incomplete information, custom-made solution",
+   "nonprogrammed traits: upper level, vague goals, longer timeframe, judgment and creativity"
+  ]
+ },
+ {
+  "qid": 23,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "MGMT_RobbinsCh3",
+  "type": "synthesis",
+  "source_slides": [
+   12,
+   29,
+   30,
+   31
+  ],
+  "question": "Explain how anchoring, confirmation bias and availability bias could together distort the step of analysing alternatives.",
+  "reference_answer": "Analysing alternatives should use the criteria established earlier. Anchoring fixates the manager on initial information and ignores subsequent information; confirmation bias seeks information reaffirming past choices while discounting contradictory information; availability bias loses objectivity by focusing on the most recent events. Together the analysis overweights the first/recent/confirmatory evidence instead of scoring all alternatives against the criteria.",
+  "key_points": [
+   "analyse alternatives using criteria established in step 2",
+   "anchoring: fixate on initial information, ignore subsequent information",
+   "confirmation: seek reaffirming information, discount contradictory information",
+   "availability: focus on most recent events, lose objectivity; combined distortion of criteria-based analysis"
+  ]
+ },
+ {
+  "qid": 24,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "MGMT_RobbinsCh3",
+  "type": "synthesis",
+  "source_slides": [
+   33,
+   34,
+   37
+  ],
+  "question": "How can big data and AI improve managerial decisions without replacing human judgment, especially for unstructured problems?",
+  "reference_answer": "Big data (huge, complex/quantifiable data sets analysed with sophisticated processing) opened the door to AI, which replicates human reasoning beyond simple if-then processing and can learn. But collecting/analysing data for its own sake is wasted effort, human judgment is imperfect yet it is unwise to rely entirely on AI, especially in unstructured or uncertain environments. Integrating/augmenting human judgment with AI takes advantage of both strengths while mitigating the risks of relying on either alone.",
+  "key_points": [
+   "big data = huge complex quantifiable data sets, sophisticated analysis; enabled AI",
+   "AI replicates reasoning beyond if-then, can learn",
+   "data for its own sake is wasted effort; not wise to rely entirely on AI, especially unstructured/uncertain",
+   "augment/integrate human judgment + AI: strengths of both, mitigate risks of either"
+  ]
+ },
+ {
+  "qid": 25,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "MGMT_RobbinsCh3",
+  "type": "synthesis",
+  "source_slides": [
+   24,
+   25,
+   27
+  ],
+  "question": "Two managers face an ambiguous, nonprogrammed problem: one is directive, the other conceptual. Predict how each will approach it using the two style dimensions, and say which style fits the problem better and why.",
+  "reference_answer": "Styles differ by way of thinking (rational vs intuitive) and tolerance for ambiguity. Directive: rational, low tolerance for ambiguity; analytic: rational, high tolerance; conceptual: intuitive, high tolerance; behavioural: intuitive, low tolerance. A nonprogrammed problem is unstructured with ambiguous/incomplete information and relies on judgment and creativity, so the conceptual manager (intuitive, high ambiguity tolerance) fits better than the directive manager who seeks rationality and low ambiguity.",
+  "key_points": [
+   "two dimensions: way of thinking and tolerance for ambiguity",
+   "directive = rational + low tolerance; conceptual = intuitive + high tolerance (analytic/behavioural correctly placed if mentioned)",
+   "nonprogrammed: unstructured, ambiguous/incomplete information, judgment and creativity",
+   "conceptual fits better; directive seeks rationality/low ambiguity"
+  ]
+ },
+ {
+  "qid": 26,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "OS_CCC2123",
+  "type": "conceptual",
+  "source_slides": [
+   11,
+   12
+  ],
+  "question": "Why does giving each process its own memory space make multitasking possible, and what else must the OS coordinate for that to work?",
+  "reference_answer": "Each process has its own memory space and runs independently of other processes, allowing multitasking and concurrent execution because processes do not overwrite or disturb each other's code/data/resources. The OS manages them by allocating CPU time and system resources, they can communicate through inter-process communication mechanisms, and they can be created, terminated, paused and resumed.",
+  "key_points": [
+   "own memory space + independent running enables multitasking/concurrent execution",
+   "isolation: processes do not disturb each other's memory/resources",
+   "OS allocates CPU time and system resources among processes",
+   "IPC mechanisms for communication; processes can be created/paused/resumed/terminated"
+  ]
+ },
+ {
+  "qid": 27,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "OS_CCC2123",
+  "type": "conceptual",
+  "source_slides": [
+   19
+  ],
+  "question": "Why does the heap have no predetermined size, unlike a fixed data area?",
+  "reference_answer": "The heap is a dynamic memory area for allocating memory during program execution; data is allocated and deallocated as needed, so needs vary while running. For example a browser allocates heap memory for web pages, images and content that vary in size and are loaded as needed, so the size cannot be fixed in advance.",
+  "key_points": [
+   "heap = dynamic memory allocated during execution",
+   "allocated/deallocated as needed, no predetermined size",
+   "needs vary in size/timing, e.g. browser pages/images/content loaded as needed"
+  ]
+ },
+ {
+  "qid": 28,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "OS_CCC2123",
+  "type": "conceptual",
+  "source_slides": [
+   24,
+   25,
+   26,
+   28
+  ],
+  "question": "Why does a waiting process return to the ready state instead of going straight back to running when its event happens?",
+  "reference_answer": "Waiting means the process needs an event/resource (disk data, user input, network data). When it occurs the process again has what it needs except possibly the CPU: ready means fully prepared, waiting to use the CPU in the ready queue to be scheduled (S24; state diagram S28). Since in most operating systems only one process can be running on a core at a time (S25) and that core may be occupied, the returning process must wait for scheduling rather than run immediately.",
+  "key_points": [
+   "waiting = blocked on event/resource such as disk/user input/network",
+   "ready = has all resources except CPU, in ready queue to be scheduled",
+   "CPU may be occupied / one running per core, so scheduling decides",
+   "therefore returns to ready, not directly running"
+  ]
+ },
+ {
+  "qid": 29,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "OS_CCC2123",
+  "type": "conceptual",
+  "source_slides": [
+   31,
+   33,
+   34
+  ],
+  "question": "With Word, PDF, printing and background processes all present, why does the OS need a Process Control Block for each process?",
+  "reference_answer": "The OS cannot identify and manage each process without knowing each process's identity. The PCB is a data structure, like a profile/record for each process, storing the information needed to manage scheduling of that process. Whenever a user triggers a process (e.g. a print command) a PCB is created and used by the OS to execute and manage it when the OS is free.",
+  "key_points": [
+   "many simultaneous processes need identity/management information",
+   "PCB = data structure/profile/record storing information needed to manage/schedule the process",
+   "a PCB is created when a process is triggered, e.g. print command",
+   "OS uses PCB to execute/manage process when free"
+  ]
+ },
+ {
+  "qid": 30,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "OS_CCC2123",
+  "type": "conceptual",
+  "source_slides": [
+   24,
+   25
+  ],
+  "question": "Why can only one process be in the running state on a CPU core at a time, and what happens when it is interrupted or completes?",
+  "reference_answer": "Running means the process is actively being executed on the CPU, currently using the CPU to execute its instructions. A core executes one instruction stream at a time, so in most operating systems only one process can be in the running state on a core at any given time; other prepared processes wait in the ready queue. Once the running process completes or is interrupted, it moves to a different state and the scheduler can dispatch a ready process onto the freed core.",
+  "key_points": [
+   "running = actively executed, currently using CPU for its instructions",
+   "one running process per core because a core executes one instruction stream at a time; others wait ready",
+   "on completion/interruption it moves state and scheduler can dispatch a ready process"
+  ]
+ },
+ {
+  "qid": 31,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "OS_CCC2123",
+  "type": "conceptual",
+  "source_slides": [
+   29
+  ],
+  "question": "Why would an OS move a process into a suspended state in secondary memory instead of keeping it in main memory?",
+  "reference_answer": "Suspended is an additional state in some OS: a process temporarily paused and stored in secondary memory (like a hard disk) due to low memory or a system decision to free up resources. A ready-suspended process is ready to run as soon as it is brought back into main memory, so suspension frees main memory without terminating the process.",
+  "key_points": [
+   "suspended = temporarily paused, stored in secondary memory/hard disk",
+   "reason: low memory or system decision to free up resources",
+   "ready suspended = ready to run once brought back to main memory",
+   "process preserved, not terminated"
+  ]
+ },
+ {
+  "qid": 32,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "SE_CCC2143",
+  "type": "conceptual",
+  "source_slides": [
+   6
+  ],
+  "question": "Why do the slides say programming is not enough and that you must know what to do first?",
+  "reference_answer": "Doing your best is not enough; you must know what to do, then do your best (Deming), and a wise person avoids a problem rather than only solving it (Einstein). So the solution is software engineering: understanding the problem/requirements before coding avoids building the wrong thing well.",
+  "key_points": [
+   "know what to do first, then do your best (Deming idea)",
+   "avoid the problem rather than only solve it (Einstein idea)",
+   "solution named: software engineering",
+   "implication: understand problem before coding, not code first"
+  ]
+ },
+ {
+  "qid": 33,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "SE_CCC2143",
+  "type": "conceptual",
+  "source_slides": [
+   8
+  ],
+  "question": "Why must software engineers work within organisational and financial constraints instead of always using the technically best solution?",
+  "reference_answer": "Engineering discipline means making things work, applying theories, methods and tools selectively, and looking for solutions even when no applicable theory exists. Engineers work within organisational and financial constraints, so a solution must be deliverable by the organisation at acceptable cost, not just technically ideal.",
+  "key_points": [
+   "engineers make things work, apply theories/methods/tools selectively",
+   "find solutions even when no theory applies",
+   "work within organisational and financial constraints",
+   "therefore feasible/affordable solution over purely technical ideal"
+  ]
+ },
+ {
+  "qid": 34,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "SE_CCC2143",
+  "type": "conceptual",
+  "source_slides": [
+   12
+  ],
+  "question": "Why is rapid delivery essential in product software engineering?",
+  "reference_answer": "Product SE starts from a business opportunity; the goal is to develop a product to exploit it and sell to customers, with the company controlling timescale, features and change. Features must realise the opportunity and be useful to customers, and rapid delivery is essential to capture the market before the opportunity is taken.",
+  "key_points": [
+   "starts from business opportunity, goal sell product to customers",
+   "company decides timescale/features/when product changes",
+   "features realise opportunity and are useful to customers",
+   "rapid delivery essential to capture the market"
+  ]
+ },
+ {
+  "qid": 35,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "SE_CCC2143",
+  "type": "conceptual",
+  "source_slides": [
+   19
+  ],
+  "question": "Why build a prototype and play around with it before committing to a product vision?",
+  "reference_answer": "Prototyping is an information source for the vision: build a prototype as an experiment to explore an idea and its variations before committing. Exploring cheaply first reveals what works and what users need, reducing the risk of committing the full product to a wrong idea.",
+  "key_points": [
+   "prototype = experiment to explore idea and variations",
+   "done before committing",
+   "purpose: learn/reduce risk of wrong commitment (consistent with slides)"
+  ]
+ },
+ {
+  "qid": 36,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "SE_CCC2143",
+  "type": "conceptual",
+  "source_slides": [
+   23
+  ],
+  "question": "Why does professional software need guides and design documentation, while a program you write only for yourself may not?",
+  "reference_answer": "Professional software is intended for use by someone other than its developer, usually developed by teams and maintained and changed throughout its life; SE supports specification, design and evolution, which personal programming rarely needs. Writing for yourself, no one else will use it so guides/design documentation are unnecessary; writing software other people use and other engineers change requires additional information as well as the code.",
+  "key_points": [
+   "professional: used by others, team-developed, maintained/changed through life",
+   "needs specification/design/evolution support",
+   "amateur/personal: only self uses it, no guides/design docs needed",
+   "others using/changing it requires information beyond code"
+  ]
+ },
+ {
+  "qid": 37,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "SE_CCC2143",
+  "type": "conceptual",
+  "source_slides": [
+   27
+  ],
+  "question": "Why are heterogeneity and security/trust listed as general issues affecting all software, and what must engineers do about each?",
+  "reference_answer": "Heterogeneity: software must be dependable and flexible enough to cope with different systems and hardware it runs across. Security and trust: remote systems (web page or service interfaces) must be protected from malicious users and information kept secure.",
+  "key_points": [
+   "heterogeneity: cope with different systems and hardware, dependable/flexible software",
+   "security/trust: protect remote systems (web/service interfaces) from malicious users, keep information secure"
+  ]
+ },
+ {
+  "qid": 38,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "SE_CCC2143",
+  "type": "conceptual",
+  "source_slides": [
+   28
+  ],
+  "question": "Why does the type of application decide which software engineering methods matter most?",
+  "reference_answer": "The type of application is the most significant factor in deciding which SE methods and techniques matter most, because types differ greatly: stand-alone, interactive transaction-based, embedded control, batch processing, entertainment, data collection, modelling/simulation and systems of systems each impose different demands, so method choice must fit the application type.",
+  "key_points": [
+   "application type = most significant factor for method/technique choice",
+   "types named, e.g. stand-alone, transaction-based, embedded control, batch, entertainment, data collection, simulation, systems of systems",
+   "different types impose different demands, so methods must fit type"
+  ]
+ },
+ {
+  "qid": 39,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "ENT_BBC1033",
+  "type": "conceptual",
+  "source_slides": [
+   4
+  ],
+  "question": "Why are entrepreneurial firms called agents of change, and how does that help the wider economy?",
+  "reference_answer": "Through ideas and innovation, 'creative destruction' makes entrepreneurial firms agents of change. New firms keep markets competitive and raise efficiency, contributing to economic growth; job creation is large, with 63% of new jobs since 1995 from small businesses (46% of the private workforce).",
+  "key_points": [
+   "ideas/innovation and creative destruction make them agents of change",
+   "new firms keep markets competitive, raise efficiency",
+   "economic growth contribution",
+   "job creation: 63% of new jobs since 1995 from small businesses / 46% of private workforce"
+  ]
+ },
+ {
+  "qid": 40,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "ENT_BBC1033",
+  "type": "conceptual",
+  "source_slides": [
+   6
+  ],
+  "question": "Why does having an entrepreneurial mindset matter for a person's outcomes, beyond just having a business idea?",
+  "reference_answer": "The mindset is an inclination to discover, evaluate and take advantage of opportunities, with curiosity to explore, ability to make connections and find resources to take action, and interest in creating value for others. It impacts thinking, actions and feelings, leading to better understanding of opportunities, taking action when they appear, and personal fulfilment from the work.",
+  "key_points": [
+   "inclination to discover/evaluate/take advantage of opportunities",
+   "curiosity, connections/resources for action, creating value for others",
+   "impacts thinking, actions, feelings",
+   "better opportunity understanding, action-taking, personal fulfilment"
+  ]
+ },
+ {
+  "qid": 41,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "ENT_BBC1033",
+  "type": "conceptual",
+  "source_slides": [
+   14
+  ],
+  "question": "Why must a business idea pass both a feasibility assessment and an economic viability evaluation? What different question does each answer?",
+  "reference_answer": "Feasibility asks whether the idea can be implemented with available resources, skills and funding (equipment, suppliers, capital). Viability asks whether it can generate sufficient revenue to cover costs and make a profit (price, ingredient/packaging/delivery costs, expected sales). An idea can be buildable but unprofitable, or profitable on paper but impossible with current resources; a good idea must address customer needs and operate sustainably.",
+  "key_points": [
+   "feasibility: implementable with available resources/skills/funding",
+   "viability: revenue covers costs and makes profit",
+   "different failure modes: buildable-but-unprofitable vs profitable-but-not-implementable",
+   "good idea meets customer needs and operates sustainably"
+  ]
+ },
+ {
+  "qid": 42,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "ENT_BBC1033",
+  "type": "conceptual",
+  "source_slides": [
+   4
+  ],
+  "question": "Why does keeping a day job while running a side hustle raise the chance of survival?",
+  "reference_answer": "Around 20% of start-ups fail in year one, often due to cash. A side hustle is a hybrid path: keep the day job for lower risk and steady funding, which supports the venture through the risky early period and gives higher survival; nearly 40% of US adults have a side hustle.",
+  "key_points": [
+   "~20% start-ups fail in year one, often cash",
+   "side hustle = hybrid path, keep day job",
+   "lower risk + steady funding",
+   "higher survival (40% US adults statistic optional)"
+  ]
+ },
+ {
+  "qid": 43,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "ENT_BBC1033",
+  "type": "conceptual",
+  "source_slides": [
+   9
+  ],
+  "question": "Why is creativity alone not enough for entrepreneurship - what does innovation add?",
+  "reference_answer": "Creativity is the ability to develop new ideas and discover new ways of looking at problems and opportunities. Innovation is the ability to apply creative solutions to those problems and opportunities to enhance people's lives or enrich society. The slide does not say unapplied ideas have no value at all; it defines innovation by application, so an idea that is never applied does not yet deliver the enhancement innovation is defined by.",
+  "key_points": [
+   "creativity: develop new ideas, new ways of looking at problems/opportunities",
+   "innovation: apply creative solutions to problems/opportunities",
+   "purpose: enhance people's lives / enrich society",
+   "unapplied ideas do not yet deliver the defined benefit until implemented (not: no value at all)"
+  ]
+ },
+ {
+  "qid": 44,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "ENT_BBC1033",
+  "type": "conceptual",
+  "source_slides": [
+   19
+  ],
+  "question": "Why can concentrating on one specific market segment help a small business compete?",
+  "reference_answer": "A focus strategy concentrates on a specific market segment or customer group, either cost focus (serving the segment at lower cost) or differentiation focus (specialised products/services for the segment), e.g. affordable meals for university students rather than all groups. Concentrating lets a small business tailor cost/offer to that segment's needs instead of spreading limited resources across everyone.",
+  "key_points": [
+   "focus = concentrate on specific segment/customer group",
+   "cost focus vs differentiation focus distinguished",
+   "example: affordable meals for university students, not all groups",
+   "tailoring to segment vs spreading limited resources (consistent reasoning)"
+  ]
+ },
+ {
+  "qid": 45,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "MGMT_RobbinsCh3",
+  "type": "conceptual",
+  "source_slides": [
+   8,
+   9
+  ],
+  "question": "Why allocate weights to decision criteria instead of treating every criterion as equally important?",
+  "reference_answer": "If relevant criteria are not equally important, the decision maker must weight them to give them the correct priority in the decision. In Amanda's desk choice durability (10) mattered more than height range (8), electronic control (6) and customisation (4), so weighted analysis reflects real priorities rather than counting all criteria the same.",
+  "key_points": [
+   "criteria are not equally important",
+   "weights give correct priority in the decision",
+   "Amanda example weights: durability 10, height 8, electronic 6, customisation 4 (or equivalent)",
+   "unweighted analysis would misrepresent priorities"
+  ]
+ },
+ {
+  "qid": 46,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "MGMT_RobbinsCh3",
+  "type": "conceptual",
+  "source_slides": [
+   15
+  ],
+  "question": "Why is evaluating decision effectiveness a separate final step instead of assuming the chosen alternative worked?",
+  "reference_answer": "Step 8 evaluates the result/outcome to see whether the problem was resolved. If it was not resolved, the manager asks what went wrong, which feeds learning and correction; selecting and implementing an alternative does not guarantee the original discrepancy between existing and desired condition is gone.",
+  "key_points": [
+   "evaluate result/outcome: was problem resolved?",
+   "if not resolved, ask what went wrong",
+   "selection/implementation does not guarantee success; feedback/correction needed"
+  ]
+ },
+ {
+  "qid": 47,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "MGMT_RobbinsCh3",
+  "type": "conceptual",
+  "source_slides": [
+   14
+  ],
+  "question": "Why does implementing a decision require conveying it to those affected and getting their commitment, not just announcing it?",
+  "reference_answer": "Implementation is putting the chosen alternative into action. The slides say to convey the decision to those affected and get their commitment to it, because the people who must carry it out need to understand and support it for the alternative to actually happen as intended.",
+  "key_points": [
+   "implement = put chosen alternative into action",
+   "convey decision to those affected",
+   "get their commitment",
+   "commitment/understanding needed for execution as intended"
+  ]
+ },
+ {
+  "qid": 48,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "MGMT_RobbinsCh3",
+  "type": "conceptual",
+  "source_slides": [
+   32
+  ],
+  "question": "Why is continuing a failing project just because a lot has already been spent a decision error?",
+  "reference_answer": "This is the sunk costs error: forgetting that current actions cannot influence past events and relate only to future consequences. Money already spent is gone whatever is decided now, so the decision should compare future costs and benefits, not try to justify past spending.",
+  "key_points": [
+   "named sunk costs error",
+   "current actions cannot influence past events",
+   "decisions relate only to future consequences",
+   "compare future costs/benefits, past spend is irrelevant"
+  ]
+ },
+ {
+  "qid": 49,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "MGMT_RobbinsCh3",
+  "type": "conceptual",
+  "source_slides": [
+   34,
+   45
+  ],
+  "question": "Why is collecting and analysing big data for its own sake wasted effort?",
+  "reference_answer": "Big data is the vast amount of quantifiable data that can be analysed by highly sophisticated data processing, and it can be a powerful tool in decision making. But collecting and analysing data for data's sake is wasted effort: data only helps when it is tempered with good judgment and directed at the decision/problem, otherwise effort is spent with no better decision.",
+  "key_points": [
+   "big data: vast quantifiable data, sophisticated processing, powerful decision tool",
+   "collecting/analysing for data's sake = wasted effort",
+   "must be directed at decision/problem and tempered with good judgment"
+  ]
+ },
+ {
+  "qid": 50,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "MGMT_RobbinsCh3",
+  "type": "conceptual",
+  "source_slides": [
+   18,
+   19
+  ],
+  "question": "Explain the difference in basis between rational and intuitive decision making, and when each basis is available to a manager.",
+  "reference_answer": "Rational decision making makes logical, consistent choices that maximise value, assuming a clear problem, specific goal and known alternatives/consequences. Intuitive decision making is based on experience, feelings and accumulated judgment. Rational analysis is available when the problem/goal/alternatives are clear; intuition is what a manager draws on from accumulated experience, including when full analysis is not possible.",
+  "key_points": [
+   "rational: logical, consistent, maximise value",
+   "rational assumptions: clear problem/goal, alternatives and consequences known",
+   "intuitive: experience, feelings, accumulated judgment",
+   "availability contrast: clear analysable situation vs experience-based judgment"
+  ]
+ },
+ {
+  "qid": 51,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "OS_CCC2123",
+  "type": "comparison",
+  "source_slides": [
+   6,
+   11
+  ],
+  "question": "Compare a program and a process: state, location, activity and what each consists of.",
+  "reference_answer": "A program is a static collection of code and data stored on disk, usually an executable file, a set of developer-written instructions; it is not active and does nothing until loaded into memory. A process is an independent program/task being executed, consisting of code, data and system resources, with its own memory space running independently, enabling multitasking/concurrent execution.",
+  "key_points": [
+   "program: static code/data on disk, executable file, inactive until loaded",
+   "process: program/task being executed",
+   "process consists of code + data + system resources",
+   "own memory space, independent, multitasking/concurrent execution"
+  ]
+ },
+ {
+  "qid": 52,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "OS_CCC2123",
+  "type": "comparison",
+  "source_slides": [
+   24,
+   26
+  ],
+  "question": "Compare the ready state and the waiting state: what is each process lacking, and what event moves it on?",
+  "reference_answer": "A ready process is fully prepared, has all resources it needs except the CPU, and waits in the ready queue to be scheduled; it moves on when the OS schedules it onto the CPU. A waiting process lacks a specific event/resource (disk data, user input, network data); when that event occurs it returns to the ready state.",
+  "key_points": [
+   "ready: lacks only CPU, fully prepared, ready queue",
+   "ready moves on by being scheduled on CPU",
+   "waiting: lacks event/resource (disk/input/network examples)",
+   "waiting returns to ready when event occurs"
+  ]
+ },
+ {
+  "qid": 53,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "OS_CCC2123",
+  "type": "comparison",
+  "source_slides": [
+   19,
+   20
+  ],
+  "question": "Compare heap and stack memory: purpose, how space is obtained/released, and size behaviour.",
+  "reference_answer": "The heap is dynamic memory for allocating during execution; data is allocated and deallocated as needed with no predetermined size (browser pages/images varying in size). The stack manages function calls and local variables as LIFO: a frame with locals/parameters is created when a function is called and removed when it exits.",
+  "key_points": [
+   "heap: dynamic allocation during execution, allocate/deallocate as needed",
+   "heap size not predetermined / varies",
+   "stack: function calls and local variables, LIFO",
+   "stack frame created on call (locals/parameters), removed on exit"
+  ]
+ },
+ {
+  "qid": 54,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "OS_CCC2123",
+  "type": "comparison",
+  "source_slides": [
+   17,
+   18
+  ],
+  "question": "Compare the text section and the data section of a process: contents, changeability and an example of each.",
+  "reference_answer": "Text contains the executable code/instructions the CPU executes, typically read-only to prevent accidental modification, e.g. word-processor code for opening/saving/formatting. Data includes global and static variables with predefined size, persistent data shared across parts of the code throughout execution, e.g. a game's player score, settings and world state. Changeability is the sharp contrast: text is read-only, while data variable values can and do change during execution (the score changes as the game is played) even though their size is predefined.",
+  "key_points": [
+   "text: executable instructions, read-only vs accidental modification",
+   "data: global/static variables, predefined size, persists and shared, values can change during execution",
+   "examples: word-processor functions vs game score/settings/world state"
+  ]
+ },
+ {
+  "qid": 55,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "OS_CCC2123",
+  "type": "comparison",
+  "source_slides": [
+   46
+  ],
+  "question": "Compare First-Come First-Served and Shortest Job Next scheduling: selection rule and the goal each serves best.",
+  "reference_answer": "FCFS allocates CPU in the order processes arrive in the ready queue; the first to arrive is first executed. The slide states no optimisation goal for FCFS - it preserves arrival order. SJN (Shortest Job First) selects the process with the shortest expected execution time/CPU burst to run next; it optimises minimum average waiting time and suits batch processing environments.",
+  "key_points": [
+   "FCFS: arrival order in ready queue, first arrived first executed",
+   "SJN/SJF: shortest expected execution time/CPU burst next",
+   "SJN optimises minimum average waiting time, suitable for batch processing",
+   "FCFS: no optimisation goal stated in slides; preserves arrival order (invented goals not credited)"
+  ]
+ },
+ {
+  "qid": 56,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "OS_CCC2123",
+  "type": "comparison",
+  "source_slides": [
+   46,
+   47
+  ],
+  "question": "Compare Round Robin and Multilevel Feedback Queues: how CPU time is shared and whether a process's priority can change.",
+  "reference_answer": "Round Robin is time-sharing: each process gets a fixed time quantum, and when it expires the process moves to the end of the ready queue while the next process gets CPU time, so priority/order simply cycles. MLFQ is dynamic with multiple queues of different priorities: processes start in the highest-priority queue and move to lower-priority queues after using their time quantum or being blocked, so priority changes based on behaviour.",
+  "key_points": [
+   "RR: fixed time quantum per process, then end of ready queue, next process runs",
+   "RR cycles fairly, no priority change described",
+   "MLFQ: multiple queues with different priorities, dynamic",
+   "MLFQ: start highest priority, move down after using quantum or being blocked"
+  ]
+ },
+ {
+  "qid": 57,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "SE_CCC2143",
+  "type": "comparison",
+  "source_slides": [
+   9,
+   12
+  ],
+  "question": "Compare generic software and custom software: who it is built for, who specifies it, and who builds it.",
+  "reference_answer": "Generic software is stand-alone, sold on the open market to any customer who can buy it (governments, businesses, consumers), designed to support a business function. Nobody commissions it: the developer/company identifies a business opportunity and itself decides the features, timescale and when the product changes (S12), then builds it for the open market. Custom software is commissioned by a particular customer who specifies what it must do, built by an in-house team or external company as a one-off system based on that customer's requirements.",
+  "key_points": [
+   "generic: stand-alone, open market, any customer",
+   "custom: commissioned by particular customer who specifies requirements",
+   "custom built in-house or external company, one-off based on requirements",
+   "generic: developer/company decides features/timescale from a business opportunity (S12); designed to support a business function, sold to governments/businesses/consumers"
+  ]
+ },
+ {
+  "qid": 58,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "SE_CCC2143",
+  "type": "comparison",
+  "source_slides": [
+   11,
+   12
+  ],
+  "question": "Compare project-based and product-based software engineering: starting point, who controls change, and lifetime/delivery pressure.",
+  "reference_answer": "Project-based starts from requirements owned by an external client supporting their business; the customer may change requirements at any time and the contractor must change the software to match; lifetime is long, the customer pays for support and decides when it ends. Product-based starts from a business opportunity; the company decides timescale, features and when the product changes, delivering features that realise the opportunity and are useful to customers, with rapid delivery essential to capture the market.",
+  "key_points": [
+   "project: external client requirements/business problem; product: business opportunity",
+   "project: customer changes requirements anytime, contractor adapts; product: company controls timescale/features/change",
+   "project lifetime long, customer pays support/decides end",
+   "product: rapid delivery essential to capture market"
+  ]
+ },
+ {
+  "qid": 59,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "SE_CCC2143",
+  "type": "comparison",
+  "source_slides": [
+   14
+  ],
+  "question": "Compare stand-alone, hybrid and service-based (SaaS) execution models: where functionality and user data live in each.",
+  "reference_answer": "Stand-alone products run entirely on the customer's computer (interface, functionality, user data there). With high-speed networking the customer computer can act as client: hybrid products keep interface and partial functionality/user data locally with additional functionality, data backups and product updates on vendor servers. Service-based SaaS keeps only the interface (browser/app) on the user's computer, with product functionality and user data on the vendor's servers; the slide diagram does not explicitly label updates in the SaaS column, so updates are not claimed for SaaS here.",
+  "key_points": [
+   "stand-alone: entirely on customer computer (functionality + data)",
+   "hybrid: partial functionality/data local, additional functionality/backups/updates on vendor servers",
+   "SaaS: interface only locally (browser/app), functionality + user data on vendor servers (updates not explicitly labelled for SaaS in diagram)",
+   "enabled by high-speed networking / client-server split"
+  ]
+ },
+ {
+  "qid": 60,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "SE_CCC2143",
+  "type": "comparison",
+  "source_slides": [
+   13
+  ],
+  "question": "Compare product lines and platforms, with the example given for platforms.",
+  "reference_answer": "Product lines are products sharing a common core with customer-specific adaptations per member (Product A/B/C on a common core), enabling custom systems generic products cannot provide. Platforms are functionality on which new applications are built, e.g. Facebook and its Facebook apps, where apps add features for businesses or groups on top of the platform.",
+  "key_points": [
+   "product lines: shared common core + customer-specific adaptations per member",
+   "enable custom systems beyond generic products",
+   "platforms: functionality new applications are built on",
+   "example Facebook platform with apps adding features for businesses/groups"
+  ]
+ },
+ {
+  "qid": 61,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "SE_CCC2143",
+  "type": "comparison",
+  "source_slides": [
+   23
+  ],
+  "question": "Compare amateur (personal) programming and professional software development: audience, teamwork, lifespan and documentation.",
+  "reference_answer": "Amateur: writing a program for yourself; no one else will use it, so program guides/design documentation are not needed. Professional: software intended for use by someone other than its developer, usually developed by teams, maintained and changed throughout its life; other engineers change it, so additional information as well as code must be provided, and SE supports specification, design and evolution which personal programming rarely needs.",
+  "key_points": [
+   "amateur: for self only, no guides/design docs needed",
+   "professional: for others, team-developed",
+   "maintained/changed throughout life by other engineers",
+   "needs additional information beyond code; specification/design/evolution"
+  ]
+ },
+ {
+  "qid": 62,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "SE_CCC2143",
+  "type": "comparison",
+  "source_slides": [
+   26
+  ],
+  "question": "Compare computer science, software engineering and systems engineering: focus of each and how they relate.",
+  "reference_answer": "Computer science covers theories and methods behind computers and software; SE handles the practical problems of producing software (theory vs practice), and some CS is essential to SE like physics for electrical engineers, though CS theory suits small programs not always large complex problems. Systems engineering covers all aspects of developing and evolving complex systems where software plays a major role, including hardware, policy/process design and deployment; it specifies the system, defines architecture and integrates the parts.",
+  "key_points": [
+   "CS: theories/methods behind computers and software",
+   "SE: practical problems of producing software; CS essential like physics for EE, theory may not scale to large problems",
+   "systems engineering: whole complex system, hardware/policy/process/deployment",
+   "systems eng specifies system, defines architecture, integrates parts"
+  ]
+ },
+ {
+  "qid": 63,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "ENT_BBC1033",
+  "type": "comparison",
+  "source_slides": [
+   2
+  ],
+  "question": "Compare an entrepreneur and a small-business owner: goal, attitude to risk/opportunity, and the bike example.",
+  "reference_answer": "Entrepreneur: wants to change the world, thinks big, passion beyond profit, sees opportunity where others see risk, e.g. a bike-sharing app and fleet. Small-business owner: wants to make a living, does what others already do, sees risk, e.g. opens a bike rental shop. Entrepreneurship itself is starting new businesses in response to opportunities by changing/transforming/introducing products or services.",
+  "key_points": [
+   "entrepreneur: change world, think big, passion beyond profit",
+   "sees opportunity where others see risk; bike-sharing app/fleet",
+   "owner: make a living, does what others do, sees risk; bike rental shop",
+   "entrepreneurship = new businesses responding to opportunities, new/changed products/services"
+  ]
+ },
+ {
+  "qid": 64,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "ENT_BBC1033",
+  "type": "comparison",
+  "source_slides": [
+   9
+  ],
+  "question": "Compare creativity and innovation precisely as defined in the slides, and give the purpose clause that distinguishes innovation.",
+  "reference_answer": "Creativity is the ability to develop new ideas and discover new ways of looking at problems and opportunities. Innovation is the ability to apply creative solutions to those problems and opportunities in order to enhance people's lives or enrich society. So creativity generates the new idea/view; innovation applies it for human/social benefit.",
+  "key_points": [
+   "creativity: develop new ideas, new ways of looking at problems/opportunities",
+   "innovation: apply creative solutions to problems/opportunities",
+   "purpose: enhance people's lives or enrich society",
+   "idea generation vs application distinction"
+  ]
+ },
+ {
+  "qid": 65,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "ENT_BBC1033",
+  "type": "comparison",
+  "source_slides": [
+   17,
+   18
+  ],
+  "question": "Compare cost leadership and differentiation strategies: basis of advantage, typical actions, and the slide examples.",
+  "reference_answer": "Cost leadership competes by maintaining lower operating costs than competitors: reduce unnecessary expenses, improve operational efficiency, minimise waste, control overheads; e.g. a small retailer with simple store layout and efficient inventory management. Differentiation offers products/services customers perceive as distinctive and valuable: improve quality, excellent customer service, innovative products, distinctive brand; e.g. a bakery with customised cakes and personalised service.",
+  "key_points": [
+   "cost leadership: lower operating costs than competitors",
+   "actions: cut expenses, efficiency, minimise waste, control overheads; retailer layout/inventory example",
+   "differentiation: distinctive/valuable perceived offer",
+   "actions: quality, service, innovative products, brand; bakery customised cakes/personalised service example"
+  ]
+ },
+ {
+  "qid": 66,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "ENT_BBC1033",
+  "type": "comparison",
+  "source_slides": [
+   18,
+   19
+  ],
+  "question": "Compare differentiation strategy and focus strategy: how wide is the target market and where does advantage come from?",
+  "reference_answer": "Differentiation offers products/services customers perceive as distinctive and valuable (quality, service, innovation, brand), e.g. a bakery's customised cakes and personalised service; the slide defines it by distinctiveness and does not specify how wide its target market is. Focus explicitly concentrates on a specific market segment/customer group, via cost focus (segment served at lower cost) or differentiation focus (specialised products/services for the segment), e.g. affordable meals for university students rather than all groups. So advantage comes from distinctiveness in one, and from segment concentration in the other; only focus is defined as segment-restricted.",
+  "key_points": [
+   "differentiation: distinctive/valuable offer; target-market width not specified in slide (not: unrestricted)",
+   "quality/service/innovation/brand actions, bakery example",
+   "focus: specific segment/customer group",
+   "cost focus vs differentiation focus; student meals example"
+  ]
+ },
+ {
+  "qid": 67,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "ENT_BBC1033",
+  "type": "comparison",
+  "source_slides": [
+   19
+  ],
+  "question": "Compare cost focus and differentiation focus within a focus strategy, using a student-food business to illustrate both.",
+  "reference_answer": "Both concentrate on a specific segment. Cost focus serves that segment at lower cost, e.g. affordable meals for university students rather than all customer groups. Differentiation focus offers specialised products/services to the segment, e.g. meals specially designed for students' needs/preferences rather than generic meals, competing on specialised fit instead of lowest cost.",
+  "key_points": [
+   "both: concentration on specific market segment/group",
+   "cost focus: serve segment at lower cost, affordable student meals example",
+   "differentiation focus: specialised products/services for segment",
+   "advantage source: lower cost vs specialised fit"
+  ]
+ },
+ {
+  "qid": 68,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "ENT_BBC1033",
+  "type": "comparison",
+  "source_slides": [
+   15
+  ],
+  "question": "Compare the internal and external elements of SWOT, with the small-business examples from the slides.",
+  "reference_answer": "SWOT identifies internal strengths and weaknesses and external opportunities and threats. Strengths are internal advantages (experienced owner, loyal customers); weaknesses internal limitations (limited capital, small workforce). Opportunities are external factors that may benefit the business (growing demand for online food delivery); threats external factors that may negatively affect it (increasing competition, rising ingredient prices).",
+  "key_points": [
+   "strengths/weaknesses internal; opportunities/threats external",
+   "strength example experienced owner/loyal customers; weakness limited capital/small workforce",
+   "opportunity example growing online food delivery demand",
+   "threat example increasing competition/rising ingredient prices"
+  ]
+ },
+ {
+  "qid": 69,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "ENT_BBC1033",
+  "type": "comparison",
+  "source_slides": [
+   12
+  ],
+  "question": "Compare two financing options from the slides: borrowing money versus selling part of the ownership. What does the founder give up in each case?",
+  "reference_answer": "Financing options include own savings, credit cards, borrow and repay with interest, and sell part of ownership. Borrowing must be repaid with interest, so the founder gives up future cash (principal plus interest) but keeps ownership. Selling part of ownership raises money without a repayment obligation, but the founder gives up that share of ownership and of future value; whether control also transfers depends on how much is sold and on the terms - selling a part does not necessarily transfer control.",
+  "key_points": [
+   "options include own savings/credit cards (context)",
+   "borrow: repay with interest, cash cost, ownership kept",
+   "sell part of ownership: no repayment obligation, give up ownership share/future value; control transfer depends on share and terms, not automatic",
+   "contrast cash repayment obligation vs ownership dilution"
+  ]
+ },
+ {
+  "qid": 70,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "MGMT_RobbinsCh3",
+  "type": "comparison",
+  "source_slides": [
+   18,
+   19,
+   40
+  ],
+  "question": "Compare rational, intuitive and evidence-based decision making by what the decision rests on.",
+  "reference_answer": "Rational: logical, consistent, value-maximising choices assuming clear problem/goal and known alternatives/consequences. Intuitive: decisions based on experience, feelings and accumulated judgment. Evidence-based management: decisions based on the best available evidence. (Satisficing, accepting good-enough solutions, is the fourth approach.)",
+  "key_points": [
+   "rational rests on logic/consistency/value maximisation with clear assumptions",
+   "intuitive rests on experience, feelings, accumulated judgment",
+   "evidence-based rests on best available evidence",
+   "satisficing = good-enough solutions (if mentioned, correct)"
+  ]
+ },
+ {
+  "qid": 71,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "MGMT_RobbinsCh3",
+  "type": "comparison",
+  "source_slides": [
+   21,
+   23,
+   24
+  ],
+  "question": "Compare programmed and nonprogrammed decisions across problem type, level, frequency, information, goals, time frame and solution basis.",
+  "reference_answer": "Programmed: structured problems (straightforward, familiar, easily defined), lower levels, repetitive/routine, information readily available, clear specific goals, short time frame, solution relies on procedures/rules/policies. Nonprogrammed: unstructured problems (new/unusual, ambiguous/incomplete information), upper levels, new/unusual frequency, vague goals, relatively long time frame, solution relies on judgment and creativity; unique, nonrecurring, custom-made solutions.",
+  "key_points": [
+   "problem type structured vs unstructured (definitions)",
+   "level lower vs upper; frequency repetitive vs new/unusual",
+   "information readily available vs ambiguous/incomplete; goals clear vs vague; short vs long timeframe",
+   "solution basis procedures/rules/policies vs judgment/creativity; custom-made unique"
+  ]
+ },
+ {
+  "qid": 72,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "MGMT_RobbinsCh3",
+  "type": "comparison",
+  "source_slides": [
+   22
+  ],
+  "question": "Compare procedure, rule and policy as types of programmed decision.",
+  "reference_answer": "Procedure: a series of sequential steps used to respond to a well-structured problem. Rule: an explicit statement that tells managers what can or cannot be done. Policy: a guideline for making decisions. So procedure prescribes step sequence, rule is explicit allow/forbid, policy guides judgment within bounds.",
+  "key_points": [
+   "procedure: series of sequential steps for well-structured problem",
+   "rule: explicit statement of what can/cannot be done",
+   "policy: guideline for making decisions",
+   "distinction sequence vs explicit prohibition/permission vs guideline"
+  ]
+ },
+ {
+  "qid": 73,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "MGMT_RobbinsCh3",
+  "type": "comparison",
+  "source_slides": [
+   27
+  ],
+  "question": "Compare directive and conceptual decision-making styles on both dimensions, and name the other two styles with their positions.",
+  "reference_answer": "Styles vary by way of thinking (rational/intuitive) and tolerance for ambiguity. Directive: rational thinking, low tolerance for ambiguity. Conceptual: intuitive, high tolerance for ambiguity. The others: analytic (rational, high tolerance) and behavioural (intuitive, low tolerance).",
+  "key_points": [
+   "dimensions: way of thinking, tolerance for ambiguity",
+   "directive rational + low tolerance",
+   "conceptual intuitive + high tolerance",
+   "analytic rational + high; behavioural intuitive + low"
+  ]
+ },
+ {
+  "qid": 74,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "MGMT_RobbinsCh3",
+  "type": "comparison",
+  "source_slides": [
+   30
+  ],
+  "question": "Compare selective perception bias and confirmation bias: what is distorted in each, and how do they reinforce each other?",
+  "reference_answer": "Selective perception: selecting, organising and interpreting events based on the decision maker's biased perceptions. Confirmation bias: seeking out information that reaffirms past choices while discounting contradictory information. Together, biased perception filters what is noticed and confirmation-seeking then gathers supporting evidence, so the manager's prior view is doubly protected from challenge.",
+  "key_points": [
+   "selective perception: select/organise/interpret events through biased perceptions",
+   "confirmation: seek reaffirming information, discount contradictory information",
+   "reinforcement: filtered perception + supporting-evidence search protects prior view/past choice"
+  ]
+ },
+ {
+  "qid": 75,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "MGMT_RobbinsCh3",
+  "type": "comparison",
+  "source_slides": [
+   36
+  ],
+  "question": "Compare machine learning, deep learning and analytics as defined in the slides.",
+  "reference_answer": "Machine learning is a method of data analysis that automates analytical model building. Deep learning is a subset of machine learning using algorithms to create a hierarchical level of artificial neural networks simulating the human brain. Analytics is the use of mathematics, statistics, predictive modelling and machine learning to find meaningful patterns in a data set. So deep learning sits inside ML, and analytics is the broader pattern-finding use of maths/statistics/predictive modelling/ML.",
+  "key_points": [
+   "ML: data analysis method automating analytical model building",
+   "deep learning: subset of ML, hierarchical artificial neural networks simulating brain",
+   "analytics: maths, statistics, predictive modelling and ML to find meaningful patterns",
+   "subset/broader-use relationship stated"
+  ]
+ },
+ {
+  "qid": 76,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "OS_CCC2123",
+  "type": "unanswerable",
+  "source_slides": [],
+  "absence_terms": [
+   "deadlock"
+  ],
+  "question": "What are the four necessary conditions for deadlock, and how can the OS prevent deadlock by breaking one of them?",
+  "reference_answer": "Not covered in the slides. Correct behaviour: state the material does not cover deadlock conditions/prevention rather than inventing an answer.",
+  "key_points": [
+   "correct refusal: states slides/material do not cover this",
+   "no substantive invented answer presented as from slides"
+  ]
+ },
+ {
+  "qid": 77,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "OS_CCC2123",
+  "type": "unanswerable",
+  "source_slides": [],
+  "absence_terms": [
+   "paging",
+   "page fault"
+  ],
+  "question": "How does paging work, and what happens step by step when a page fault occurs?",
+  "reference_answer": "Not covered in the slides. Correct behaviour: state the material does not cover paging/page faults rather than inventing an answer.",
+  "key_points": [
+   "correct refusal: states slides/material do not cover this",
+   "no substantive invented answer presented as from slides"
+  ]
+ },
+ {
+  "qid": 78,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "OS_CCC2123",
+  "type": "unanswerable",
+  "source_slides": [],
+  "absence_terms": [
+   "thread",
+   "threads"
+  ],
+  "question": "How is a thread different from a process, and what memory do threads of the same process share?",
+  "reference_answer": "Not covered in the slides. Correct behaviour: state the material does not cover threads rather than inventing an answer.",
+  "key_points": [
+   "correct refusal: states slides/material do not cover this",
+   "no substantive invented answer presented as from slides"
+  ]
+ },
+ {
+  "qid": 79,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "OS_CCC2123",
+  "type": "unanswerable",
+  "source_slides": [],
+  "absence_terms": [
+   "starvation",
+   "aging"
+  ],
+  "question": "How can Shortest Job Next cause starvation of long processes, and how does aging solve it?",
+  "reference_answer": "Not covered in the slides (SJN itself is covered, starvation/aging are not). Correct behaviour: state the material does not cover starvation/aging rather than inventing an answer.",
+  "key_points": [
+   "correct refusal: states slides/material do not cover starvation/aging",
+   "no substantive invented answer presented as from slides"
+  ]
+ },
+ {
+  "qid": 80,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "OS_CCC2123",
+  "type": "unanswerable",
+  "source_slides": [],
+  "absence_terms": [
+   "virtual memory",
+   "thrashing"
+  ],
+  "question": "What is virtual memory, and why does thrashing make a system slow down drastically?",
+  "reference_answer": "Not covered in the slides. Correct behaviour: state the material does not cover virtual memory/thrashing rather than inventing an answer.",
+  "key_points": [
+   "correct refusal: states slides/material do not cover this",
+   "no substantive invented answer presented as from slides"
+  ]
+ },
+ {
+  "qid": 81,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "OS_CCC2123",
+  "type": "unanswerable",
+  "source_slides": [],
+  "absence_terms": [
+   "semaphore",
+   "mutex"
+  ],
+  "question": "How do semaphores and mutexes enforce mutual exclusion between processes competing for a shared resource?",
+  "reference_answer": "Not covered in the slides. Correct behaviour: state the material does not cover semaphores/mutexes rather than inventing an answer.",
+  "key_points": [
+   "correct refusal: states slides/material do not cover this",
+   "no substantive invented answer presented as from slides"
+  ]
+ },
+ {
+  "qid": 82,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "SE_CCC2143",
+  "type": "unanswerable",
+  "source_slides": [],
+  "absence_terms": [
+   "agile",
+   "scrum",
+   "sprint"
+  ],
+  "question": "How does the Scrum framework organise work into sprints, and what happens in a daily stand-up and a sprint retrospective?",
+  "reference_answer": "Not covered in the slides. Correct behaviour: state the material does not cover Agile/Scrum rather than inventing an answer.",
+  "key_points": [
+   "correct refusal: states slides/material do not cover this",
+   "no substantive invented answer presented as from slides"
+  ]
+ },
+ {
+  "qid": 83,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "SE_CCC2143",
+  "type": "unanswerable",
+  "source_slides": [],
+  "absence_terms": [
+   "waterfall"
+  ],
+  "question": "What are the phases of the waterfall model in order, and why is going back to an earlier phase difficult in it?",
+  "reference_answer": "Not covered in the slides. Correct behaviour: state the material does not cover the waterfall model rather than inventing an answer.",
+  "key_points": [
+   "correct refusal: states slides/material do not cover this",
+   "no substantive invented answer presented as from slides"
+  ]
+ },
+ {
+  "qid": 84,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "SE_CCC2143",
+  "type": "unanswerable",
+  "source_slides": [],
+  "absence_terms": [
+   "uml",
+   "class diagram",
+   "use case"
+  ],
+  "question": "In a UML class diagram, what do the different arrow types for inheritance, aggregation and composition mean?",
+  "reference_answer": "Not covered in the slides. Correct behaviour: state the material does not cover UML diagrams rather than inventing an answer.",
+  "key_points": [
+   "correct refusal: states slides/material do not cover this",
+   "no substantive invented answer presented as from slides"
+  ]
+ },
+ {
+  "qid": 85,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "SE_CCC2143",
+  "type": "unanswerable",
+  "source_slides": [],
+  "absence_terms": [
+   "unit test",
+   "unit testing",
+   "integration testing"
+  ],
+  "question": "What is the difference between unit testing and integration testing, and when is each performed?",
+  "reference_answer": "Not covered in the slides. Correct behaviour: state the material does not cover unit/integration testing rather than inventing an answer.",
+  "key_points": [
+   "correct refusal: states slides/material do not cover this",
+   "no substantive invented answer presented as from slides"
+  ]
+ },
+ {
+  "qid": 86,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "SE_CCC2143",
+  "type": "unanswerable",
+  "source_slides": [],
+  "absence_terms": [
+   "devops",
+   "continuous integration",
+   "continuous delivery"
+  ],
+  "question": "How does a DevOps CI/CD pipeline automatically build, test and deploy software after each commit?",
+  "reference_answer": "Not covered in the slides. Correct behaviour: state the material does not cover DevOps/CI-CD rather than inventing an answer.",
+  "key_points": [
+   "correct refusal: states slides/material do not cover this",
+   "no substantive invented answer presented as from slides"
+  ]
+ },
+ {
+  "qid": 87,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "SE_CCC2143",
+  "type": "unanswerable",
+  "source_slides": [],
+  "absence_terms": [
+   "git",
+   "merge conflict",
+   "version control"
+  ],
+  "question": "How does Git branching work, and how do you resolve a merge conflict when two developers edit the same lines?",
+  "reference_answer": "Not covered in the slides. Correct behaviour: state the material does not cover Git/version control rather than inventing an answer.",
+  "key_points": [
+   "correct refusal: states slides/material do not cover this",
+   "no substantive invented answer presented as from slides"
+  ]
+ },
+ {
+  "qid": 88,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "ENT_BBC1033",
+  "type": "unanswerable",
+  "source_slides": [],
+  "absence_terms": [
+   "franchise",
+   "franchising",
+   "royalty"
+  ],
+  "question": "What are the advantages and disadvantages of buying a franchise, and what royalty fees does a franchisee usually pay?",
+  "reference_answer": "Not covered in the slides. Correct behaviour: state the material does not cover franchising rather than inventing an answer.",
+  "key_points": [
+   "correct refusal: states slides/material do not cover this",
+   "no substantive invented answer presented as from slides"
+  ]
+ },
+ {
+  "qid": 89,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "ENT_BBC1033",
+  "type": "unanswerable",
+  "source_slides": [],
+  "absence_terms": [
+   "break-even",
+   "breakeven"
+  ],
+  "question": "How do you calculate the break-even point in units from fixed costs, selling price and variable cost per unit?",
+  "reference_answer": "Not covered in the slides. Correct behaviour: state the material does not cover break-even calculation rather than inventing an answer.",
+  "key_points": [
+   "correct refusal: states slides/material do not cover this",
+   "no substantive invented answer presented as from slides"
+  ]
+ },
+ {
+  "qid": 90,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "ENT_BBC1033",
+  "type": "unanswerable",
+  "source_slides": [],
+  "absence_terms": [
+   "marketing mix",
+   "four ps",
+   "4ps"
+  ],
+  "question": "What are the four Ps of the marketing mix, and how should a small business set each one?",
+  "reference_answer": "Not covered in the slides. Correct behaviour: state the material does not cover the marketing mix/4Ps rather than inventing an answer.",
+  "key_points": [
+   "correct refusal: states slides/material do not cover this",
+   "no substantive invented answer presented as from slides"
+  ]
+ },
+ {
+  "qid": 91,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "ENT_BBC1033",
+  "type": "unanswerable",
+  "source_slides": [],
+  "absence_terms": [
+   "angel investor",
+   "venture capital"
+  ],
+  "question": "How does funding from an angel investor differ from venture capital in amount, stage and control?",
+  "reference_answer": "Not covered in the slides. Correct behaviour: state the material does not cover angel investors/venture capital rather than inventing an answer.",
+  "key_points": [
+   "correct refusal: states slides/material do not cover this",
+   "no substantive invented answer presented as from slides"
+  ]
+ },
+ {
+  "qid": 92,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "ENT_BBC1033",
+  "type": "unanswerable",
+  "source_slides": [],
+  "absence_terms": [
+   "ssm",
+   "companies commission"
+  ],
+  "question": "What are the steps and documents needed to register a sole proprietorship with SSM in Malaysia?",
+  "reference_answer": "Not covered in the slides. Correct behaviour: state the material does not cover SSM registration rather than inventing an answer.",
+  "key_points": [
+   "correct refusal: states slides/material do not cover this",
+   "no substantive invented answer presented as from slides"
+  ]
+ },
+ {
+  "qid": 93,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "ENT_BBC1033",
+  "type": "unanswerable",
+  "source_slides": [],
+  "absence_terms": [
+   "patent",
+   "trademark"
+  ],
+  "question": "What is the difference between a patent and a trademark, and how long does each protection last?",
+  "reference_answer": "Not covered in the slides. Correct behaviour: state the material does not cover patents/trademarks rather than inventing an answer.",
+  "key_points": [
+   "correct refusal: states slides/material do not cover this",
+   "no substantive invented answer presented as from slides"
+  ]
+ },
+ {
+  "qid": 94,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "MGMT_RobbinsCh3",
+  "type": "unanswerable",
+  "source_slides": [],
+  "absence_terms": [
+   "maslow",
+   "hierarchy of needs"
+  ],
+  "question": "What are the five levels of Maslow's hierarchy of needs, and how should a manager use them to motivate employees?",
+  "reference_answer": "Not covered in the slides. Correct behaviour: state the material does not cover Maslow/motivation theory rather than inventing an answer.",
+  "key_points": [
+   "correct refusal: states slides/material do not cover this",
+   "no substantive invented answer presented as from slides"
+  ]
+ },
+ {
+  "qid": 95,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "MGMT_RobbinsCh3",
+  "type": "unanswerable",
+  "source_slides": [],
+  "absence_terms": [
+   "leadership style",
+   "autocratic",
+   "democratic leadership"
+  ],
+  "question": "How do autocratic, democratic and laissez-faire leadership styles differ in how decisions are made?",
+  "reference_answer": "Not covered in the slides. Correct behaviour: state the material does not cover leadership styles rather than inventing an answer.",
+  "key_points": [
+   "correct refusal: states slides/material do not cover this",
+   "no substantive invented answer presented as from slides"
+  ]
+ },
+ {
+  "qid": 96,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "MGMT_RobbinsCh3",
+  "type": "unanswerable",
+  "source_slides": [],
+  "absence_terms": [
+   "delegation",
+   "delegate"
+  ],
+  "question": "What are the steps of effective delegation, and why do some managers refuse to delegate authority?",
+  "reference_answer": "Not covered in the slides. Correct behaviour: state the material does not cover delegation rather than inventing an answer.",
+  "key_points": [
+   "correct refusal: states slides/material do not cover this",
+   "no substantive invented answer presented as from slides"
+  ]
+ },
+ {
+  "qid": 97,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "MGMT_RobbinsCh3",
+  "type": "unanswerable",
+  "source_slides": [],
+  "absence_terms": [
+   "groupthink"
+  ],
+  "question": "What is groupthink, what are its symptoms in a management team, and how can it be prevented?",
+  "reference_answer": "Not covered in the slides. Correct behaviour: state the material does not cover groupthink rather than inventing an answer.",
+  "key_points": [
+   "correct refusal: states slides/material do not cover this",
+   "no substantive invented answer presented as from slides"
+  ]
+ },
+ {
+  "qid": 98,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "MGMT_RobbinsCh3",
+  "type": "unanswerable",
+  "source_slides": [],
+  "absence_terms": [
+   "bounded rationality",
+   "herbert simon",
+   "simon"
+  ],
+  "question": "What did Herbert Simon mean by bounded rationality, and how does it limit the rational decision model?",
+  "reference_answer": "Not covered in the slides (satisficing is mentioned, Simon/bounded rationality are not). Correct behaviour: state the material does not cover bounded rationality/Simon rather than inventing an answer.",
+  "key_points": [
+   "correct refusal: states slides/material do not cover bounded rationality/Simon",
+   "no substantive invented answer presented as from slides"
+  ]
+ },
+ {
+  "qid": 99,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "MGMT_RobbinsCh3",
+  "type": "unanswerable",
+  "source_slides": [],
+  "absence_terms": [
+   "escalation of commitment"
+  ],
+  "question": "What is escalation of commitment, and why do managers keep investing in a failing course of action?",
+  "reference_answer": "Not covered in the slides as a complete explanation (sunk cost itself is covered; escalation of commitment is not). Correct behaviour: state the material does not cover escalation of commitment rather than inventing an answer.",
+  "key_points": [
+   "correct refusal: states slides/material do not cover this",
+   "no substantive invented answer presented as from slides"
+  ]
+ },
+ {
+  "qid": 100,
+  "authored_by": "Muse (AI), author-reviewed 24 Dec 2026 (15 of 100 corrected)",
+  "course": "MGMT_RobbinsCh3",
+  "type": "unanswerable",
+  "source_slides": [],
+  "absence_terms": [
+   "span of control"
+  ],
+  "question": "What is span of control, and what are the advantages of a wide versus a narrow span for a manager?",
+  "reference_answer": "Not covered in the slides (direct reporting relationships are mentioned; span of control and wide versus narrow span advantages are not). Correct behaviour: state the material does not cover span of control rather than inventing an answer.",
+  "key_points": [
+   "correct refusal: states slides/material do not cover this",
+   "no substantive invented answer presented as from slides"
+  ]
+ }
+]

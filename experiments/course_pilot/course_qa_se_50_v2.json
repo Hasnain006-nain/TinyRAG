@@ -1,0 +1,1176 @@
+[
+ {
+  "qid": 1,
+  "global_qid": 51,
+  "course": "SE",
+  "question": "What should students be able to construct after this course?",
+  "gold_answer": "software: reliable",
+  "full_answer": "High-quality software: reliable, and reasonably easy to understand, modify and maintain.",
+  "source_slide": 2,
+  "source_slides": [
+   2
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "incomplete",
+  "correction_note": "Added reasonably-easy detail; full is visually verbatim but column-interleaved in layout extraction (old gold also non-contiguous); contiguous span 'software: reliable' kept as gold_answer.",
+  "old_question": "What should students be able to construct after this course?",
+  "old_gold_answer": "high-quality software: reliable",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   2
+  ],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 2,
+  "global_qid": 52,
+  "course": "SE",
+  "question": "Name three places software has a huge impact, from the slides.",
+  "gold_answer": "Space launch systems, Aircraft, Social media (Facebook)",
+  "full_answer": "Space launch systems, Aircraft, Social media (Facebook)",
+  "source_slide": 3,
+  "source_slides": [
+   3
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Name three places software has a huge impact, from the slides.",
+  "old_gold_answer": "Space launch systems, Aircraft, Social media (Facebook)",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   3
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 3,
+  "global_qid": 53,
+  "course": "SE",
+  "question": "What conclusion do the slides draw about where software is?",
+  "gold_answer": "software is almost everywhere",
+  "full_answer": "software is almost everywhere",
+  "source_slide": 4,
+  "source_slides": [
+   4
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What conclusion do the slides draw about where software is?",
+  "old_gold_answer": "software is almost everywhere",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   4
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 4,
+  "global_qid": 54,
+  "course": "SE",
+  "question": "What customer-related problem can occur in software development?",
+  "gold_answer": "does not fulfill the needs of the customer",
+  "full_answer": "The final software does not fulfill the needs of the customer.",
+  "source_slide": 5,
+  "source_slides": [
+   5
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "must_fix",
+  "correction_note": "Question rewritten per Hasnain; gold/full verbatim slide bullet.",
+  "old_question": "What is one problem when final software does not match the customer?",
+  "old_gold_answer": "does not fulfill the needs of the customer",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   5
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 5,
+  "global_qid": 55,
+  "course": "SE",
+  "question": "Why can adding features later be a problem?",
+  "gold_answer": "Hard to extend and improve: adding functionality later can be near impossible",
+  "full_answer": "Because the software may be difficult to extend or improve, making new functionality nearly impossible to add.",
+  "source_slide": 5,
+  "source_slides": [
+   5
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "must_fix",
+  "correction_note": "Hasnain full answer is a supported paraphrase (slide: 'near impossible', 'adding functionality later'); verbatim span kept as gold_answer.",
+  "old_question": "Why can adding features later be a problem?",
+  "old_gold_answer": "Hard to extend and improve",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   5
+  ],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 6,
+  "global_qid": 56,
+  "course": "SE",
+  "question": "What does bad quality software look like?",
+  "gold_answer": "frequent errors, hard to use",
+  "full_answer": "frequent errors, hard to use",
+  "source_slide": 5,
+  "source_slides": [
+   5
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What does bad quality software look like?",
+  "old_gold_answer": "frequent errors, hard to use",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   5
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 7,
+  "global_qid": 57,
+  "course": "SE",
+  "question": "According to Deming, what must you do before doing your best?",
+  "gold_answer": "you must know what to do",
+  "full_answer": "you must know what to do",
+  "source_slide": 6,
+  "source_slides": [
+   6
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "According to Deming, what must you do before doing your best?",
+  "old_gold_answer": "you must know what to do",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   6
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 8,
+  "global_qid": 58,
+  "course": "SE",
+  "question": "What does Einstein's quote say a wise person does?",
+  "gold_answer": "wise person avoids it",
+  "full_answer": "A wise person avoids a problem.",
+  "source_slide": 6,
+  "source_slides": [
+   6
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "must_fix",
+  "correction_note": "Slide quote: 'A clever person solves a problem. A wise person avoids it.' Pronoun resolved per Hasnain; contiguous verbatim span 'wise person avoids it' (leading 'A' is column-interleaved in layout extraction).",
+  "old_question": "What does Einstein's quote say a wise person does?",
+  "old_gold_answer": "A wise person avoids it",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   6
+  ],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 9,
+  "global_qid": 59,
+  "course": "SE",
+  "question": "What is the IEEE definition of software engineering?",
+  "gold_answer": "The application of a systematic, disciplined, quantifiable approach to the development, operation, and maintenance of software",
+  "full_answer": "The application of a systematic, disciplined, quantifiable approach to the development, operation, and maintenance of software; that is, the application of engineering to software. Also the study of such engineering approaches.",
+  "source_slide": 7,
+  "source_slides": [
+   7
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "incomplete",
+  "correction_note": "Added study-of-approaches detail. Slide wording is 'Also the study of such approaches' (after 'application of engineering to software'), so 'engineering approaches' is supported in substance, wording variant flagged. Gold kept shorter: full verbatim span is ~30 words, at/over extractive 30-token cap, EM would be impossible.",
+  "old_question": "What is the IEEE definition of software engineering?",
+  "old_gold_answer": "The application of a systematic, disciplined, quantifiable approach to the development, operation, and maintenance of software",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   7
+  ],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 10,
+  "global_qid": 60,
+  "course": "SE",
+  "question": "Software should be delivered at what time?",
+  "gold_answer": "Delivered at the established date",
+  "full_answer": "Delivered at the established date",
+  "source_slide": 7,
+  "source_slides": [
+   7
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Software should be delivered at what time?",
+  "old_gold_answer": "Delivered at the established date",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 11,
+  "global_qid": 61,
+  "course": "SE",
+  "question": "What does reliable software not do?",
+  "gold_answer": "Does not crash",
+  "full_answer": "Does not crash",
+  "source_slide": 7,
+  "source_slides": [
+   7
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What does reliable software not do?",
+  "old_gold_answer": "Does not crash",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   7
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 12,
+  "global_qid": 62,
+  "course": "SE",
+  "question": "Complete software should have what kind of documentation?",
+  "gold_answer": "Good documentation",
+  "full_answer": "Good documentation",
+  "source_slide": 7,
+  "source_slides": [
+   7
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Complete software should have what kind of documentation?",
+  "old_gold_answer": "Good documentation",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   7
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 13,
+  "global_qid": 63,
+  "course": "SE",
+  "question": "Software engineering is concerned with what, from specification to maintenance?",
+  "gold_answer": "all aspects of software production",
+  "full_answer": "all aspects of software production",
+  "source_slide": 8,
+  "source_slides": [
+   8
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Software engineering is concerned with what, from specification to maintenance?",
+  "old_gold_answer": "all aspects of software production",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   8
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 14,
+  "global_qid": 64,
+  "course": "SE",
+  "question": "What do engineers apply selectively?",
+  "gold_answer": "theories, methods and tools",
+  "full_answer": "theories, methods and tools",
+  "source_slide": 8,
+  "source_slides": [
+   8
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What do engineers apply selectively?",
+  "old_gold_answer": "theories, methods and tools",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   8
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 15,
+  "global_qid": 65,
+  "course": "SE",
+  "question": "Within what constraints must engineers work?",
+  "gold_answer": "organizational and financial constraints",
+  "full_answer": "organizational and financial constraints",
+  "source_slide": 8,
+  "source_slides": [
+   8
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Within what constraints must engineers work?",
+  "old_gold_answer": "organizational and financial constraints",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   8
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 16,
+  "global_qid": 66,
+  "course": "SE",
+  "question": "Besides development, what else counts as all aspects of production?",
+  "gold_answer": "software project management",
+  "full_answer": "Software project management, and developing tools, methods and theories that support production.",
+  "source_slide": 8,
+  "source_slides": [
+   8
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "incomplete",
+  "correction_note": "Added tools/methods/theories; slide clause column-interleaved ('developing the tools, methods and ... theories that support production'), old verbatim span kept.",
+  "old_question": "Besides development, what else counts as all aspects of production?",
+  "old_gold_answer": "software project management",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   8
+  ],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 17,
+  "global_qid": 67,
+  "course": "SE",
+  "question": "What is generic software?",
+  "gold_answer": "Stand-alone systems sold on the open market",
+  "full_answer": "Stand-alone systems sold on the open market",
+  "source_slide": 9,
+  "source_slides": [
+   9
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is generic software?",
+  "old_gold_answer": "Stand-alone systems sold on the open market",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 18,
+  "global_qid": 68,
+  "course": "SE",
+  "question": "Who is generic software sold to?",
+  "gold_answer": "governments, businesses and consumers",
+  "full_answer": "governments, businesses and consumers",
+  "source_slide": 9,
+  "source_slides": [
+   9
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Who is generic software sold to?",
+  "old_gold_answer": "governments, businesses and consumers",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 19,
+  "global_qid": 69,
+  "course": "SE",
+  "question": "What is custom software?",
+  "gold_answer": "Commissioned by a particular customer",
+  "full_answer": "Commissioned by a particular customer",
+  "source_slide": 9,
+  "source_slides": [
+   9
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is custom software?",
+  "old_gold_answer": "Commissioned by a particular customer",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   9
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 20,
+  "global_qid": 70,
+  "course": "SE",
+  "question": "Who can build custom software?",
+  "gold_answer": "an in-house team or an external company",
+  "full_answer": "an in-house team or an external company",
+  "source_slide": 9,
+  "source_slides": [
+   9
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Who can build custom software?",
+  "old_gold_answer": "an in-house team or an external company",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 21,
+  "global_qid": 71,
+  "course": "SE",
+  "question": "Why were project-based software engineering methods a poor fit for software product development?",
+  "gold_answer": "Project-based and product-based development differ fundamentally",
+  "full_answer": "Project-based methods assumed successful software engineering needs a lot of preparatory work before writing programs, but project-based and product-based development differ fundamentally, so applying project-based techniques to software product development was a poor fit.",
+  "source_slide": 10,
+  "source_slides": [
+   10
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "ambiguous",
+  "correction_note": "Full explains fundamental difference per slide columns (Assumption/Adapted/But a poor fit). Gold is visually verbatim but NOT contiguous in layout-extracted chunk (4-column interleaving): strict retrieval credit and extractive-span EM are impossible for this item as extracted; generator EM remains possible. Disclosed, not silent.",
+  "old_question": "Why were project-based methods a poor fit for products?",
+  "old_gold_answer": "Project-based and product-based development differ fundamentally",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 22,
+  "global_qid": 72,
+  "course": "SE",
+  "question": "In project-based SE, who owns the requirements?",
+  "gold_answer": "requirements owned by an external client",
+  "full_answer": "requirements owned by an external client",
+  "source_slide": 11,
+  "source_slides": [
+   11
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "In project-based SE, who owns the requirements?",
+  "old_gold_answer": "requirements owned by an external client",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   11
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 23,
+  "global_qid": 73,
+  "course": "SE",
+  "question": "In project-based work, who designs and implements the system?",
+  "gold_answer": "a software company (the contractor)",
+  "full_answer": "a software company (the contractor)",
+  "source_slide": 11,
+  "source_slides": [
+   11
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "In project-based work, who designs and implements the system?",
+  "old_gold_answer": "a software company (the contractor)",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   11
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 24,
+  "global_qid": 74,
+  "course": "SE",
+  "question": "Who decides when a project-based system's lifetime ends?",
+  "gold_answer": "the customer pays for support and decides when it ends",
+  "full_answer": "the customer pays for support and decides when it ends",
+  "source_slide": 11,
+  "source_slides": [
+   11
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Who decides when a project-based system's lifetime ends?",
+  "old_gold_answer": "the customer pays for support and decides when it ends",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   11
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 25,
+  "global_qid": 75,
+  "course": "SE",
+  "question": "What is the starting point of product software engineering?",
+  "gold_answer": "a business opportunity identified by individuals or a company",
+  "full_answer": "a business opportunity identified by individuals or a company",
+  "source_slide": 12,
+  "source_slides": [
+   12
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is the starting point of product software engineering?",
+  "old_gold_answer": "a business opportunity identified by individuals or a company",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   12
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 26,
+  "global_qid": 76,
+  "course": "SE",
+  "question": "Why is rapid delivery essential for products?",
+  "gold_answer": "to capture the market",
+  "full_answer": "to capture the market",
+  "source_slide": 12,
+  "source_slides": [
+   12
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Why is rapid delivery essential for products?",
+  "old_gold_answer": "to capture the market",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   12
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 27,
+  "global_qid": 77,
+  "course": "SE",
+  "question": "What do products in a product line share?",
+  "gold_answer": "a common core",
+  "full_answer": "a common core",
+  "source_slide": 13,
+  "source_slides": [
+   13
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What do products in a product line share?",
+  "old_gold_answer": "a common core",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   13
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 28,
+  "global_qid": 78,
+  "course": "SE",
+  "question": "What is a platform, with the example given?",
+  "gold_answer": "Functionality on which new applications are built",
+  "full_answer": "Functionality on which new applications are built, such as Facebook and its Facebook apps.",
+  "source_slide": 13,
+  "source_slides": [
+   13
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "must_fix",
+  "correction_note": "Hasnain full adds slide example bullet ('Example: Facebook and its Facebook apps'); definition span verbatim.",
+  "old_question": "What is a platform, with the example given?",
+  "old_gold_answer": "Functionality on which new applications are built",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   13
+  ],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 29,
+  "global_qid": 79,
+  "course": "SE",
+  "question": "Where do stand-alone products run?",
+  "gold_answer": "entirely on the customer's computer",
+  "full_answer": "entirely on the customer's computer",
+  "source_slide": 14,
+  "source_slides": [
+   14
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Where do stand-alone products run?",
+  "old_gold_answer": "entirely on the customer's computer",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   14
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 30,
+  "global_qid": 80,
+  "course": "SE",
+  "question": "In service-based software, where are functionality and user data?",
+  "gold_answer": "on the vendor's servers",
+  "full_answer": "On the vendor's servers.",
+  "source_slide": 14,
+  "source_slides": [
+   14
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "must_fix",
+  "correction_note": "Hasnain gold; slide text 'some or all execution and data storage on the vendor's servers' + diagram labels Product functionality/User data under Vendor's servers. Old gold was diagram labels, not location.",
+  "old_question": "In service-based software, where are functionality and user data?",
+  "old_gold_answer": "Product functionality, User data",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   14
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 31,
+  "global_qid": 81,
+  "course": "SE",
+  "question": "Name three kinds of development with no external customer.",
+  "gold_answer": "Student projects, Research software, Internal tools",
+  "full_answer": "Student projects, Research software, Internal tools",
+  "source_slide": 15,
+  "source_slides": [
+   15
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Name three kinds of development with no external customer.",
+  "old_gold_answer": "Student projects, Research software, Internal tools",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   15
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 32,
+  "global_qid": 82,
+  "course": "SE",
+  "question": "What three questions should a product vision answer?",
+  "gold_answer": "What, Who, Why",
+  "full_answer": "What is the product? Who are its users? Why should customers buy it?",
+  "source_slide": 16,
+  "source_slides": [
+   16
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "incomplete",
+  "correction_note": "Expanded three questions per Hasnain. Slide exact wording: 'What is the product to be developed? Who are the target customers and users? Why should customers buy this product?' (column-interleaved); Hasnain wording supported in substance.",
+  "old_question": "What three questions should a product vision answer?",
+  "old_gold_answer": "What, Who, Why",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   16
+  ],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 33,
+  "global_qid": 83,
+  "course": "SE",
+  "question": "In Moore's template, what comes after FOR?",
+  "gold_answer": "(target customer)",
+  "full_answer": "(target customer)",
+  "source_slide": 17,
+  "source_slides": [
+   17
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "In Moore's template, what comes after FOR?",
+  "old_gold_answer": "(target customer)",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   17
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 34,
+  "global_qid": 84,
+  "course": "SE",
+  "question": "Who is iLearn for?",
+  "gold_answer": "teachers and educators",
+  "full_answer": "teachers and educators",
+  "source_slide": 18,
+  "source_slides": [
+   18
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Who is iLearn for?",
+  "old_gold_answer": "teachers and educators",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   18
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 35,
+  "global_qid": 85,
+  "course": "SE",
+  "question": "What does iLearn let teachers do?",
+  "gold_answer": "easily configure the resources used by their classes and students",
+  "full_answer": "easily configure the resources used by their classes and students",
+  "source_slide": 18,
+  "source_slides": [
+   18
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What does iLearn let teachers do?",
+  "old_gold_answer": "easily configure the resources used by their classes and students",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   18
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 36,
+  "global_qid": 86,
+  "course": "SE",
+  "question": "Unlike Moodle, what does iLearn focus on?",
+  "gold_answer": "the learning process rather than administration",
+  "full_answer": "the learning process rather than administration",
+  "source_slide": 18,
+  "source_slides": [
+   18
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Unlike Moodle, what does iLearn focus on?",
+  "old_gold_answer": "the learning process rather than administration",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 37,
+  "global_qid": 87,
+  "course": "SE",
+  "question": "What can domain experience show developers?",
+  "gold_answer": "the software support people need",
+  "full_answer": "the software support people need",
+  "source_slide": 19,
+  "source_slides": [
+   19
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What can domain experience show developers?",
+  "old_gold_answer": "the software support people need",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   19
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 38,
+  "global_qid": 88,
+  "course": "SE",
+  "question": "Why talk to prospective customers for a product vision?",
+  "gold_answer": "reveal the problems and constraints that limit buying new software",
+  "full_answer": "reveal the problems and constraints that limit buying new software",
+  "source_slide": 19,
+  "source_slides": [
+   19
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Why talk to prospective customers for a product vision?",
+  "old_gold_answer": "reveal the problems and constraints that limit buying new software",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 39,
+  "global_qid": 89,
+  "course": "SE",
+  "question": "What should you build before committing to a product?",
+  "gold_answer": "Build a prototype as an experiment",
+  "full_answer": "Build a prototype as an experiment",
+  "source_slide": 19,
+  "source_slides": [
+   19
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What should you build before committing to a product?",
+  "old_gold_answer": "Build a prototype as an experiment",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   19
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 40,
+  "global_qid": 90,
+  "course": "SE",
+  "question": "What are product managers responsible for overall?",
+  "gold_answer": "planning, development and marketing",
+  "full_answer": "planning, development and marketing",
+  "source_slide": 20,
+  "source_slides": [
+   20
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What are product managers responsible for overall?",
+  "old_gold_answer": "planning, development and marketing",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   20
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 41,
+  "global_qid": 91,
+  "course": "SE",
+  "question": "Why must engineers care about the passage of time?",
+  "gold_answer": "eventual need for change",
+  "full_answer": "eventual need for change",
+  "source_slide": 21,
+  "source_slides": [
+   21
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Why must engineers care about the passage of time?",
+  "old_gold_answer": "eventual need for change",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   21
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 42,
+  "global_qid": 92,
+  "course": "SE",
+  "question": "Why can software systems become expensive to change?",
+  "gold_answer": "extremely complex",
+  "full_answer": "Software systems can quickly become extremely complex and difficult to understand.",
+  "source_slide": 22,
+  "source_slides": [
+   22
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "ambiguous",
+  "correction_note": "Question repetition ('expensive to change') removed from answer. Full visually verbatim minus repeated tail; layout extraction interleaves right column, contiguous span 'extremely complex' kept as gold_answer (short span: read F1 vs full_answer too).",
+  "old_question": "Why can software systems become expensive to change?",
+  "old_gold_answer": "extremely complex, difficult to understand and expensive to change",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   22
+  ],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 43,
+  "global_qid": 93,
+  "course": "SE",
+  "question": "Professional software is intended for use by whom?",
+  "gold_answer": "someone other than its developer",
+  "full_answer": "someone other than its developer",
+  "source_slide": 23,
+  "source_slides": [
+   23
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Professional software is intended for use by whom?",
+  "old_gold_answer": "someone other than its developer",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   23
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 44,
+  "global_qid": 94,
+  "course": "SE",
+  "question": "What four attributes make good software?",
+  "gold_answer": "Maintainability, Dependability and security, Efficiency, Acceptability",
+  "full_answer": "Maintainability, Dependability and security, Efficiency, Acceptability",
+  "source_slide": 24,
+  "source_slides": [
+   24
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What four attributes make good software?",
+  "old_gold_answer": "Maintainability, Dependability and security, Efficiency, Acceptability",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 45,
+  "global_qid": 95,
+  "course": "SE",
+  "question": "Why is maintainability critical?",
+  "gold_answer": "change is inevitable in a changing business environment",
+  "full_answer": "change is inevitable in a changing business environment",
+  "source_slide": 24,
+  "source_slides": [
+   24
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Why is maintainability critical?",
+  "old_gold_answer": "change is inevitable in a changing business environment",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 46,
+  "global_qid": 96,
+  "course": "SE",
+  "question": "What must efficiency avoid wasting?",
+  "gold_answer": "memory and processor cycles",
+  "full_answer": "memory and processor cycles",
+  "source_slide": 24,
+  "source_slides": [
+   24
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What must efficiency avoid wasting?",
+  "old_gold_answer": "memory and processor cycles",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   24
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 47,
+  "global_qid": 97,
+  "course": "SE",
+  "question": "Why is software engineering cheaper in the long run?",
+  "gold_answer": "Most costs come from changing software after it goes into use",
+  "full_answer": "Most costs come from changing software after it goes into use",
+  "source_slide": 25,
+  "source_slides": [
+   25
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Why is software engineering cheaper in the long run?",
+  "old_gold_answer": "Most costs come from changing software after it goes into use",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 48,
+  "global_qid": 98,
+  "course": "SE",
+  "question": "What are the four fundamental software process activities?",
+  "gold_answer": "Software specification, Software development, Software validation, Software evolution",
+  "full_answer": "Software specification, Software development, Software validation, Software evolution",
+  "source_slide": 25,
+  "source_slides": [
+   25
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What are the four fundamental software process activities?",
+  "old_gold_answer": "Software specification, Software development, Software validation, Software evolution",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 49,
+  "global_qid": 99,
+  "course": "SE",
+  "question": "What does systems engineering include besides software?",
+  "gold_answer": "hardware, policy and process design, and deployment",
+  "full_answer": "hardware, policy and process design, and deployment",
+  "source_slide": 26,
+  "source_slides": [
+   26
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What does systems engineering include besides software?",
+  "old_gold_answer": "hardware, policy and process design, and deployment",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 50,
+  "global_qid": 100,
+  "course": "SE",
+  "question": "Name the four ethics areas listed.",
+  "gold_answer": "Confidentiality, Competence, Intellectual property rights, Computer misuse",
+  "full_answer": "Confidentiality, Competence, Intellectual property rights, Computer misuse",
+  "source_slide": 29,
+  "source_slides": [
+   29
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Name the four ethics areas listed.",
+  "old_gold_answer": "Confidentiality, Competence, Intellectual property rights, Computer misuse",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ }
+]

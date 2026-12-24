@@ -1,0 +1,131 @@
+{
+ "n": 100,
+ "judge": "Muse (AI), not human; questions author-reviewed 24 Dec 2026, 15 corrected, affected predictions re-judged",
+ "by_type_x_system": {
+  "synthesis": {
+   "extractive_top1": 0.115,
+   "q4_top3": 0.465,
+   "q4_norag": 0.335
+  },
+  "conceptual": {
+   "extractive_top1": 0.208,
+   "q4_top3": 0.637,
+   "q4_norag": 0.553
+  },
+  "comparison": {
+   "extractive_top1": 0.192,
+   "q4_top3": 0.622,
+   "q4_norag": 0.397
+  },
+  "unanswerable": {
+   "extractive_top1": 0.0,
+   "q4_top3": 0.0,
+   "q4_norag": 0.0,
+   "q4_top3_refusal": 0.0
+  },
+  "answerable_all": {
+   "extractive_top1": 0.172,
+   "q4_top3": 0.574,
+   "q4_norag": 0.428
+  },
+  "all_100": {
+   "extractive_top1": 0.129,
+   "q4_top3": 0.431,
+   "q4_norag": 0.321
+  }
+ },
+ "by_course_x_system_answerable": {
+  "ENT_BBC1033": {
+   "extractive_top1": 0.217,
+   "q4_top3": 0.625,
+   "q4_norag": 0.447
+  },
+  "MGMT_RobbinsCh3": {
+   "extractive_top1": 0.132,
+   "q4_top3": 0.618,
+   "q4_norag": 0.442
+  },
+  "OS_CCC2123": {
+   "extractive_top1": 0.158,
+   "q4_top3": 0.5,
+   "q4_norag": 0.384
+  },
+  "SE_CCC2143": {
+   "extractive_top1": 0.178,
+   "q4_top3": 0.557,
+   "q4_norag": 0.441
+  }
+ },
+ "unanswerable_refusal_counts": {
+  "extractive_top1": {
+   "unsupported_answer": 25
+  },
+  "q4_top3": {
+   "unsupported_answer": 25
+  },
+  "q4_norag": {
+   "unsupported_answer": 25
+  },
+  "q4_top3_refusal": {
+   "unsupported_answer": 25
+  }
+ },
+ "retrieval": {
+  "synthesis": {
+   "any_source_top1": 0.76,
+   "any_source_top3": 0.96,
+   "mean_source_coverage_top3": 0.699
+  },
+  "conceptual": {
+   "any_source_top1": 0.84,
+   "any_source_top3": 1,
+   "mean_source_coverage_top3": 0.937
+  },
+  "comparison": {
+   "any_source_top1": 0.84,
+   "any_source_top3": 1,
+   "mean_source_coverage_top3": 0.96
+  }
+ },
+ "latency_ms_median": {
+  "extractive_top1": 102,
+  "q4_top3": 18186,
+  "q4_norag": 7928,
+  "q4_top3_refusal": 21196
+ },
+ "head_to_head_answerable_75": {
+  "q4_top3_win": 71,
+  "top3_norag_tie": 23,
+  "tie": 4,
+  "norag_beats_top3": 11,
+  "q4_top3_beats_norag": 41
+ },
+ "extractive_leaning_comparison_qids": [
+  64,
+  68,
+  72,
+  73,
+  75
+ ],
+ "sensitivity_excluding_extractive_leaning": {
+  "comparison_n20": {
+   "extractive_top1": 0.196,
+   "q4_top3": 0.571,
+   "q4_norag": 0.402
+  },
+  "answerable_n70": {
+   "extractive_top1": 0.171,
+   "q4_top3": 0.557,
+   "q4_norag": 0.432
+  },
+  "leaning_only_n5": {
+   "extractive_top1": 0.175,
+   "q4_top3": 0.825,
+   "q4_norag": 0.375
+  }
+ },
+ "head_to_head_answerable_excl_leaning_n70": {
+  "q4_top3_win": 67,
+  "tie": 3
+ }
+}

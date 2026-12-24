@@ -1,0 +1,4201 @@
+[
+ {
+  "qid": 1,
+  "global_qid": 1,
+  "course": "OS",
+  "question": "In simple words, what is a program before it runs?",
+  "gold_answer": "a static collection of code and data stored on disk",
+  "full_answer": "a static collection of code and data stored on disk",
+  "source_slide": 6,
+  "source_slides": [
+   6
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "In simple words, what is a program before it runs?",
+  "old_gold_answer": "a static collection of code and data stored on disk",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   6
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 2,
+  "global_qid": 2,
+  "course": "OS",
+  "question": "Where is a program usually stored?",
+  "gold_answer": "on disk, usually as an executable file",
+  "full_answer": "on disk, usually as an executable file",
+  "source_slide": 6,
+  "source_slides": [
+   6
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Where is a program usually stored?",
+  "old_gold_answer": "on disk, usually as an executable file",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   6
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 3,
+  "global_qid": 3,
+  "course": "OS",
+  "question": "Who writes the instructions that make up a program?",
+  "gold_answer": "a developer",
+  "full_answer": "a developer",
+  "source_slide": 6,
+  "source_slides": [
+   6
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Who writes the instructions that make up a program?",
+  "old_gold_answer": "a developer",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   6
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 4,
+  "global_qid": 4,
+  "course": "OS",
+  "question": "When does a program start doing something?",
+  "gold_answer": "until it is loaded into memory",
+  "full_answer": "When it is loaded into memory.",
+  "source_slide": 6,
+  "source_slides": [
+   6
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "must_fix",
+  "correction_note": "Hasnain gold; full wording not verbatim ('when' vs slide 'until'), verbatim span kept as gold_answer.",
+  "old_question": "When does a program start doing something?",
+  "old_gold_answer": "until it is loaded into memory",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   6
+  ],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 5,
+  "global_qid": 5,
+  "course": "OS",
+  "question": "What do we call a program that is actually being executed?",
+  "gold_answer": "a process",
+  "full_answer": "A process.",
+  "source_slide": 11,
+  "source_slides": [
+   11
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "must_fix",
+  "correction_note": "Hasnain gold; verbatim in slide title 'What is a process?'. Old gold was the definition, not the name.",
+  "old_question": "What do we call a program that is actually being executed?",
+  "old_gold_answer": "an independent program or task being executed",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   22,
+   23,
+   24,
+   26,
+   27,
+   29,
+   31,
+   34,
+   36,
+   39
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 6,
+  "global_qid": 6,
+  "course": "OS",
+  "question": "What three things does a process consist of?",
+  "gold_answer": "the program's code, its data, and the various system resources",
+  "full_answer": "the program's code, its data, and the various system resources",
+  "source_slide": 11,
+  "source_slides": [
+   11
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What three things does a process consist of?",
+  "old_gold_answer": "the program's code, its data, and the various system resources",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   11
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 7,
+  "global_qid": 7,
+  "course": "OS",
+  "question": "Why can two processes run at the same time without disturbing each other?",
+  "gold_answer": "Each process has its own memory space and runs independently",
+  "full_answer": "Each process has its own memory space and runs independently",
+  "source_slide": 11,
+  "source_slides": [
+   11
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Why can two processes run at the same time without disturbing each other?",
+  "old_gold_answer": "Each process has its own memory space and runs independently",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   11
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 8,
+  "global_qid": 8,
+  "course": "OS",
+  "question": "Who gives CPU time and resources to processes?",
+  "gold_answer": "the operating system",
+  "full_answer": "the operating system",
+  "source_slide": 12,
+  "source_slides": [
+   12
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Who gives CPU time and resources to processes?",
+  "old_gold_answer": "the operating system",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   12,
+   23,
+   27,
+   32,
+   34,
+   35,
+   36,
+   39
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 9,
+  "global_qid": 9,
+  "course": "OS",
+  "question": "How do processes talk to each other?",
+  "gold_answer": "inter-process communication mechanisms",
+  "full_answer": "inter-process communication mechanisms",
+  "source_slide": 12,
+  "source_slides": [
+   12
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "How do processes talk to each other?",
+  "old_gold_answer": "inter-process communication mechanisms",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   12
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 10,
+  "global_qid": 10,
+  "course": "OS",
+  "question": "What four things can happen to a process during its life?",
+  "gold_answer": "created, terminated, paused, and resumed",
+  "full_answer": "created, terminated, paused, and resumed",
+  "source_slide": 12,
+  "source_slides": [
+   12
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What four things can happen to a process during its life?",
+  "old_gold_answer": "created, terminated, paused, and resumed",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   12
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 11,
+  "global_qid": 11,
+  "course": "OS",
+  "question": "In Microsoft Word, what becomes a separate process?",
+  "gold_answer": "Each document you open",
+  "full_answer": "Each document you open",
+  "source_slide": 13,
+  "source_slides": [
+   13
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "In Microsoft Word, what becomes a separate process?",
+  "old_gold_answer": "Each document you open",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   13
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 12,
+  "global_qid": 12,
+  "course": "OS",
+  "question": "Why does one Chrome tab crashing not close the other tabs?",
+  "gold_answer": "the isolation and independence of processes",
+  "full_answer": "the isolation and independence of processes",
+  "source_slide": 14,
+  "source_slides": [
+   14
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Why does one Chrome tab crashing not close the other tabs?",
+  "old_gold_answer": "the isolation and independence of processes",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   14
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 13,
+  "global_qid": 13,
+  "course": "OS",
+  "question": "In VLC, what is loaded into a separate process?",
+  "gold_answer": "The video or audio file",
+  "full_answer": "The video or audio file",
+  "source_slide": 15,
+  "source_slides": [
+   15
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "In VLC, what is loaded into a separate process?",
+  "old_gold_answer": "The video or audio file",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   15
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 14,
+  "global_qid": 14,
+  "course": "OS",
+  "question": "What are the four main sections of a process in memory?",
+  "gold_answer": "Text, Data, Heap, Stack",
+  "full_answer": "Text, Data, Heap, Stack",
+  "source_slide": 16,
+  "source_slides": [
+   16
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What are the four main sections of a process in memory?",
+  "old_gold_answer": "Text, Data, Heap, Stack",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   16
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 15,
+  "global_qid": 15,
+  "course": "OS",
+  "question": "Which section holds the instructions the CPU will execute?",
+  "gold_answer": "The text section",
+  "full_answer": "The text section",
+  "source_slide": 17,
+  "source_slides": [
+   17
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Which section holds the instructions the CPU will execute?",
+  "old_gold_answer": "The text section",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   17
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 16,
+  "global_qid": 16,
+  "course": "OS",
+  "question": "Why is the text section usually read-only?",
+  "gold_answer": "to prevent accidental modification of the program's code",
+  "full_answer": "to prevent accidental modification of the program's code",
+  "source_slide": 17,
+  "source_slides": [
+   17
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Why is the text section usually read-only?",
+  "old_gold_answer": "to prevent accidental modification of the program's code",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 17,
+  "global_qid": 17,
+  "course": "OS",
+  "question": "In a word processor, what kind of code sits in the text section?",
+  "gold_answer": "opening, saving, and formatting documents",
+  "full_answer": "opening, saving, and formatting documents",
+  "source_slide": 17,
+  "source_slides": [
+   17
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "In a word processor, what kind of code sits in the text section?",
+  "old_gold_answer": "opening, saving, and formatting documents",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   17
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 18,
+  "global_qid": 18,
+  "course": "OS",
+  "question": "Which variables live in the data section?",
+  "gold_answer": "global and static variables",
+  "full_answer": "global and static variables",
+  "source_slide": 18,
+  "source_slides": [
+   18
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Which variables live in the data section?",
+  "old_gold_answer": "global and static variables",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   18
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 19,
+  "global_qid": 19,
+  "course": "OS",
+  "question": "In a game, what might the data section store?",
+  "gold_answer": "the player's score, game settings, and the state of the game world",
+  "full_answer": "the player's score, game settings, and the state of the game world",
+  "source_slide": 18,
+  "source_slides": [
+   18
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "In a game, what might the data section store?",
+  "old_gold_answer": "the player's score, game settings, and the state of the game world",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   18
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 20,
+  "global_qid": 20,
+  "course": "OS",
+  "question": "Which memory area is used for dynamic memory allocation during program execution, with data allocated and deallocated as needed, rather than for function-call stack frames?",
+  "gold_answer": "The heap",
+  "full_answer": "The heap is a dynamic memory area used for allocating memory during the program's execution.",
+  "source_slide": 19,
+  "source_slides": [
+   19
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "ambiguous",
+  "correction_note": "Question now specifies dynamic allocation (heap) vs stack frames; gold/full verbatim.",
+  "old_question": "Which memory area grows and shrinks while the program runs?",
+  "old_gold_answer": "The heap",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   19
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 21,
+  "global_qid": 21,
+  "course": "OS",
+  "question": "In a web browser, what is the heap used for?",
+  "gold_answer": "rendering web pages, images, and other content",
+  "full_answer": "rendering web pages, images, and other content",
+  "source_slide": 19,
+  "source_slides": [
+   19
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "In a web browser, what is the heap used for?",
+  "old_gold_answer": "rendering web pages, images, and other content",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   19
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 22,
+  "global_qid": 22,
+  "course": "OS",
+  "question": "What does the stack manage?",
+  "gold_answer": "function calls and local variables",
+  "full_answer": "function calls and local variables",
+  "source_slide": 20,
+  "source_slides": [
+   20
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What does the stack manage?",
+  "old_gold_answer": "function calls and local variables",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   20
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 23,
+  "global_qid": 23,
+  "course": "OS",
+  "question": "What ordering principle does the stack follow for managing function calls and local variables?",
+  "gold_answer": "Last-In-First-Out (LIFO)",
+  "full_answer": "Last-In-First-Out (LIFO): when a function exits, its stack frame is removed.",
+  "source_slide": 20,
+  "source_slides": [
+   20
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "ambiguous",
+  "correction_note": "Informal 'give things back' wording replaced; gold verbatim, full second clause visually verbatim (column-interleaved).",
+  "old_question": "In what order does the stack give things back?",
+  "old_gold_answer": "Last-In-First-Out (LIFO)",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   20
+  ],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 24,
+  "global_qid": 24,
+  "course": "OS",
+  "question": "What is created when a function is called?",
+  "gold_answer": "a new stack frame",
+  "full_answer": "a new stack frame",
+  "source_slide": 20,
+  "source_slides": [
+   20
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is created when a function is called?",
+  "old_gold_answer": "a new stack frame",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   20
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 25,
+  "global_qid": 25,
+  "course": "OS",
+  "question": "What happens to the stack frame when a function exits?",
+  "gold_answer": "the stack frame is removed",
+  "full_answer": "the stack frame is removed",
+  "source_slide": 20,
+  "source_slides": [
+   20
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What happens to the stack frame when a function exits?",
+  "old_gold_answer": "the stack frame is removed",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 26,
+  "global_qid": 26,
+  "course": "OS",
+  "question": "What are the five process states in this topic?",
+  "gold_answer": "New, Ready, Running, Waiting, Terminated",
+  "full_answer": "New, Ready, Running, Waiting, Terminated",
+  "source_slide": 22,
+  "source_slides": [
+   22
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What are the five process states in this topic?",
+  "old_gold_answer": "New, Ready, Running, Waiting, Terminated",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 27,
+  "global_qid": 27,
+  "course": "OS",
+  "question": "In the New state, has the process started executing instructions?",
+  "gold_answer": "it hasn't started executing any instructions yet",
+  "full_answer": "it hasn't started executing any instructions yet",
+  "source_slide": 23,
+  "source_slides": [
+   23
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "In the New state, has the process started executing instructions?",
+  "old_gold_answer": "it hasn't started executing any instructions yet",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   23
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 28,
+  "global_qid": 28,
+  "course": "OS",
+  "question": "What is a Ready process waiting for?",
+  "gold_answer": "waiting to use the CPU",
+  "full_answer": "waiting to use the CPU",
+  "source_slide": 24,
+  "source_slides": [
+   24
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is a Ready process waiting for?",
+  "old_gold_answer": "waiting to use the CPU",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   24
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 29,
+  "global_qid": 29,
+  "course": "OS",
+  "question": "Where does the OS keep processes that are ready to run?",
+  "gold_answer": "a ready queue",
+  "full_answer": "a ready queue",
+  "source_slide": 24,
+  "source_slides": [
+   24
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Where does the OS keep processes that are ready to run?",
+  "old_gold_answer": "a ready queue",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   24
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 30,
+  "global_qid": 30,
+  "course": "OS",
+  "question": "How many processes can run on one CPU core at the same time?",
+  "gold_answer": "only one process can be in the running state on a CPU core",
+  "full_answer": "only one process can be in the running state on a CPU core",
+  "source_slide": 25,
+  "source_slides": [
+   25
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "How many processes can run on one CPU core at the same time?",
+  "old_gold_answer": "only one process can be in the running state on a CPU core",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   25
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 31,
+  "global_qid": 31,
+  "course": "OS",
+  "question": "Give an example of why a process enters the Waiting state.",
+  "gold_answer": "needs to read data from a disk but the data isn't immediately available",
+  "full_answer": "It needs to read data from a disk, but the disk data is not immediately available.",
+  "source_slide": 26,
+  "source_slides": [
+   26
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "incomplete",
+  "correction_note": "Added missing detail; expanded gold verbatim (slide curly apostrophe normalised).",
+  "old_question": "Give an example of why a process enters the Waiting state.",
+  "old_gold_answer": "needs to read data from a disk",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   26
+  ],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 32,
+  "global_qid": 32,
+  "course": "OS",
+  "question": "After the event it was waiting for happens, which state does a process return to?",
+  "gold_answer": "the ready state",
+  "full_answer": "the ready state",
+  "source_slide": 26,
+  "source_slides": [
+   26
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "After the event it was waiting for happens, which state does a process return to?",
+  "old_gold_answer": "the ready state",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   24,
+   26
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 33,
+  "global_qid": 33,
+  "course": "OS",
+  "question": "What happens to a process's resources when it terminates?",
+  "gold_answer": "All resources associated with it are released",
+  "full_answer": "All resources associated with it are released",
+  "source_slide": 27,
+  "source_slides": [
+   27
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What happens to a process's resources when it terminates?",
+  "old_gold_answer": "All resources associated with it are released",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   27
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 34,
+  "global_qid": 34,
+  "course": "OS",
+  "question": "Why does a terminated process stay around briefly?",
+  "gold_answer": "for cleanup before it is completely removed",
+  "full_answer": "for cleanup before it is completely removed",
+  "source_slide": 27,
+  "source_slides": [
+   27
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Why does a terminated process stay around briefly?",
+  "old_gold_answer": "for cleanup before it is completely removed",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   27
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 35,
+  "global_qid": 35,
+  "course": "OS",
+  "question": "What is a suspended process and where is it stored?",
+  "gold_answer": "temporarily paused and stored in secondary memory",
+  "full_answer": "temporarily paused and stored in secondary memory",
+  "source_slide": 29,
+  "source_slides": [
+   29
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is a suspended process and where is it stored?",
+  "old_gold_answer": "temporarily paused and stored in secondary memory",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   29
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 36,
+  "global_qid": 36,
+  "course": "OS",
+  "question": "What is the PCB in simple words?",
+  "gold_answer": "a data structure that is used to store the information of a process",
+  "full_answer": "a data structure that is used to store the information of a process",
+  "source_slide": 31,
+  "source_slides": [
+   31
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is the PCB in simple words?",
+  "old_gold_answer": "a data structure that is used to store the information of a process",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   31
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 37,
+  "global_qid": 37,
+  "course": "OS",
+  "question": "Name two things stored in a PCB.",
+  "gold_answer": "program counter, registers",
+  "full_answer": "program counter, registers",
+  "source_slide": 32,
+  "source_slides": [
+   32
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Name two things stored in a PCB.",
+  "old_gold_answer": "program counter, registers",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   32
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 38,
+  "global_qid": 38,
+  "course": "OS",
+  "question": "When you give a print command, what does the OS create for that job?",
+  "gold_answer": "a PCB is created for that process",
+  "full_answer": "a PCB is created for that process",
+  "source_slide": 34,
+  "source_slides": [
+   34
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "When you give a print command, what does the OS create for that job?",
+  "old_gold_answer": "a PCB is created for that process",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   34
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 39,
+  "global_qid": 39,
+  "course": "OS",
+  "question": "What makes each Process ID special?",
+  "gold_answer": "a unique identifier assigned to each process",
+  "full_answer": "a unique identifier assigned to each process",
+  "source_slide": 35,
+  "source_slides": [
+   35
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What makes each Process ID special?",
+  "old_gold_answer": "a unique identifier assigned to each process",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   35
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 40,
+  "global_qid": 40,
+  "course": "OS",
+  "question": "What does the Program Counter store?",
+  "gold_answer": "the address of the next instruction to be executed",
+  "full_answer": "the address of the next instruction to be executed",
+  "source_slide": 35,
+  "source_slides": [
+   35
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What does the Program Counter store?",
+  "old_gold_answer": "the address of the next instruction to be executed",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   35
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 41,
+  "global_qid": 41,
+  "course": "OS",
+  "question": "Why must CPU register values be saved during a context switch?",
+  "gold_answer": "to maintain the process's state",
+  "full_answer": "to maintain the process's state",
+  "source_slide": 36,
+  "source_slides": [
+   36
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Why must CPU register values be saved during a context switch?",
+  "old_gold_answer": "to maintain the process's state",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   36
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 42,
+  "global_qid": 42,
+  "course": "OS",
+  "question": "What scheduling details does the PCB keep?",
+  "gold_answer": "the process's priority, scheduling state, and time quantum",
+  "full_answer": "The process's priority, scheduling state, and time quantum, which applies in a pre-emptive scheduling system.",
+  "source_slide": 36,
+  "source_slides": [
+   36
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "incomplete",
+  "correction_note": "Added pre-emptive qualifier; slide 'time quantum if it's a pre-emptive scheduling system' is column-interleaved in layout extraction, so verbatim span stops before qualifier.",
+  "old_question": "What scheduling details does the PCB keep?",
+  "old_gold_answer": "the process's priority, scheduling state, and time quantum",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   36
+  ],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 43,
+  "global_qid": 43,
+  "course": "OS",
+  "question": "How does memory information in the PCB protect processes?",
+  "gold_answer": "prevent processes from accessing each other's memory",
+  "full_answer": "Base and limit registers define the memory boundaries for the process, helping prevent processes from accessing each other's memory.",
+  "source_slide": 37,
+  "source_slides": [
+   37
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "incomplete",
+  "correction_note": "Added base/limit registers; that clause is column-interleaved in layout extraction, old verbatim span kept as gold_answer.",
+  "old_question": "How does memory information in the PCB protect processes?",
+  "old_gold_answer": "prevent processes from accessing each other's memory",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   37
+  ],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 44,
+  "global_qid": 44,
+  "course": "OS",
+  "question": "What resource usage does accounting information track?",
+  "gold_answer": "CPU time, clock time, and the number of I/O operations",
+  "full_answer": "CPU time, clock time, and the number of I/O operations",
+  "source_slide": 37,
+  "source_slides": [
+   37
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What resource usage does accounting information track?",
+  "old_gold_answer": "CPU time, clock time, and the number of I/O operations",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 45,
+  "global_qid": 45,
+  "course": "OS",
+  "question": "What does I/O status information in the PCB maintain?",
+  "gold_answer": "the status of open files, devices, and any pending I/O requests",
+  "full_answer": "the status of open files, devices, and any pending I/O requests",
+  "source_slide": 38,
+  "source_slides": [
+   38
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What does I/O status information in the PCB maintain?",
+  "old_gold_answer": "the status of open files, devices, and any pending I/O requests",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 46,
+  "global_qid": 46,
+  "course": "OS",
+  "question": "What is process scheduling about?",
+  "gold_answer": "the management of multiple processes competing for CPU time",
+  "full_answer": "the management of multiple processes competing for CPU time",
+  "source_slide": 43,
+  "source_slides": [
+   43
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is process scheduling about?",
+  "old_gold_answer": "the management of multiple processes competing for CPU time",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   43
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 47,
+  "global_qid": 47,
+  "course": "OS",
+  "question": "What is the main goal of process scheduling?",
+  "gold_answer": "maximize CPU utilization while minimizing response time and ensuring fairness among processes",
+  "full_answer": "Maximize CPU utilization while minimizing response time and ensuring fairness among processes.",
+  "source_slide": 44,
+  "source_slides": [
+   44
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "incomplete",
+  "correction_note": "Added fairness; expanded gold verbatim.",
+  "old_question": "What is the main goal of process scheduling?",
+  "old_gold_answer": "maximize CPU utilization while minimizing response time",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   44
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 48,
+  "global_qid": 48,
+  "course": "OS",
+  "question": "Name the five scheduling policies in the slides.",
+  "gold_answer": "First-Come, First-Served (FCFS), Shortest Job Next (SJN), Round Robin, Priority-based, Multilevel Feedback Queues (MLFQ)",
+  "full_answer": "First-Come, First-Served (FCFS), Shortest Job Next (SJN), Round Robin, Priority-based, Multilevel Feedback Queues (MLFQ)",
+  "source_slide": 45,
+  "source_slides": [
+   45
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Name the five scheduling policies in the slides.",
+  "old_gold_answer": "First-Come, First-Served (FCFS), Shortest Job Next (SJN), Round Robin, Priority-based, Multilevel Feedback Queues (MLFQ)",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 49,
+  "global_qid": 49,
+  "course": "OS",
+  "question": "How does Round Robin share the CPU?",
+  "gold_answer": "each process is allocated a fixed time quantum (time slice)",
+  "full_answer": "each process is allocated a fixed time quantum (time slice)",
+  "source_slide": 46,
+  "source_slides": [
+   46
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "How does Round Robin share the CPU?",
+  "old_gold_answer": "each process is allocated a fixed time quantum (time slice)",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 50,
+  "global_qid": 50,
+  "course": "OS",
+  "question": "In MLFQ, where do processes start and where do they move?",
+  "gold_answer": "Processes start in the highest-priority queue and move to lower-priority queues",
+  "full_answer": "Processes start in the highest-priority queue and move to lower-priority queues",
+  "source_slide": 47,
+  "source_slides": [
+   47
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "In MLFQ, where do processes start and where do they move?",
+  "old_gold_answer": "Processes start in the highest-priority queue and move to lower-priority queues",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   47
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 1,
+  "global_qid": 51,
+  "course": "SE",
+  "question": "What should students be able to construct after this course?",
+  "gold_answer": "software: reliable",
+  "full_answer": "High-quality software: reliable, and reasonably easy to understand, modify and maintain.",
+  "source_slide": 2,
+  "source_slides": [
+   2
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "incomplete",
+  "correction_note": "Added reasonably-easy detail; full is visually verbatim but column-interleaved in layout extraction (old gold also non-contiguous); contiguous span 'software: reliable' kept as gold_answer.",
+  "old_question": "What should students be able to construct after this course?",
+  "old_gold_answer": "high-quality software: reliable",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   2
+  ],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 2,
+  "global_qid": 52,
+  "course": "SE",
+  "question": "Name three places software has a huge impact, from the slides.",
+  "gold_answer": "Space launch systems, Aircraft, Social media (Facebook)",
+  "full_answer": "Space launch systems, Aircraft, Social media (Facebook)",
+  "source_slide": 3,
+  "source_slides": [
+   3
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Name three places software has a huge impact, from the slides.",
+  "old_gold_answer": "Space launch systems, Aircraft, Social media (Facebook)",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   3
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 3,
+  "global_qid": 53,
+  "course": "SE",
+  "question": "What conclusion do the slides draw about where software is?",
+  "gold_answer": "software is almost everywhere",
+  "full_answer": "software is almost everywhere",
+  "source_slide": 4,
+  "source_slides": [
+   4
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What conclusion do the slides draw about where software is?",
+  "old_gold_answer": "software is almost everywhere",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   4
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 4,
+  "global_qid": 54,
+  "course": "SE",
+  "question": "What customer-related problem can occur in software development?",
+  "gold_answer": "does not fulfill the needs of the customer",
+  "full_answer": "The final software does not fulfill the needs of the customer.",
+  "source_slide": 5,
+  "source_slides": [
+   5
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "must_fix",
+  "correction_note": "Question rewritten per Hasnain; gold/full verbatim slide bullet.",
+  "old_question": "What is one problem when final software does not match the customer?",
+  "old_gold_answer": "does not fulfill the needs of the customer",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   5
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 5,
+  "global_qid": 55,
+  "course": "SE",
+  "question": "Why can adding features later be a problem?",
+  "gold_answer": "Hard to extend and improve: adding functionality later can be near impossible",
+  "full_answer": "Because the software may be difficult to extend or improve, making new functionality nearly impossible to add.",
+  "source_slide": 5,
+  "source_slides": [
+   5
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "must_fix",
+  "correction_note": "Hasnain full answer is a supported paraphrase (slide: 'near impossible', 'adding functionality later'); verbatim span kept as gold_answer.",
+  "old_question": "Why can adding features later be a problem?",
+  "old_gold_answer": "Hard to extend and improve",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   5
+  ],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 6,
+  "global_qid": 56,
+  "course": "SE",
+  "question": "What does bad quality software look like?",
+  "gold_answer": "frequent errors, hard to use",
+  "full_answer": "frequent errors, hard to use",
+  "source_slide": 5,
+  "source_slides": [
+   5
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What does bad quality software look like?",
+  "old_gold_answer": "frequent errors, hard to use",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   5
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 7,
+  "global_qid": 57,
+  "course": "SE",
+  "question": "According to Deming, what must you do before doing your best?",
+  "gold_answer": "you must know what to do",
+  "full_answer": "you must know what to do",
+  "source_slide": 6,
+  "source_slides": [
+   6
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "According to Deming, what must you do before doing your best?",
+  "old_gold_answer": "you must know what to do",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   6
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 8,
+  "global_qid": 58,
+  "course": "SE",
+  "question": "What does Einstein's quote say a wise person does?",
+  "gold_answer": "wise person avoids it",
+  "full_answer": "A wise person avoids a problem.",
+  "source_slide": 6,
+  "source_slides": [
+   6
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "must_fix",
+  "correction_note": "Slide quote: 'A clever person solves a problem. A wise person avoids it.' Pronoun resolved per Hasnain; contiguous verbatim span 'wise person avoids it' (leading 'A' is column-interleaved in layout extraction).",
+  "old_question": "What does Einstein's quote say a wise person does?",
+  "old_gold_answer": "A wise person avoids it",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   6
+  ],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 9,
+  "global_qid": 59,
+  "course": "SE",
+  "question": "What is the IEEE definition of software engineering?",
+  "gold_answer": "The application of a systematic, disciplined, quantifiable approach to the development, operation, and maintenance of software",
+  "full_answer": "The application of a systematic, disciplined, quantifiable approach to the development, operation, and maintenance of software; that is, the application of engineering to software. Also the study of such engineering approaches.",
+  "source_slide": 7,
+  "source_slides": [
+   7
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "incomplete",
+  "correction_note": "Added study-of-approaches detail. Slide wording is 'Also the study of such approaches' (after 'application of engineering to software'), so 'engineering approaches' is supported in substance, wording variant flagged. Gold kept shorter: full verbatim span is ~30 words, at/over extractive 30-token cap, EM would be impossible.",
+  "old_question": "What is the IEEE definition of software engineering?",
+  "old_gold_answer": "The application of a systematic, disciplined, quantifiable approach to the development, operation, and maintenance of software",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   7
+  ],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 10,
+  "global_qid": 60,
+  "course": "SE",
+  "question": "Software should be delivered at what time?",
+  "gold_answer": "Delivered at the established date",
+  "full_answer": "Delivered at the established date",
+  "source_slide": 7,
+  "source_slides": [
+   7
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Software should be delivered at what time?",
+  "old_gold_answer": "Delivered at the established date",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 11,
+  "global_qid": 61,
+  "course": "SE",
+  "question": "What does reliable software not do?",
+  "gold_answer": "Does not crash",
+  "full_answer": "Does not crash",
+  "source_slide": 7,
+  "source_slides": [
+   7
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What does reliable software not do?",
+  "old_gold_answer": "Does not crash",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   7
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 12,
+  "global_qid": 62,
+  "course": "SE",
+  "question": "Complete software should have what kind of documentation?",
+  "gold_answer": "Good documentation",
+  "full_answer": "Good documentation",
+  "source_slide": 7,
+  "source_slides": [
+   7
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Complete software should have what kind of documentation?",
+  "old_gold_answer": "Good documentation",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   7
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 13,
+  "global_qid": 63,
+  "course": "SE",
+  "question": "Software engineering is concerned with what, from specification to maintenance?",
+  "gold_answer": "all aspects of software production",
+  "full_answer": "all aspects of software production",
+  "source_slide": 8,
+  "source_slides": [
+   8
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Software engineering is concerned with what, from specification to maintenance?",
+  "old_gold_answer": "all aspects of software production",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   8
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 14,
+  "global_qid": 64,
+  "course": "SE",
+  "question": "What do engineers apply selectively?",
+  "gold_answer": "theories, methods and tools",
+  "full_answer": "theories, methods and tools",
+  "source_slide": 8,
+  "source_slides": [
+   8
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What do engineers apply selectively?",
+  "old_gold_answer": "theories, methods and tools",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   8
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 15,
+  "global_qid": 65,
+  "course": "SE",
+  "question": "Within what constraints must engineers work?",
+  "gold_answer": "organizational and financial constraints",
+  "full_answer": "organizational and financial constraints",
+  "source_slide": 8,
+  "source_slides": [
+   8
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Within what constraints must engineers work?",
+  "old_gold_answer": "organizational and financial constraints",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   8
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 16,
+  "global_qid": 66,
+  "course": "SE",
+  "question": "Besides development, what else counts as all aspects of production?",
+  "gold_answer": "software project management",
+  "full_answer": "Software project management, and developing tools, methods and theories that support production.",
+  "source_slide": 8,
+  "source_slides": [
+   8
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "incomplete",
+  "correction_note": "Added tools/methods/theories; slide clause column-interleaved ('developing the tools, methods and ... theories that support production'), old verbatim span kept.",
+  "old_question": "Besides development, what else counts as all aspects of production?",
+  "old_gold_answer": "software project management",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   8
+  ],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 17,
+  "global_qid": 67,
+  "course": "SE",
+  "question": "What is generic software?",
+  "gold_answer": "Stand-alone systems sold on the open market",
+  "full_answer": "Stand-alone systems sold on the open market",
+  "source_slide": 9,
+  "source_slides": [
+   9
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is generic software?",
+  "old_gold_answer": "Stand-alone systems sold on the open market",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 18,
+  "global_qid": 68,
+  "course": "SE",
+  "question": "Who is generic software sold to?",
+  "gold_answer": "governments, businesses and consumers",
+  "full_answer": "governments, businesses and consumers",
+  "source_slide": 9,
+  "source_slides": [
+   9
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Who is generic software sold to?",
+  "old_gold_answer": "governments, businesses and consumers",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 19,
+  "global_qid": 69,
+  "course": "SE",
+  "question": "What is custom software?",
+  "gold_answer": "Commissioned by a particular customer",
+  "full_answer": "Commissioned by a particular customer",
+  "source_slide": 9,
+  "source_slides": [
+   9
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is custom software?",
+  "old_gold_answer": "Commissioned by a particular customer",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   9
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 20,
+  "global_qid": 70,
+  "course": "SE",
+  "question": "Who can build custom software?",
+  "gold_answer": "an in-house team or an external company",
+  "full_answer": "an in-house team or an external company",
+  "source_slide": 9,
+  "source_slides": [
+   9
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Who can build custom software?",
+  "old_gold_answer": "an in-house team or an external company",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 21,
+  "global_qid": 71,
+  "course": "SE",
+  "question": "Why were project-based software engineering methods a poor fit for software product development?",
+  "gold_answer": "Project-based and product-based development differ fundamentally",
+  "full_answer": "Project-based methods assumed successful software engineering needs a lot of preparatory work before writing programs, but project-based and product-based development differ fundamentally, so applying project-based techniques to software product development was a poor fit.",
+  "source_slide": 10,
+  "source_slides": [
+   10
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "ambiguous",
+  "correction_note": "Full explains fundamental difference per slide columns (Assumption/Adapted/But a poor fit). Gold is visually verbatim but NOT contiguous in layout-extracted chunk (4-column interleaving): strict retrieval credit and extractive-span EM are impossible for this item as extracted; generator EM remains possible. Disclosed, not silent.",
+  "old_question": "Why were project-based methods a poor fit for products?",
+  "old_gold_answer": "Project-based and product-based development differ fundamentally",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 22,
+  "global_qid": 72,
+  "course": "SE",
+  "question": "In project-based SE, who owns the requirements?",
+  "gold_answer": "requirements owned by an external client",
+  "full_answer": "requirements owned by an external client",
+  "source_slide": 11,
+  "source_slides": [
+   11
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "In project-based SE, who owns the requirements?",
+  "old_gold_answer": "requirements owned by an external client",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   11
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 23,
+  "global_qid": 73,
+  "course": "SE",
+  "question": "In project-based work, who designs and implements the system?",
+  "gold_answer": "a software company (the contractor)",
+  "full_answer": "a software company (the contractor)",
+  "source_slide": 11,
+  "source_slides": [
+   11
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "In project-based work, who designs and implements the system?",
+  "old_gold_answer": "a software company (the contractor)",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   11
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 24,
+  "global_qid": 74,
+  "course": "SE",
+  "question": "Who decides when a project-based system's lifetime ends?",
+  "gold_answer": "the customer pays for support and decides when it ends",
+  "full_answer": "the customer pays for support and decides when it ends",
+  "source_slide": 11,
+  "source_slides": [
+   11
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Who decides when a project-based system's lifetime ends?",
+  "old_gold_answer": "the customer pays for support and decides when it ends",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   11
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 25,
+  "global_qid": 75,
+  "course": "SE",
+  "question": "What is the starting point of product software engineering?",
+  "gold_answer": "a business opportunity identified by individuals or a company",
+  "full_answer": "a business opportunity identified by individuals or a company",
+  "source_slide": 12,
+  "source_slides": [
+   12
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is the starting point of product software engineering?",
+  "old_gold_answer": "a business opportunity identified by individuals or a company",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   12
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 26,
+  "global_qid": 76,
+  "course": "SE",
+  "question": "Why is rapid delivery essential for products?",
+  "gold_answer": "to capture the market",
+  "full_answer": "to capture the market",
+  "source_slide": 12,
+  "source_slides": [
+   12
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Why is rapid delivery essential for products?",
+  "old_gold_answer": "to capture the market",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   12
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 27,
+  "global_qid": 77,
+  "course": "SE",
+  "question": "What do products in a product line share?",
+  "gold_answer": "a common core",
+  "full_answer": "a common core",
+  "source_slide": 13,
+  "source_slides": [
+   13
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What do products in a product line share?",
+  "old_gold_answer": "a common core",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   13
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 28,
+  "global_qid": 78,
+  "course": "SE",
+  "question": "What is a platform, with the example given?",
+  "gold_answer": "Functionality on which new applications are built",
+  "full_answer": "Functionality on which new applications are built, such as Facebook and its Facebook apps.",
+  "source_slide": 13,
+  "source_slides": [
+   13
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "must_fix",
+  "correction_note": "Hasnain full adds slide example bullet ('Example: Facebook and its Facebook apps'); definition span verbatim.",
+  "old_question": "What is a platform, with the example given?",
+  "old_gold_answer": "Functionality on which new applications are built",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   13
+  ],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 29,
+  "global_qid": 79,
+  "course": "SE",
+  "question": "Where do stand-alone products run?",
+  "gold_answer": "entirely on the customer's computer",
+  "full_answer": "entirely on the customer's computer",
+  "source_slide": 14,
+  "source_slides": [
+   14
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Where do stand-alone products run?",
+  "old_gold_answer": "entirely on the customer's computer",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   14
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 30,
+  "global_qid": 80,
+  "course": "SE",
+  "question": "In service-based software, where are functionality and user data?",
+  "gold_answer": "on the vendor's servers",
+  "full_answer": "On the vendor's servers.",
+  "source_slide": 14,
+  "source_slides": [
+   14
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "must_fix",
+  "correction_note": "Hasnain gold; slide text 'some or all execution and data storage on the vendor's servers' + diagram labels Product functionality/User data under Vendor's servers. Old gold was diagram labels, not location.",
+  "old_question": "In service-based software, where are functionality and user data?",
+  "old_gold_answer": "Product functionality, User data",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   14
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 31,
+  "global_qid": 81,
+  "course": "SE",
+  "question": "Name three kinds of development with no external customer.",
+  "gold_answer": "Student projects, Research software, Internal tools",
+  "full_answer": "Student projects, Research software, Internal tools",
+  "source_slide": 15,
+  "source_slides": [
+   15
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Name three kinds of development with no external customer.",
+  "old_gold_answer": "Student projects, Research software, Internal tools",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   15
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 32,
+  "global_qid": 82,
+  "course": "SE",
+  "question": "What three questions should a product vision answer?",
+  "gold_answer": "What, Who, Why",
+  "full_answer": "What is the product? Who are its users? Why should customers buy it?",
+  "source_slide": 16,
+  "source_slides": [
+   16
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "incomplete",
+  "correction_note": "Expanded three questions per Hasnain. Slide exact wording: 'What is the product to be developed? Who are the target customers and users? Why should customers buy this product?' (column-interleaved); Hasnain wording supported in substance.",
+  "old_question": "What three questions should a product vision answer?",
+  "old_gold_answer": "What, Who, Why",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   16
+  ],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 33,
+  "global_qid": 83,
+  "course": "SE",
+  "question": "In Moore's template, what comes after FOR?",
+  "gold_answer": "(target customer)",
+  "full_answer": "(target customer)",
+  "source_slide": 17,
+  "source_slides": [
+   17
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "In Moore's template, what comes after FOR?",
+  "old_gold_answer": "(target customer)",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   17
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 34,
+  "global_qid": 84,
+  "course": "SE",
+  "question": "Who is iLearn for?",
+  "gold_answer": "teachers and educators",
+  "full_answer": "teachers and educators",
+  "source_slide": 18,
+  "source_slides": [
+   18
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Who is iLearn for?",
+  "old_gold_answer": "teachers and educators",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   18
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 35,
+  "global_qid": 85,
+  "course": "SE",
+  "question": "What does iLearn let teachers do?",
+  "gold_answer": "easily configure the resources used by their classes and students",
+  "full_answer": "easily configure the resources used by their classes and students",
+  "source_slide": 18,
+  "source_slides": [
+   18
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What does iLearn let teachers do?",
+  "old_gold_answer": "easily configure the resources used by their classes and students",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   18
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 36,
+  "global_qid": 86,
+  "course": "SE",
+  "question": "Unlike Moodle, what does iLearn focus on?",
+  "gold_answer": "the learning process rather than administration",
+  "full_answer": "the learning process rather than administration",
+  "source_slide": 18,
+  "source_slides": [
+   18
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Unlike Moodle, what does iLearn focus on?",
+  "old_gold_answer": "the learning process rather than administration",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 37,
+  "global_qid": 87,
+  "course": "SE",
+  "question": "What can domain experience show developers?",
+  "gold_answer": "the software support people need",
+  "full_answer": "the software support people need",
+  "source_slide": 19,
+  "source_slides": [
+   19
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What can domain experience show developers?",
+  "old_gold_answer": "the software support people need",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   19
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 38,
+  "global_qid": 88,
+  "course": "SE",
+  "question": "Why talk to prospective customers for a product vision?",
+  "gold_answer": "reveal the problems and constraints that limit buying new software",
+  "full_answer": "reveal the problems and constraints that limit buying new software",
+  "source_slide": 19,
+  "source_slides": [
+   19
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Why talk to prospective customers for a product vision?",
+  "old_gold_answer": "reveal the problems and constraints that limit buying new software",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 39,
+  "global_qid": 89,
+  "course": "SE",
+  "question": "What should you build before committing to a product?",
+  "gold_answer": "Build a prototype as an experiment",
+  "full_answer": "Build a prototype as an experiment",
+  "source_slide": 19,
+  "source_slides": [
+   19
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What should you build before committing to a product?",
+  "old_gold_answer": "Build a prototype as an experiment",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   19
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 40,
+  "global_qid": 90,
+  "course": "SE",
+  "question": "What are product managers responsible for overall?",
+  "gold_answer": "planning, development and marketing",
+  "full_answer": "planning, development and marketing",
+  "source_slide": 20,
+  "source_slides": [
+   20
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What are product managers responsible for overall?",
+  "old_gold_answer": "planning, development and marketing",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   20
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 41,
+  "global_qid": 91,
+  "course": "SE",
+  "question": "Why must engineers care about the passage of time?",
+  "gold_answer": "eventual need for change",
+  "full_answer": "eventual need for change",
+  "source_slide": 21,
+  "source_slides": [
+   21
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Why must engineers care about the passage of time?",
+  "old_gold_answer": "eventual need for change",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   21
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 42,
+  "global_qid": 92,
+  "course": "SE",
+  "question": "Why can software systems become expensive to change?",
+  "gold_answer": "extremely complex",
+  "full_answer": "Software systems can quickly become extremely complex and difficult to understand.",
+  "source_slide": 22,
+  "source_slides": [
+   22
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "ambiguous",
+  "correction_note": "Question repetition ('expensive to change') removed from answer. Full visually verbatim minus repeated tail; layout extraction interleaves right column, contiguous span 'extremely complex' kept as gold_answer (short span: read F1 vs full_answer too).",
+  "old_question": "Why can software systems become expensive to change?",
+  "old_gold_answer": "extremely complex, difficult to understand and expensive to change",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   22
+  ],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 43,
+  "global_qid": 93,
+  "course": "SE",
+  "question": "Professional software is intended for use by whom?",
+  "gold_answer": "someone other than its developer",
+  "full_answer": "someone other than its developer",
+  "source_slide": 23,
+  "source_slides": [
+   23
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Professional software is intended for use by whom?",
+  "old_gold_answer": "someone other than its developer",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   23
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 44,
+  "global_qid": 94,
+  "course": "SE",
+  "question": "What four attributes make good software?",
+  "gold_answer": "Maintainability, Dependability and security, Efficiency, Acceptability",
+  "full_answer": "Maintainability, Dependability and security, Efficiency, Acceptability",
+  "source_slide": 24,
+  "source_slides": [
+   24
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What four attributes make good software?",
+  "old_gold_answer": "Maintainability, Dependability and security, Efficiency, Acceptability",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 45,
+  "global_qid": 95,
+  "course": "SE",
+  "question": "Why is maintainability critical?",
+  "gold_answer": "change is inevitable in a changing business environment",
+  "full_answer": "change is inevitable in a changing business environment",
+  "source_slide": 24,
+  "source_slides": [
+   24
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Why is maintainability critical?",
+  "old_gold_answer": "change is inevitable in a changing business environment",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 46,
+  "global_qid": 96,
+  "course": "SE",
+  "question": "What must efficiency avoid wasting?",
+  "gold_answer": "memory and processor cycles",
+  "full_answer": "memory and processor cycles",
+  "source_slide": 24,
+  "source_slides": [
+   24
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What must efficiency avoid wasting?",
+  "old_gold_answer": "memory and processor cycles",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   24
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 47,
+  "global_qid": 97,
+  "course": "SE",
+  "question": "Why is software engineering cheaper in the long run?",
+  "gold_answer": "Most costs come from changing software after it goes into use",
+  "full_answer": "Most costs come from changing software after it goes into use",
+  "source_slide": 25,
+  "source_slides": [
+   25
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Why is software engineering cheaper in the long run?",
+  "old_gold_answer": "Most costs come from changing software after it goes into use",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 48,
+  "global_qid": 98,
+  "course": "SE",
+  "question": "What are the four fundamental software process activities?",
+  "gold_answer": "Software specification, Software development, Software validation, Software evolution",
+  "full_answer": "Software specification, Software development, Software validation, Software evolution",
+  "source_slide": 25,
+  "source_slides": [
+   25
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What are the four fundamental software process activities?",
+  "old_gold_answer": "Software specification, Software development, Software validation, Software evolution",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 49,
+  "global_qid": 99,
+  "course": "SE",
+  "question": "What does systems engineering include besides software?",
+  "gold_answer": "hardware, policy and process design, and deployment",
+  "full_answer": "hardware, policy and process design, and deployment",
+  "source_slide": 26,
+  "source_slides": [
+   26
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What does systems engineering include besides software?",
+  "old_gold_answer": "hardware, policy and process design, and deployment",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 50,
+  "global_qid": 100,
+  "course": "SE",
+  "question": "Name the four ethics areas listed.",
+  "gold_answer": "Confidentiality, Competence, Intellectual property rights, Computer misuse",
+  "full_answer": "Confidentiality, Competence, Intellectual property rights, Computer misuse",
+  "source_slide": 29,
+  "source_slides": [
+   29
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Name the four ethics areas listed.",
+  "old_gold_answer": "Confidentiality, Competence, Intellectual property rights, Computer misuse",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 1,
+  "global_qid": 101,
+  "course": "MGMT",
+  "question": "What is a decision?",
+  "gold_answer": "a conclusion or resolution made after considering alternatives",
+  "full_answer": "a conclusion or resolution made after considering alternatives",
+  "source_slide": 4,
+  "source_slides": [
+   4
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is a decision?",
+  "old_gold_answer": "a conclusion or resolution made after considering alternatives",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   4
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 2,
+  "global_qid": 102,
+  "course": "MGMT",
+  "question": "How many steps are in the decision-making process?",
+  "gold_answer": "eight steps",
+  "full_answer": "eight steps",
+  "source_slide": 5,
+  "source_slides": [
+   5
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "How many steps are in the decision-making process?",
+  "old_gold_answer": "eight steps",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   2,
+   5,
+   38
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 3,
+  "global_qid": 103,
+  "course": "MGMT",
+  "question": "What is the first step in decision making?",
+  "gold_answer": "Identifying a problem",
+  "full_answer": "Identifying a problem",
+  "source_slide": 5,
+  "source_slides": [
+   5
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is the first step in decision making?",
+  "old_gold_answer": "Identifying a problem",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   5
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 4,
+  "global_qid": 104,
+  "course": "MGMT",
+  "question": "What is a problem in decision making?",
+  "gold_answer": "an obstacle that makes it difficult to achieve a desired goal",
+  "full_answer": "an obstacle that makes it difficult to achieve a desired goal",
+  "source_slide": 6,
+  "source_slides": [
+   6
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is a problem in decision making?",
+  "old_gold_answer": "an obstacle that makes it difficult to achieve a desired goal",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   6
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 5,
+  "global_qid": 105,
+  "course": "MGMT",
+  "question": "Every decision starts with a discrepancy between what?",
+  "gold_answer": "an existing and a desired condition",
+  "full_answer": "an existing and a desired condition",
+  "source_slide": 6,
+  "source_slides": [
+   6
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Every decision starts with a discrepancy between what?",
+  "old_gold_answer": "an existing and a desired condition",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   6
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 6,
+  "global_qid": 106,
+  "course": "MGMT",
+  "question": "What are decision criteria?",
+  "gold_answer": "factors that are important to resolving the problem",
+  "full_answer": "factors that are important to resolving the problem",
+  "source_slide": 7,
+  "source_slides": [
+   7
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What are decision criteria?",
+  "old_gold_answer": "factors that are important to resolving the problem",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   7
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 7,
+  "global_qid": 107,
+  "course": "MGMT",
+  "question": "Which criteria did Amanda use for standing desks?",
+  "gold_answer": "durability, height range, electronic controls, and customization",
+  "full_answer": "durability, height range, electronic controls, and customization",
+  "source_slide": 7,
+  "source_slides": [
+   7
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Which criteria did Amanda use for standing desks?",
+  "old_gold_answer": "durability, height range, electronic controls, and customization",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   7
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 8,
+  "global_qid": 108,
+  "course": "MGMT",
+  "question": "What weight was given to durability in the example?",
+  "gold_answer": "10",
+  "full_answer": "10",
+  "source_slide": 8,
+  "source_slides": [
+   8
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What weight was given to durability in the example?",
+  "old_gold_answer": "10",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   8,
+   10,
+   13
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 9,
+  "global_qid": 109,
+  "course": "MGMT",
+  "question": "Why allocate weights to criteria?",
+  "gold_answer": "give them the correct priority in the decision",
+  "full_answer": "give them the correct priority in the decision",
+  "source_slide": 9,
+  "source_slides": [
+   9
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Why allocate weights to criteria?",
+  "old_gold_answer": "give them the correct priority in the decision",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   9
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 10,
+  "global_qid": 110,
+  "course": "MGMT",
+  "question": "How many standing desk alternatives did Amanda identify?",
+  "gold_answer": "five standing desks",
+  "full_answer": "five standing desks",
+  "source_slide": 11,
+  "source_slides": [
+   11
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "How many standing desk alternatives did Amanda identify?",
+  "old_gold_answer": "five standing desks",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   11
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 11,
+  "global_qid": 111,
+  "course": "MGMT",
+  "question": "In step 5, what do you analyze alternatives with?",
+  "gold_answer": "the criteria established in step 2",
+  "full_answer": "the criteria established in step 2",
+  "source_slide": 12,
+  "source_slides": [
+   12
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "In step 5, what do you analyze alternatives with?",
+  "old_gold_answer": "the criteria established in step 2",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   12
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 12,
+  "global_qid": 112,
+  "course": "MGMT",
+  "question": "Which alternative should be selected in step 6?",
+  "gold_answer": "the alternative that generates the highest total",
+  "full_answer": "the alternative that generates the highest total",
+  "source_slide": 12,
+  "source_slides": [
+   12
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Which alternative should be selected in step 6?",
+  "old_gold_answer": "the alternative that generates the highest total",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   12
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 13,
+  "global_qid": 113,
+  "course": "MGMT",
+  "question": "Which desk had the highest total score?",
+  "gold_answer": "VertDesk v3",
+  "full_answer": "VertDesk v3",
+  "source_slide": 13,
+  "source_slides": [
+   13
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Which desk had the highest total score?",
+  "old_gold_answer": "VertDesk v3",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   10,
+   13
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 14,
+  "global_qid": 114,
+  "course": "MGMT",
+  "question": "What does implementing the alternative involve besides action?",
+  "gold_answer": "Convey the decision to those affected and get their commitment",
+  "full_answer": "Convey the decision to those affected and get their commitment",
+  "source_slide": 14,
+  "source_slides": [
+   14
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What does implementing the alternative involve besides action?",
+  "old_gold_answer": "Convey the decision to those affected and get their commitment",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   14
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 15,
+  "global_qid": 115,
+  "course": "MGMT",
+  "question": "What does evaluating decision effectiveness check?",
+  "gold_answer": "whether the problem was resolved",
+  "full_answer": "whether the problem was resolved",
+  "source_slide": 15,
+  "source_slides": [
+   15
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What does evaluating decision effectiveness check?",
+  "old_gold_answer": "whether the problem was resolved",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   15
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 16,
+  "global_qid": 116,
+  "course": "MGMT",
+  "question": "What is rational decision making?",
+  "gold_answer": "choices that are logical and consistent and maximize value",
+  "full_answer": "choices that are logical and consistent and maximize value",
+  "source_slide": 18,
+  "source_slides": [
+   18
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is rational decision making?",
+  "old_gold_answer": "choices that are logical and consistent and maximize value",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   18
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 17,
+  "global_qid": 117,
+  "course": "MGMT",
+  "question": "Rationality assumes the problem faced is what?",
+  "gold_answer": "clear and unambiguous",
+  "full_answer": "clear and unambiguous",
+  "source_slide": 18,
+  "source_slides": [
+   18
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Rationality assumes the problem faced is what?",
+  "old_gold_answer": "clear and unambiguous",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   18,
+   39,
+   40
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 18,
+  "global_qid": 118,
+  "course": "MGMT",
+  "question": "Decisions are made in whose best interest under rationality?",
+  "gold_answer": "the best interest of the organization",
+  "full_answer": "the best interest of the organization",
+  "source_slide": 18,
+  "source_slides": [
+   18
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Decisions are made in whose best interest under rationality?",
+  "old_gold_answer": "the best interest of the organization",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   18
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 19,
+  "global_qid": 119,
+  "course": "MGMT",
+  "question": "What is intuitive decision making based on?",
+  "gold_answer": "experience, feelings, and accumulated judgment",
+  "full_answer": "experience, feelings, and accumulated judgment",
+  "source_slide": 19,
+  "source_slides": [
+   19
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is intuitive decision making based on?",
+  "old_gold_answer": "experience, feelings, and accumulated judgment",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   19,
+   40
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 20,
+  "global_qid": 120,
+  "course": "MGMT",
+  "question": "What are structured problems?",
+  "gold_answer": "straightforward, familiar, and easily defined problems",
+  "full_answer": "straightforward, familiar, and easily defined problems",
+  "source_slide": 21,
+  "source_slides": [
+   21
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What are structured problems?",
+  "old_gold_answer": "straightforward, familiar, and easily defined problems",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   21
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 21,
+  "global_qid": 121,
+  "course": "MGMT",
+  "question": "What are programmed decisions?",
+  "gold_answer": "repetitive decisions that can be handled by a routine approach",
+  "full_answer": "repetitive decisions that can be handled by a routine approach",
+  "source_slide": 21,
+  "source_slides": [
+   21
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What are programmed decisions?",
+  "old_gold_answer": "repetitive decisions that can be handled by a routine approach",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   21,
+   41
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 22,
+  "global_qid": 122,
+  "course": "MGMT",
+  "question": "What is a procedure?",
+  "gold_answer": "a series of sequential steps used to respond to a well-structured problem",
+  "full_answer": "a series of sequential steps used to respond to a well-structured problem",
+  "source_slide": 22,
+  "source_slides": [
+   22
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is a procedure?",
+  "old_gold_answer": "a series of sequential steps used to respond to a well-structured problem",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   22
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 23,
+  "global_qid": 123,
+  "course": "MGMT",
+  "question": "What is a rule in programmed decisions?",
+  "gold_answer": "an explicit statement that tells managers what can or cannot be done",
+  "full_answer": "an explicit statement that tells managers what can or cannot be done",
+  "source_slide": 22,
+  "source_slides": [
+   22
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is a rule in programmed decisions?",
+  "old_gold_answer": "an explicit statement that tells managers what can or cannot be done",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   22
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 24,
+  "global_qid": 124,
+  "course": "MGMT",
+  "question": "What is a policy?",
+  "gold_answer": "a guideline for making decisions",
+  "full_answer": "a guideline for making decisions",
+  "source_slide": 22,
+  "source_slides": [
+   22
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is a policy?",
+  "old_gold_answer": "a guideline for making decisions",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   22
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 25,
+  "global_qid": 125,
+  "course": "MGMT",
+  "question": "What are unstructured problems?",
+  "gold_answer": "problems that are new or unusual and for which information is ambiguous or incomplete",
+  "full_answer": "Problems that are new or unusual and for which information is ambiguous or incomplete.",
+  "source_slide": 23,
+  "source_slides": [
+   23
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "incomplete",
+  "correction_note": "Added ambiguous/incomplete; expanded gold verbatim.",
+  "old_question": "What are unstructured problems?",
+  "old_gold_answer": "problems that are new or unusual",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   23
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 26,
+  "global_qid": 126,
+  "course": "MGMT",
+  "question": "Nonprogrammed decisions involve what kind of solutions?",
+  "gold_answer": "custom-made solutions",
+  "full_answer": "custom-made solutions",
+  "source_slide": 23,
+  "source_slides": [
+   23
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Nonprogrammed decisions involve what kind of solutions?",
+  "old_gold_answer": "custom-made solutions",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   23
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 27,
+  "global_qid": 127,
+  "course": "MGMT",
+  "question": "At which managerial level are nonprogrammed decisions made?",
+  "gold_answer": "Upper levels",
+  "full_answer": "Upper levels",
+  "source_slide": 24,
+  "source_slides": [
+   24
+  ],
+  "type": "difference",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "At which managerial level are nonprogrammed decisions made?",
+  "old_gold_answer": "Upper levels",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   24
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 28,
+  "global_qid": 128,
+  "course": "MGMT",
+  "question": "How readily available is information for programmed decisions?",
+  "gold_answer": "Readily available",
+  "full_answer": "Information is readily available.",
+  "source_slide": 24,
+  "source_slides": [
+   24
+  ],
+  "type": "difference",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "must_fix",
+  "correction_note": "Question rewritten per Hasnain; gold verbatim in Exhibit 3-6 Information row.",
+  "old_question": "What information is available for programmed decisions?",
+  "old_gold_answer": "Readily available",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   24
+  ],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 29,
+  "global_qid": 129,
+  "course": "MGMT",
+  "question": "On what two dimensions do decision-making styles differ?",
+  "gold_answer": "way of thinking, tolerance for ambiguity",
+  "full_answer": "way of thinking, tolerance for ambiguity",
+  "source_slide": 25,
+  "source_slides": [
+   25
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "On what two dimensions do decision-making styles differ?",
+  "old_gold_answer": "way of thinking, tolerance for ambiguity",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 30,
+  "global_qid": 130,
+  "course": "MGMT",
+  "question": "Name the four decision-making styles.",
+  "gold_answer": "directive, analytic, conceptual, and behavioral",
+  "full_answer": "directive, analytic, conceptual, and behavioral",
+  "source_slide": 25,
+  "source_slides": [
+   25
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Name the four decision-making styles.",
+  "old_gold_answer": "directive, analytic, conceptual, and behavioral",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   25
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 31,
+  "global_qid": 131,
+  "course": "MGMT",
+  "question": "What is the directive style?",
+  "gold_answer": "low tolerance for ambiguity and seek rationality",
+  "full_answer": "low tolerance for ambiguity and seek rationality",
+  "source_slide": 27,
+  "source_slides": [
+   27
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is the directive style?",
+  "old_gold_answer": "low tolerance for ambiguity and seek rationality",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   27
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 32,
+  "global_qid": 132,
+  "course": "MGMT",
+  "question": "How is analytic style different from directive?",
+  "gold_answer": "higher tolerance for ambiguity",
+  "full_answer": "higher tolerance for ambiguity",
+  "source_slide": 27,
+  "source_slides": [
+   27
+  ],
+  "type": "difference",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "How is analytic style different from directive?",
+  "old_gold_answer": "higher tolerance for ambiguity",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   27
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 33,
+  "global_qid": 133,
+  "course": "MGMT",
+  "question": "Conceptual decision makers are intuitive with what tolerance?",
+  "gold_answer": "high tolerance for ambiguity",
+  "full_answer": "high tolerance for ambiguity",
+  "source_slide": 27,
+  "source_slides": [
+   27
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Conceptual decision makers are intuitive with what tolerance?",
+  "old_gold_answer": "high tolerance for ambiguity",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   27
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 34,
+  "global_qid": 134,
+  "course": "MGMT",
+  "question": "How many common decision-making biases are identified?",
+  "gold_answer": "12 common decision errors",
+  "full_answer": "12 common decision errors",
+  "source_slide": 28,
+  "source_slides": [
+   28
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "How many common decision-making biases are identified?",
+  "old_gold_answer": "12 common decision errors",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   28
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 35,
+  "global_qid": 135,
+  "course": "MGMT",
+  "question": "What is overconfidence bias?",
+  "gold_answer": "holding unrealistically positive views of oneself",
+  "full_answer": "holding unrealistically positive views of oneself",
+  "source_slide": 29,
+  "source_slides": [
+   29
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is overconfidence bias?",
+  "old_gold_answer": "holding unrealistically positive views of oneself",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   29
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 36,
+  "global_qid": 136,
+  "course": "MGMT",
+  "question": "What is the anchoring effect?",
+  "gold_answer": "fixating on initial information",
+  "full_answer": "fixating on initial information",
+  "source_slide": 29,
+  "source_slides": [
+   29
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is the anchoring effect?",
+  "old_gold_answer": "fixating on initial information",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   29
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 37,
+  "global_qid": 137,
+  "course": "MGMT",
+  "question": "What is confirmation bias?",
+  "gold_answer": "seeking out information that reaffirms past choices",
+  "full_answer": "seeking out information that reaffirms past choices",
+  "source_slide": 30,
+  "source_slides": [
+   30
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is confirmation bias?",
+  "old_gold_answer": "seeking out information that reaffirms past choices",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   30
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 38,
+  "global_qid": 138,
+  "course": "MGMT",
+  "question": "What is availability bias?",
+  "gold_answer": "losing decision-making objectivity by focusing on the most recent events",
+  "full_answer": "Losing decision-making objectivity by focusing on the most recent events.",
+  "source_slide": 31,
+  "source_slides": [
+   31
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "incomplete",
+  "correction_note": "Added objectivity detail; expanded gold verbatim.",
+  "old_question": "What is availability bias?",
+  "old_gold_answer": "focusing on the most recent events",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   31
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 39,
+  "global_qid": 139,
+  "course": "MGMT",
+  "question": "What is randomness bias?",
+  "gold_answer": "creating unfounded meaning out of random events",
+  "full_answer": "creating unfounded meaning out of random events",
+  "source_slide": 31,
+  "source_slides": [
+   31
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is randomness bias?",
+  "old_gold_answer": "creating unfounded meaning out of random events",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   31
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 40,
+  "global_qid": 140,
+  "course": "MGMT",
+  "question": "What do sunk-cost errors forget about current actions?",
+  "gold_answer": "cannot influence past events",
+  "full_answer": "Sunk-cost errors forget that current actions cannot influence past events and relate only to future consequences.",
+  "source_slide": 32,
+  "source_slides": [
+   32
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "ambiguous",
+  "correction_note": "Grammar fixed ('sunk costs errors forget' -> natural question); gold/full verbatim.",
+  "old_question": "Sunk costs errors forget that current actions cannot do what?",
+  "old_gold_answer": "cannot influence past events",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   32
+  ],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 41,
+  "global_qid": 141,
+  "course": "MGMT",
+  "question": "What is hindsight bias?",
+  "gold_answer": "mistakenly believing that an event could have been predicted once the actual outcome is known",
+  "full_answer": "Mistakenly believing that an event could have been predicted once the actual outcome is known.",
+  "source_slide": 32,
+  "source_slides": [
+   32
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "incomplete",
+  "correction_note": "Added outcome-known detail; expanded gold verbatim.",
+  "old_question": "What is hindsight bias?",
+  "old_gold_answer": "mistakenly believing that an event could have been predicted",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   32
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 42,
+  "global_qid": 142,
+  "course": "MGMT",
+  "question": "What is big data?",
+  "gold_answer": "the vast amount of quantifiable data that can be analyzed by highly sophisticated data processing",
+  "full_answer": "The vast amount of quantifiable data that can be analyzed by highly sophisticated data processing.",
+  "source_slide": 34,
+  "source_slides": [
+   34
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "incomplete",
+  "correction_note": "Added sophisticated-processing detail; expanded gold verbatim.",
+  "old_question": "What is big data?",
+  "old_gold_answer": "the vast amount of quantifiable data",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   34
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 43,
+  "global_qid": 143,
+  "course": "MGMT",
+  "question": "Why is collecting data for its own sake a problem?",
+  "gold_answer": "wasted effort",
+  "full_answer": "wasted effort",
+  "source_slide": 34,
+  "source_slides": [
+   34
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Why is collecting data for its own sake a problem?",
+  "old_gold_answer": "wasted effort",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   34
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 44,
+  "global_qid": 144,
+  "course": "MGMT",
+  "question": "What does AI use to solve complex problems?",
+  "gold_answer": "computing power",
+  "full_answer": "computing power",
+  "source_slide": 35,
+  "source_slides": [
+   35
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What does AI use to solve complex problems?",
+  "old_gold_answer": "computing power",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   35,
+   45
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 45,
+  "global_qid": 145,
+  "course": "MGMT",
+  "question": "What is machine learning?",
+  "gold_answer": "a method of data analysis that automates analytical model building",
+  "full_answer": "a method of data analysis that automates analytical model building",
+  "source_slide": 36,
+  "source_slides": [
+   36
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is machine learning?",
+  "old_gold_answer": "a method of data analysis that automates analytical model building",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   36
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 46,
+  "global_qid": 146,
+  "course": "MGMT",
+  "question": "Deep learning is a subset of what?",
+  "gold_answer": "machine learning",
+  "full_answer": "machine learning",
+  "source_slide": 36,
+  "source_slides": [
+   36
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Deep learning is a subset of what?",
+  "old_gold_answer": "machine learning",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   35,
+   36,
+   44,
+   45
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 47,
+  "global_qid": 147,
+  "course": "MGMT",
+  "question": "What is analytics?",
+  "gold_answer": "the use of mathematics, statistics, predictive modeling, and machine learning to find meaningful patterns in a data set",
+  "full_answer": "The use of mathematics, statistics, predictive modeling, and machine learning to find meaningful patterns in a dataset.",
+  "source_slide": 36,
+  "source_slides": [
+   36
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "incomplete",
+  "correction_note": "Added meaningful-patterns detail; expanded gold verbatim (slide 'data set', full 'dataset').",
+  "old_question": "What is analytics?",
+  "old_gold_answer": "the use of mathematics, statistics, predictive modeling, and machine learning",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   36
+  ],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 48,
+  "global_qid": 148,
+  "course": "MGMT",
+  "question": "Why not rely entirely on AI for unstructured decisions?",
+  "gold_answer": "take advantage of the strengths of both approaches while mitigating the risks of relying on either",
+  "full_answer": "Combining human judgment with AI can use the strengths of both and reduce the risks of relying on either alone.",
+  "source_slide": 37,
+  "source_slides": [
+   37
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "must_fix",
+  "correction_note": "Hasnain full is supported paraphrase (slide: integrate human judgment and AI; strengths of both; mitigating risks of relying on either); verbatim span kept as gold_answer.",
+  "old_question": "Why not rely entirely on AI for unstructured decisions?",
+  "old_gold_answer": "not wise for companies to rely entirely on AI",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   37
+  ],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 49,
+  "global_qid": 149,
+  "course": "MGMT",
+  "question": "What approach integrates human judgment and AI?",
+  "gold_answer": "Using AI to augment decisions",
+  "full_answer": "Using AI to augment decisions",
+  "source_slide": 37,
+  "source_slides": [
+   37
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What approach integrates human judgment and AI?",
+  "old_gold_answer": "Using AI to augment decisions",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   37
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 50,
+  "global_qid": 150,
+  "course": "MGMT",
+  "question": "What is satisficing?",
+  "gold_answer": "accept solutions that are good enough",
+  "full_answer": "accept solutions that are good enough",
+  "source_slide": 40,
+  "source_slides": [
+   40
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is satisficing?",
+  "old_gold_answer": "accept solutions that are good enough",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   40
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 1,
+  "global_qid": 151,
+  "course": "ENT",
+  "question": "What is entrepreneurship in simple words?",
+  "gold_answer": "The process of starting new businesses",
+  "full_answer": "The process of starting new businesses",
+  "source_slide": 2,
+  "source_slides": [
+   2
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is entrepreneurship in simple words?",
+  "old_gold_answer": "The process of starting new businesses",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   2,
+   3
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 2,
+  "global_qid": 152,
+  "course": "ENT",
+  "question": "How is an entrepreneur different from a small-business owner in ambition?",
+  "gold_answer": "Wants to change the world",
+  "full_answer": "An entrepreneur wants to change the world, while a small-business owner wants to make a living.",
+  "source_slide": 2,
+  "source_slides": [
+   2
+  ],
+  "type": "difference",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "incomplete",
+  "correction_note": "Added small-business-owner contrast; both clauses verbatim on slide but not contiguous, entrepreneur span kept as gold_answer.",
+  "old_question": "How is an entrepreneur different from a small-business owner in ambition?",
+  "old_gold_answer": "Wants to change the world",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   2,
+   3
+  ],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 3,
+  "global_qid": 153,
+  "course": "ENT",
+  "question": "What example is given of seeing opportunity where others see risk?",
+  "gold_answer": "a bike-sharing app and fleet",
+  "full_answer": "a bike-sharing app and fleet",
+  "source_slide": 2,
+  "source_slides": [
+   2
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What example is given of seeing opportunity where others see risk?",
+  "old_gold_answer": "a bike-sharing app and fleet",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   2,
+   3
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 4,
+  "global_qid": 154,
+  "course": "ENT",
+  "question": "What is a technopreneur?",
+  "gold_answer": "an entrepreneur that uses technology",
+  "full_answer": "an entrepreneur that uses technology",
+  "source_slide": 2,
+  "source_slides": [
+   2
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is a technopreneur?",
+  "old_gold_answer": "an entrepreneur that uses technology",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   2,
+   3
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 5,
+  "global_qid": 155,
+  "course": "ENT",
+  "question": "How many new US businesses were formed in 2021?",
+  "gold_answer": "5.4M",
+  "full_answer": "5.4M",
+  "source_slide": 2,
+  "source_slides": [
+   2
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "How many new US businesses were formed in 2021?",
+  "old_gold_answer": "5.4M",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   2,
+   3
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 6,
+  "global_qid": 156,
+  "course": "ENT",
+  "question": "What does creative destruction make entrepreneurial firms?",
+  "gold_answer": "agents of change",
+  "full_answer": "agents of change",
+  "source_slide": 4,
+  "source_slides": [
+   4
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What does creative destruction make entrepreneurial firms?",
+  "old_gold_answer": "agents of change",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   4
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 7,
+  "global_qid": 157,
+  "course": "ENT",
+  "question": "What share of new jobs since 1995 came from small businesses?",
+  "gold_answer": "63%",
+  "full_answer": "63%",
+  "source_slide": 4,
+  "source_slides": [
+   4
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What share of new jobs since 1995 came from small businesses?",
+  "old_gold_answer": "63%",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   4
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 8,
+  "global_qid": 158,
+  "course": "ENT",
+  "question": "What is social entrepreneurship?",
+  "gold_answer": "Business with an embedded social purpose",
+  "full_answer": "Business with an embedded social purpose",
+  "source_slide": 4,
+  "source_slides": [
+   4
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is social entrepreneurship?",
+  "old_gold_answer": "Business with an embedded social purpose",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   4
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 9,
+  "global_qid": 159,
+  "course": "ENT",
+  "question": "What does microfinance in Bangladesh do?",
+  "gold_answer": "tiny loans help reduce rural poverty",
+  "full_answer": "tiny loans help reduce rural poverty",
+  "source_slide": 4,
+  "source_slides": [
+   4
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What does microfinance in Bangladesh do?",
+  "old_gold_answer": "tiny loans help reduce rural poverty",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   4
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 10,
+  "global_qid": 160,
+  "course": "ENT",
+  "question": "Around what share of start-ups fail in year one?",
+  "gold_answer": "Around 20%",
+  "full_answer": "Around 20%",
+  "source_slide": 4,
+  "source_slides": [
+   4
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Around what share of start-ups fail in year one?",
+  "old_gold_answer": "Around 20%",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   4
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 11,
+  "global_qid": 161,
+  "course": "ENT",
+  "question": "What are the four steps of the entrepreneurial process?",
+  "gold_answer": "Explore the context, Identify opportunities, Start the venture, Manage the venture",
+  "full_answer": "Explore the context, Identify opportunities, Start the venture, Manage the venture",
+  "source_slide": 5,
+  "source_slides": [
+   5
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What are the four steps of the entrepreneurial process?",
+  "old_gold_answer": "Explore the context, Identify opportunities, Start the venture, Manage the venture",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 12,
+  "global_qid": 162,
+  "course": "ENT",
+  "question": "What does exploring the context set?",
+  "gold_answer": "the rules of the game",
+  "full_answer": "the rules of the game",
+  "source_slide": 5,
+  "source_slides": [
+   5
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What does exploring the context set?",
+  "old_gold_answer": "the rules of the game",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   5
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 13,
+  "global_qid": 163,
+  "course": "ENT",
+  "question": "What is an entrepreneurial mindset?",
+  "gold_answer": "an inclination to discover, evaluate, and take advantage of opportunities",
+  "full_answer": "an inclination to discover, evaluate, and take advantage of opportunities",
+  "source_slide": 6,
+  "source_slides": [
+   6
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is an entrepreneurial mindset?",
+  "old_gold_answer": "an inclination to discover, evaluate, and take advantage of opportunities",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   6
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 14,
+  "global_qid": 164,
+  "course": "ENT",
+  "question": "Name four entrepreneur skills from the slides.",
+  "gold_answer": "Vision, Passion, Creativity, Taking Risks",
+  "full_answer": "Vision, Passion, Creativity, Taking Risks",
+  "source_slide": 7,
+  "source_slides": [
+   7
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Name four entrepreneur skills from the slides.",
+  "old_gold_answer": "Vision, Passion, Creativity, Taking Risks",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   7
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 15,
+  "global_qid": 165,
+  "course": "ENT",
+  "question": "What is creativity?",
+  "gold_answer": "the ability to develop new ideas",
+  "full_answer": "the ability to develop new ideas",
+  "source_slide": 9,
+  "source_slides": [
+   9
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is creativity?",
+  "old_gold_answer": "the ability to develop new ideas",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   9
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 16,
+  "global_qid": 166,
+  "course": "ENT",
+  "question": "How is innovation different from creativity?",
+  "gold_answer": "the ability to apply creative solutions",
+  "full_answer": "the ability to apply creative solutions",
+  "source_slide": 9,
+  "source_slides": [
+   9
+  ],
+  "type": "difference",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "How is innovation different from creativity?",
+  "old_gold_answer": "the ability to apply creative solutions",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   9
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 17,
+  "global_qid": 167,
+  "course": "ENT",
+  "question": "When finding opportunities, what should you look for?",
+  "gold_answer": "pain points",
+  "full_answer": "pain points",
+  "source_slide": 12,
+  "source_slides": [
+   12
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "When finding opportunities, what should you look for?",
+  "old_gold_answer": "pain points",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   5,
+   12
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 18,
+  "global_qid": 168,
+  "course": "ENT",
+  "question": "What Zipcar example shows design thinking?",
+  "gold_answer": "a car as transport, not a possession",
+  "full_answer": "a car as transport, not a possession",
+  "source_slide": 12,
+  "source_slides": [
+   12
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What Zipcar example shows design thinking?",
+  "old_gold_answer": "a car as transport, not a possession",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   12
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 19,
+  "global_qid": 169,
+  "course": "ENT",
+  "question": "What are two financing options for a small business?",
+  "gold_answer": "own savings, credit cards",
+  "full_answer": "own savings, credit cards",
+  "source_slide": 12,
+  "source_slides": [
+   12
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What are two financing options for a small business?",
+  "old_gold_answer": "own savings, credit cards",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   12
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 20,
+  "global_qid": 170,
+  "course": "ENT",
+  "question": "What should an entrepreneur identify before starting a business?",
+  "gold_answer": "a market opportunity",
+  "full_answer": "a market opportunity",
+  "source_slide": 13,
+  "source_slides": [
+   13
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What should an entrepreneur identify before starting a business?",
+  "old_gold_answer": "a market opportunity",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   13
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 21,
+  "global_qid": 171,
+  "course": "ENT",
+  "question": "What campus example of a customer need is given?",
+  "gold_answer": "Students need affordable meals near campus",
+  "full_answer": "Students need affordable meals near campus",
+  "source_slide": 13,
+  "source_slides": [
+   13
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What campus example of a customer need is given?",
+  "old_gold_answer": "Students need affordable meals near campus",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   13
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 22,
+  "global_qid": 172,
+  "course": "ENT",
+  "question": "What does assessing business feasibility check?",
+  "gold_answer": "whether the business idea can be implemented with the available resources, skills and funding",
+  "full_answer": "whether the business idea can be implemented with the available resources, skills and funding",
+  "source_slide": 14,
+  "source_slides": [
+   14
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What does assessing business feasibility check?",
+  "old_gold_answer": "whether the business idea can be implemented with the available resources, skills and funding",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   14
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 23,
+  "global_qid": 173,
+  "course": "ENT",
+  "question": "What is SWOT analysis used to identify?",
+  "gold_answer": "internal strengths and weaknesses and external opportunities and threats",
+  "full_answer": "internal strengths and weaknesses and external opportunities and threats",
+  "source_slide": 15,
+  "source_slides": [
+   15
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is SWOT analysis used to identify?",
+  "old_gold_answer": "internal strengths and weaknesses and external opportunities and threats",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   15
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 24,
+  "global_qid": 174,
+  "course": "ENT",
+  "question": "How can a small bakery use its loyal customers, in the example?",
+  "gold_answer": "introduce online ordering",
+  "full_answer": "introduce online ordering",
+  "source_slide": 16,
+  "source_slides": [
+   16
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "How can a small bakery use its loyal customers, in the example?",
+  "old_gold_answer": "introduce online ordering",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   16
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 25,
+  "global_qid": 175,
+  "course": "ENT",
+  "question": "What are Porter's three competitive strategies?",
+  "gold_answer": "Cost Leadership Strategy, Differentiation Strategy, Focus Strategy",
+  "full_answer": "Cost Leadership Strategy, Differentiation Strategy, Focus Strategy",
+  "source_slide": 17,
+  "source_slides": [
+   17,
+   18,
+   19
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "multi_slide",
+  "correction_note": "Answer correct per Hasnain; source slides 17 (Cost Leadership), 18 (Differentiation), 19 (Focus). No single chunk contains full gold; retrieval credit = any of slides 17-19 (labelled exception). Readers get dense top-1 single-slide context, so full-list EM from context alone is impossible unless model supplies other strategies from prior knowledge; disclosed.",
+  "old_question": "What are Porter's three competitive strategies?",
+  "old_gold_answer": "Cost Leadership Strategy, Differentiation Strategy, Focus Strategy",
+  "verbatim_status": "multi_slide_no_single_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ }
+]

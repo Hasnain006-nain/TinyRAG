@@ -65,13 +65,28 @@ spans in 92.4% of sampled questions, so it remains extractive-friendly).
 SciQ retrieval Recall@1: BM25 94.0%, hybrid RRF 90.8%, MiniLM 84.8%.
 Extractive vs generative on identical SciQ evidence: Holm-adjusted
 p = 1.8 × 10⁻⁹ (paper, Section 6.7).
+Split by whether the normalised answer string was in the retrieved chunk:
+SciQ available (n=416) extractive 77.2% vs generation 57.0%; unavailable
+(n=84) extractive 0.0% (near-tautological verbatim-span ceiling) vs
+generation 9.5% (no-retrieval 15.5% on the same 84; most successes
+parametric). SQuAD: available (n=410) 71.0% / 44.4% SmolLM2 / 62.2% Qwen;
+unavailable (n=90) 0.0% / 4.4% / 2.2%. The chunk-size/retriever selection
+check is a question-disjoint retrospective replication (0 common question
+IDs; 89/452 passages shared, 101/500 selection questions on a shared
+passage) — not passage-disjoint or unseen-passage validation.
 
-### Course-material pilot (VM CPU; four slide decks, 175 AI-authored questions)
+### Course-material pilot (VM CPU; four slide decks, 175 AI-drafted, author-reviewed questions)
 
 Four decks from the author's own courses (operating systems, software
 engineering, entrepreneurship, management; 47 + 28 + 18 + 44 slide units).
-Questions were authored by an AI system from extracted slide text — they are
-**not** student or instructor questions, and no learner was involved. This
+Questions were drafted by an AI system from extracted slide text, then all
+175 were reviewed by the author against the slides on 24 December 2026
+(29 revised: 9 corrections, 14 completeness, 5 wording, 1 multi-slide label)
+and the pilot was rerun after revision — they are **not** student or
+instructor questions, and no learner was involved. Retrieval credit in the
+rerun is strict gold-containing-chunk (the earlier source-slide fallback is
+reported only for comparability); 22 list/interleaved gold answers are
+strict-impossible, capping strict Recall@k at 87.4%. This
 is pilot evidence about components on course material, not evidence of
 learner benefit. Slide decks themselves are not redistributed in this
 repository; only the authored questions, short gold answer spans, scripts
@@ -79,10 +94,10 @@ and results are included.
 
 | Measure (pooled, n=175) | Result |
 |---|---:|
-| Hybrid retrieval Recall@1 | **81.7%** (dense 74.3%, BM25 73.1%) |
-| Extractive reader Exact Match / Token F1 | **28.6% / 0.5208** |
-| SmolLM2 Q4_K_M generation, same top-1 slide | **7.4% / 0.2486** |
-| Q4 generation without retrieval | 1.1% / 0.0966 |
+| Hybrid strict Recall@1 / @3 / @5 | **70.9% / 85.1% / 86.3%** (dense strict R@1 65.7%, BM25 64.6%; strict-answerable-only n=153 hybrid 81.0% / 97.4% / 98.7%; source-slide hybrid R@1 82.3%) |
+| Extractive reader Exact Match / Token F1 | **32.6% / 0.5364** (vs full_answer 29.7% / 0.5198) |
+| SmolLM2 Q4_K_M generation, same top-1 slide | **8.0% / 0.2539** (vs full_answer 6.3% / 0.2455) |
+| Q4 generation without retrieval | 2.3% / 0.1006 |
 
 ### CPU cost profile
 
@@ -91,10 +106,13 @@ and results are included.
 | Query embedding | VM CPU | 2.29–2.68 ms | — |
 | Dense retrieval (529 chunks) | VM CPU | 0.05 ms | — |
 | BM25 retrieval | VM CPU | 1.94–2.20 ms | — |
-| Extractive reader | VM CPU | 82.78 ms | ~0.93 GB (full pipeline) |
-| SmolLM2 Q4_K_M generation | VM CPU | 6,555 ms | ~2.25 GB (in-process) |
-| Extractive reader only | **i7 laptop** (n=50, 4 threads) | **133.62 ms** (p95 222.01 ms) | **949.6 MB** peak RSS |
-| Extractive end-to-end | i7 laptop (n=50) | 142.14 ms | (same process) |
+| Extractive reader, same-implementation sliding-window decoder (n=500, reader only; reproduces EM 58.2% / F1 0.6993, 500/500 predictions identical to GPU) | VM CPU (shared, contended — not i7, not clean latency) | 287.9 ms median | 322.5 MB (reader-only process; not comparable with full-pipeline figures) |
+| Extractive reader, simplified argmax decoder (EM 50.0% on same inputs, −8.2 points vs sliding-window) | VM CPU | 82.78 ms | ~0.93 GB (full pipeline) |
+| SmolLM2 Q4_K_M generation | VM CPU (separate run, n=50) | 6,555 ms | ~2.25 GB (combined embedder+generator process) |
+| Extractive reader, same-implementation sliding-window decoder (n=500, reader only, pre-retrieved chunks; EM 58.2% / F1 0.6993 reproduced exactly, 500/500 predictions identical to GPU) | **i7 laptop** (4 threads, Windows 11) | **79.88 ms** median (mean 82.52 ms, p95 133.44 ms) | **250.4 MB** peak RSS (reader-only process) |
+| Extractive reader, simplified argmax decoder (n=500, reader only; EM 50.0% / F1 0.6211, −8.2 points vs sliding-window at similar latency) | **i7 laptop** (4 threads) | 84.43 ms median (mean 87.49 ms, p95 141.13 ms) | 257.9 MB peak RSS (reader-only process) |
+| Extractive reader only, simplified argmax decoder (earlier run) | i7 laptop (n=50, 4 threads) | 133.62 ms (p95 222.01 ms) | 949.6 MB peak RSS (full pipeline; not comparable with reader-only figures) |
+| Extractive end-to-end, simplified argmax decoder | i7 laptop (n=50) | 142.14 ms | (same process) |
 
 FP32 generation peak memory on the i7 laptop remains unmeasured (see
 `experiments/cpu_profiling/results_i7.json` for why); Q4 generation numbers
@@ -139,8 +157,10 @@ analysis note stating hardware, sample, seed and caveats. In outline:
    (retrieval only; CPU).
 4. **CPU profiling**: `experiments/cpu_profiling/cpu_profiling.py` and
    `gen_profiling.py` (the latter needs the official SmolLM2 Q4_K_M GGUF
-   file, which is not redistributed here). `results_i7.json` records the
-   laptop run and what could not be measured on it.
+   file, which is not redistributed here). `results_i7.json` records the earlier
+   simplified-decoder laptop run; `results_i7_v3.json` records the
+   same-implementation sliding-window + argmax benchmark (n=500,
+   reader only) on the i7.
 5. **Course pilot**: `experiments/course_pilot/qa_authored*.py` hold the
    authored questions; `run_pilot*.py` run retrieval and both readers.
    These scripts expect locally extracted slide text as input — the decks
@@ -171,17 +191,29 @@ reader, SQuAD, SciQ) from their original sources.
   differences are part of the measured contrast.
 - Error taxonomy is automatic pre-coding with AI second coding only — no
   human evaluation has been done.
-- Some absolute CPU costs come from a shared VM CPU, not the target laptop;
-  FP32 generation peak memory on the laptop is unmeasured.
-- The course pilot used AI-authored questions on four single-topic decks
-  with diagram content lost in text extraction; no learners or learning
-  outcomes were studied.
+- Some absolute CPU costs come from a shared contended VM CPU, not the
+  target laptop; on the i7 only the simplified argmax decoder has been
+  measured (133.62 ms reader median, n=50), which scores 8.2 EM points below
+  the sliding-window implementation behind the 58.2% quality figure, so an
+  i7 sliding-window measurement is pending and laptop latency must not be
+  paired with headline quality. FP32 generation peak memory on the laptop
+  is unmeasured. Peak-memory figures across reader-only, full-pipeline and
+  combined-generator processes are not directly comparable.
+- The chunk/retriever selection check is a question-disjoint retrospective
+  replication, not passage-disjoint validation (89/452 passages shared).
+- The course pilot used AI-drafted, author-reviewed questions on four
+  single-topic decks with diagram content lost in text extraction; no
+  learners or learning outcomes were studied.
+- Datasets are not redistributed: SQuAD is CC BY-SA and SciQ is
+  CC BY-NC 3.0 (attribution required); obtain both from official sources.
+  The supplementary archive excludes datasets and slide text.
 
 ## AI-use disclosure
 
 Generative AI tools assisted with literature organisation, experiment
 scripting, figure preparation and draft editing, performed the labelled AI
-second coding and answer audit, and authored the course-pilot questions.
+second coding and answer audit, and drafted the course-pilot questions
+(author-reviewed against the slides before the rerun).
 All experiments were run as described and numbers checked against the
 underlying outputs. See the disclosure in `paper/paper-final.md`.
 

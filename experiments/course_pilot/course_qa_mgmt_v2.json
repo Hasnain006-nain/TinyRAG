@@ -1,0 +1,1213 @@
+[
+ {
+  "qid": 1,
+  "global_qid": 101,
+  "course": "MGMT",
+  "question": "What is a decision?",
+  "gold_answer": "a conclusion or resolution made after considering alternatives",
+  "full_answer": "a conclusion or resolution made after considering alternatives",
+  "source_slide": 4,
+  "source_slides": [
+   4
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is a decision?",
+  "old_gold_answer": "a conclusion or resolution made after considering alternatives",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   4
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 2,
+  "global_qid": 102,
+  "course": "MGMT",
+  "question": "How many steps are in the decision-making process?",
+  "gold_answer": "eight steps",
+  "full_answer": "eight steps",
+  "source_slide": 5,
+  "source_slides": [
+   5
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "How many steps are in the decision-making process?",
+  "old_gold_answer": "eight steps",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   2,
+   5,
+   38
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 3,
+  "global_qid": 103,
+  "course": "MGMT",
+  "question": "What is the first step in decision making?",
+  "gold_answer": "Identifying a problem",
+  "full_answer": "Identifying a problem",
+  "source_slide": 5,
+  "source_slides": [
+   5
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is the first step in decision making?",
+  "old_gold_answer": "Identifying a problem",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   5
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 4,
+  "global_qid": 104,
+  "course": "MGMT",
+  "question": "What is a problem in decision making?",
+  "gold_answer": "an obstacle that makes it difficult to achieve a desired goal",
+  "full_answer": "an obstacle that makes it difficult to achieve a desired goal",
+  "source_slide": 6,
+  "source_slides": [
+   6
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is a problem in decision making?",
+  "old_gold_answer": "an obstacle that makes it difficult to achieve a desired goal",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   6
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 5,
+  "global_qid": 105,
+  "course": "MGMT",
+  "question": "Every decision starts with a discrepancy between what?",
+  "gold_answer": "an existing and a desired condition",
+  "full_answer": "an existing and a desired condition",
+  "source_slide": 6,
+  "source_slides": [
+   6
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Every decision starts with a discrepancy between what?",
+  "old_gold_answer": "an existing and a desired condition",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   6
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 6,
+  "global_qid": 106,
+  "course": "MGMT",
+  "question": "What are decision criteria?",
+  "gold_answer": "factors that are important to resolving the problem",
+  "full_answer": "factors that are important to resolving the problem",
+  "source_slide": 7,
+  "source_slides": [
+   7
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What are decision criteria?",
+  "old_gold_answer": "factors that are important to resolving the problem",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   7
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 7,
+  "global_qid": 107,
+  "course": "MGMT",
+  "question": "Which criteria did Amanda use for standing desks?",
+  "gold_answer": "durability, height range, electronic controls, and customization",
+  "full_answer": "durability, height range, electronic controls, and customization",
+  "source_slide": 7,
+  "source_slides": [
+   7
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Which criteria did Amanda use for standing desks?",
+  "old_gold_answer": "durability, height range, electronic controls, and customization",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   7
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 8,
+  "global_qid": 108,
+  "course": "MGMT",
+  "question": "What weight was given to durability in the example?",
+  "gold_answer": "10",
+  "full_answer": "10",
+  "source_slide": 8,
+  "source_slides": [
+   8
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What weight was given to durability in the example?",
+  "old_gold_answer": "10",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   8,
+   10,
+   13
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 9,
+  "global_qid": 109,
+  "course": "MGMT",
+  "question": "Why allocate weights to criteria?",
+  "gold_answer": "give them the correct priority in the decision",
+  "full_answer": "give them the correct priority in the decision",
+  "source_slide": 9,
+  "source_slides": [
+   9
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Why allocate weights to criteria?",
+  "old_gold_answer": "give them the correct priority in the decision",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   9
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 10,
+  "global_qid": 110,
+  "course": "MGMT",
+  "question": "How many standing desk alternatives did Amanda identify?",
+  "gold_answer": "five standing desks",
+  "full_answer": "five standing desks",
+  "source_slide": 11,
+  "source_slides": [
+   11
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "How many standing desk alternatives did Amanda identify?",
+  "old_gold_answer": "five standing desks",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   11
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 11,
+  "global_qid": 111,
+  "course": "MGMT",
+  "question": "In step 5, what do you analyze alternatives with?",
+  "gold_answer": "the criteria established in step 2",
+  "full_answer": "the criteria established in step 2",
+  "source_slide": 12,
+  "source_slides": [
+   12
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "In step 5, what do you analyze alternatives with?",
+  "old_gold_answer": "the criteria established in step 2",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   12
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 12,
+  "global_qid": 112,
+  "course": "MGMT",
+  "question": "Which alternative should be selected in step 6?",
+  "gold_answer": "the alternative that generates the highest total",
+  "full_answer": "the alternative that generates the highest total",
+  "source_slide": 12,
+  "source_slides": [
+   12
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Which alternative should be selected in step 6?",
+  "old_gold_answer": "the alternative that generates the highest total",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   12
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 13,
+  "global_qid": 113,
+  "course": "MGMT",
+  "question": "Which desk had the highest total score?",
+  "gold_answer": "VertDesk v3",
+  "full_answer": "VertDesk v3",
+  "source_slide": 13,
+  "source_slides": [
+   13
+  ],
+  "type": "example",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Which desk had the highest total score?",
+  "old_gold_answer": "VertDesk v3",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   10,
+   13
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 14,
+  "global_qid": 114,
+  "course": "MGMT",
+  "question": "What does implementing the alternative involve besides action?",
+  "gold_answer": "Convey the decision to those affected and get their commitment",
+  "full_answer": "Convey the decision to those affected and get their commitment",
+  "source_slide": 14,
+  "source_slides": [
+   14
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What does implementing the alternative involve besides action?",
+  "old_gold_answer": "Convey the decision to those affected and get their commitment",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   14
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 15,
+  "global_qid": 115,
+  "course": "MGMT",
+  "question": "What does evaluating decision effectiveness check?",
+  "gold_answer": "whether the problem was resolved",
+  "full_answer": "whether the problem was resolved",
+  "source_slide": 15,
+  "source_slides": [
+   15
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What does evaluating decision effectiveness check?",
+  "old_gold_answer": "whether the problem was resolved",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   15
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 16,
+  "global_qid": 116,
+  "course": "MGMT",
+  "question": "What is rational decision making?",
+  "gold_answer": "choices that are logical and consistent and maximize value",
+  "full_answer": "choices that are logical and consistent and maximize value",
+  "source_slide": 18,
+  "source_slides": [
+   18
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is rational decision making?",
+  "old_gold_answer": "choices that are logical and consistent and maximize value",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   18
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 17,
+  "global_qid": 117,
+  "course": "MGMT",
+  "question": "Rationality assumes the problem faced is what?",
+  "gold_answer": "clear and unambiguous",
+  "full_answer": "clear and unambiguous",
+  "source_slide": 18,
+  "source_slides": [
+   18
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Rationality assumes the problem faced is what?",
+  "old_gold_answer": "clear and unambiguous",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   18,
+   39,
+   40
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 18,
+  "global_qid": 118,
+  "course": "MGMT",
+  "question": "Decisions are made in whose best interest under rationality?",
+  "gold_answer": "the best interest of the organization",
+  "full_answer": "the best interest of the organization",
+  "source_slide": 18,
+  "source_slides": [
+   18
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Decisions are made in whose best interest under rationality?",
+  "old_gold_answer": "the best interest of the organization",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   18
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 19,
+  "global_qid": 119,
+  "course": "MGMT",
+  "question": "What is intuitive decision making based on?",
+  "gold_answer": "experience, feelings, and accumulated judgment",
+  "full_answer": "experience, feelings, and accumulated judgment",
+  "source_slide": 19,
+  "source_slides": [
+   19
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is intuitive decision making based on?",
+  "old_gold_answer": "experience, feelings, and accumulated judgment",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   19,
+   40
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 20,
+  "global_qid": 120,
+  "course": "MGMT",
+  "question": "What are structured problems?",
+  "gold_answer": "straightforward, familiar, and easily defined problems",
+  "full_answer": "straightforward, familiar, and easily defined problems",
+  "source_slide": 21,
+  "source_slides": [
+   21
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What are structured problems?",
+  "old_gold_answer": "straightforward, familiar, and easily defined problems",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   21
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 21,
+  "global_qid": 121,
+  "course": "MGMT",
+  "question": "What are programmed decisions?",
+  "gold_answer": "repetitive decisions that can be handled by a routine approach",
+  "full_answer": "repetitive decisions that can be handled by a routine approach",
+  "source_slide": 21,
+  "source_slides": [
+   21
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What are programmed decisions?",
+  "old_gold_answer": "repetitive decisions that can be handled by a routine approach",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   21,
+   41
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 22,
+  "global_qid": 122,
+  "course": "MGMT",
+  "question": "What is a procedure?",
+  "gold_answer": "a series of sequential steps used to respond to a well-structured problem",
+  "full_answer": "a series of sequential steps used to respond to a well-structured problem",
+  "source_slide": 22,
+  "source_slides": [
+   22
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is a procedure?",
+  "old_gold_answer": "a series of sequential steps used to respond to a well-structured problem",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   22
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 23,
+  "global_qid": 123,
+  "course": "MGMT",
+  "question": "What is a rule in programmed decisions?",
+  "gold_answer": "an explicit statement that tells managers what can or cannot be done",
+  "full_answer": "an explicit statement that tells managers what can or cannot be done",
+  "source_slide": 22,
+  "source_slides": [
+   22
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is a rule in programmed decisions?",
+  "old_gold_answer": "an explicit statement that tells managers what can or cannot be done",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   22
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 24,
+  "global_qid": 124,
+  "course": "MGMT",
+  "question": "What is a policy?",
+  "gold_answer": "a guideline for making decisions",
+  "full_answer": "a guideline for making decisions",
+  "source_slide": 22,
+  "source_slides": [
+   22
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is a policy?",
+  "old_gold_answer": "a guideline for making decisions",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   22
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 25,
+  "global_qid": 125,
+  "course": "MGMT",
+  "question": "What are unstructured problems?",
+  "gold_answer": "problems that are new or unusual and for which information is ambiguous or incomplete",
+  "full_answer": "Problems that are new or unusual and for which information is ambiguous or incomplete.",
+  "source_slide": 23,
+  "source_slides": [
+   23
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "incomplete",
+  "correction_note": "Added ambiguous/incomplete; expanded gold verbatim.",
+  "old_question": "What are unstructured problems?",
+  "old_gold_answer": "problems that are new or unusual",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   23
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 26,
+  "global_qid": 126,
+  "course": "MGMT",
+  "question": "Nonprogrammed decisions involve what kind of solutions?",
+  "gold_answer": "custom-made solutions",
+  "full_answer": "custom-made solutions",
+  "source_slide": 23,
+  "source_slides": [
+   23
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Nonprogrammed decisions involve what kind of solutions?",
+  "old_gold_answer": "custom-made solutions",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   23
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 27,
+  "global_qid": 127,
+  "course": "MGMT",
+  "question": "At which managerial level are nonprogrammed decisions made?",
+  "gold_answer": "Upper levels",
+  "full_answer": "Upper levels",
+  "source_slide": 24,
+  "source_slides": [
+   24
+  ],
+  "type": "difference",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "At which managerial level are nonprogrammed decisions made?",
+  "old_gold_answer": "Upper levels",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   24
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 28,
+  "global_qid": 128,
+  "course": "MGMT",
+  "question": "How readily available is information for programmed decisions?",
+  "gold_answer": "Readily available",
+  "full_answer": "Information is readily available.",
+  "source_slide": 24,
+  "source_slides": [
+   24
+  ],
+  "type": "difference",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "must_fix",
+  "correction_note": "Question rewritten per Hasnain; gold verbatim in Exhibit 3-6 Information row.",
+  "old_question": "What information is available for programmed decisions?",
+  "old_gold_answer": "Readily available",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   24
+  ],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 29,
+  "global_qid": 129,
+  "course": "MGMT",
+  "question": "On what two dimensions do decision-making styles differ?",
+  "gold_answer": "way of thinking, tolerance for ambiguity",
+  "full_answer": "way of thinking, tolerance for ambiguity",
+  "source_slide": 25,
+  "source_slides": [
+   25
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "On what two dimensions do decision-making styles differ?",
+  "old_gold_answer": "way of thinking, tolerance for ambiguity",
+  "verbatim_status": "gold_not_contiguous_in_extracted_chunk",
+  "gold_in_source_chunk": false,
+  "gold_in_any_chunk_slides": [],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 30,
+  "global_qid": 130,
+  "course": "MGMT",
+  "question": "Name the four decision-making styles.",
+  "gold_answer": "directive, analytic, conceptual, and behavioral",
+  "full_answer": "directive, analytic, conceptual, and behavioral",
+  "source_slide": 25,
+  "source_slides": [
+   25
+  ],
+  "type": "list",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Name the four decision-making styles.",
+  "old_gold_answer": "directive, analytic, conceptual, and behavioral",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   25
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 31,
+  "global_qid": 131,
+  "course": "MGMT",
+  "question": "What is the directive style?",
+  "gold_answer": "low tolerance for ambiguity and seek rationality",
+  "full_answer": "low tolerance for ambiguity and seek rationality",
+  "source_slide": 27,
+  "source_slides": [
+   27
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is the directive style?",
+  "old_gold_answer": "low tolerance for ambiguity and seek rationality",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   27
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 32,
+  "global_qid": 132,
+  "course": "MGMT",
+  "question": "How is analytic style different from directive?",
+  "gold_answer": "higher tolerance for ambiguity",
+  "full_answer": "higher tolerance for ambiguity",
+  "source_slide": 27,
+  "source_slides": [
+   27
+  ],
+  "type": "difference",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "How is analytic style different from directive?",
+  "old_gold_answer": "higher tolerance for ambiguity",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   27
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 33,
+  "global_qid": 133,
+  "course": "MGMT",
+  "question": "Conceptual decision makers are intuitive with what tolerance?",
+  "gold_answer": "high tolerance for ambiguity",
+  "full_answer": "high tolerance for ambiguity",
+  "source_slide": 27,
+  "source_slides": [
+   27
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Conceptual decision makers are intuitive with what tolerance?",
+  "old_gold_answer": "high tolerance for ambiguity",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   27
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 34,
+  "global_qid": 134,
+  "course": "MGMT",
+  "question": "How many common decision-making biases are identified?",
+  "gold_answer": "12 common decision errors",
+  "full_answer": "12 common decision errors",
+  "source_slide": 28,
+  "source_slides": [
+   28
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "How many common decision-making biases are identified?",
+  "old_gold_answer": "12 common decision errors",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   28
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 35,
+  "global_qid": 135,
+  "course": "MGMT",
+  "question": "What is overconfidence bias?",
+  "gold_answer": "holding unrealistically positive views of oneself",
+  "full_answer": "holding unrealistically positive views of oneself",
+  "source_slide": 29,
+  "source_slides": [
+   29
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is overconfidence bias?",
+  "old_gold_answer": "holding unrealistically positive views of oneself",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   29
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 36,
+  "global_qid": 136,
+  "course": "MGMT",
+  "question": "What is the anchoring effect?",
+  "gold_answer": "fixating on initial information",
+  "full_answer": "fixating on initial information",
+  "source_slide": 29,
+  "source_slides": [
+   29
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is the anchoring effect?",
+  "old_gold_answer": "fixating on initial information",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   29
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 37,
+  "global_qid": 137,
+  "course": "MGMT",
+  "question": "What is confirmation bias?",
+  "gold_answer": "seeking out information that reaffirms past choices",
+  "full_answer": "seeking out information that reaffirms past choices",
+  "source_slide": 30,
+  "source_slides": [
+   30
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is confirmation bias?",
+  "old_gold_answer": "seeking out information that reaffirms past choices",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   30
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 38,
+  "global_qid": 138,
+  "course": "MGMT",
+  "question": "What is availability bias?",
+  "gold_answer": "losing decision-making objectivity by focusing on the most recent events",
+  "full_answer": "Losing decision-making objectivity by focusing on the most recent events.",
+  "source_slide": 31,
+  "source_slides": [
+   31
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "incomplete",
+  "correction_note": "Added objectivity detail; expanded gold verbatim.",
+  "old_question": "What is availability bias?",
+  "old_gold_answer": "focusing on the most recent events",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   31
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 39,
+  "global_qid": 139,
+  "course": "MGMT",
+  "question": "What is randomness bias?",
+  "gold_answer": "creating unfounded meaning out of random events",
+  "full_answer": "creating unfounded meaning out of random events",
+  "source_slide": 31,
+  "source_slides": [
+   31
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is randomness bias?",
+  "old_gold_answer": "creating unfounded meaning out of random events",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   31
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 40,
+  "global_qid": 140,
+  "course": "MGMT",
+  "question": "What do sunk-cost errors forget about current actions?",
+  "gold_answer": "cannot influence past events",
+  "full_answer": "Sunk-cost errors forget that current actions cannot influence past events and relate only to future consequences.",
+  "source_slide": 32,
+  "source_slides": [
+   32
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "ambiguous",
+  "correction_note": "Grammar fixed ('sunk costs errors forget' -> natural question); gold/full verbatim.",
+  "old_question": "Sunk costs errors forget that current actions cannot do what?",
+  "old_gold_answer": "cannot influence past events",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   32
+  ],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 41,
+  "global_qid": 141,
+  "course": "MGMT",
+  "question": "What is hindsight bias?",
+  "gold_answer": "mistakenly believing that an event could have been predicted once the actual outcome is known",
+  "full_answer": "Mistakenly believing that an event could have been predicted once the actual outcome is known.",
+  "source_slide": 32,
+  "source_slides": [
+   32
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "incomplete",
+  "correction_note": "Added outcome-known detail; expanded gold verbatim.",
+  "old_question": "What is hindsight bias?",
+  "old_gold_answer": "mistakenly believing that an event could have been predicted",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   32
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 42,
+  "global_qid": 142,
+  "course": "MGMT",
+  "question": "What is big data?",
+  "gold_answer": "the vast amount of quantifiable data that can be analyzed by highly sophisticated data processing",
+  "full_answer": "The vast amount of quantifiable data that can be analyzed by highly sophisticated data processing.",
+  "source_slide": 34,
+  "source_slides": [
+   34
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "incomplete",
+  "correction_note": "Added sophisticated-processing detail; expanded gold verbatim.",
+  "old_question": "What is big data?",
+  "old_gold_answer": "the vast amount of quantifiable data",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   34
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 43,
+  "global_qid": 143,
+  "course": "MGMT",
+  "question": "Why is collecting data for its own sake a problem?",
+  "gold_answer": "wasted effort",
+  "full_answer": "wasted effort",
+  "source_slide": 34,
+  "source_slides": [
+   34
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Why is collecting data for its own sake a problem?",
+  "old_gold_answer": "wasted effort",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   34
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 44,
+  "global_qid": 144,
+  "course": "MGMT",
+  "question": "What does AI use to solve complex problems?",
+  "gold_answer": "computing power",
+  "full_answer": "computing power",
+  "source_slide": 35,
+  "source_slides": [
+   35
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What does AI use to solve complex problems?",
+  "old_gold_answer": "computing power",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   35,
+   45
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 45,
+  "global_qid": 145,
+  "course": "MGMT",
+  "question": "What is machine learning?",
+  "gold_answer": "a method of data analysis that automates analytical model building",
+  "full_answer": "a method of data analysis that automates analytical model building",
+  "source_slide": 36,
+  "source_slides": [
+   36
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is machine learning?",
+  "old_gold_answer": "a method of data analysis that automates analytical model building",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   36
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 46,
+  "global_qid": 146,
+  "course": "MGMT",
+  "question": "Deep learning is a subset of what?",
+  "gold_answer": "machine learning",
+  "full_answer": "machine learning",
+  "source_slide": 36,
+  "source_slides": [
+   36
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "Deep learning is a subset of what?",
+  "old_gold_answer": "machine learning",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   35,
+   36,
+   44,
+   45
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 47,
+  "global_qid": 147,
+  "course": "MGMT",
+  "question": "What is analytics?",
+  "gold_answer": "the use of mathematics, statistics, predictive modeling, and machine learning to find meaningful patterns in a data set",
+  "full_answer": "The use of mathematics, statistics, predictive modeling, and machine learning to find meaningful patterns in a dataset.",
+  "source_slide": 36,
+  "source_slides": [
+   36
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "incomplete",
+  "correction_note": "Added meaningful-patterns detail; expanded gold verbatim (slide 'data set', full 'dataset').",
+  "old_question": "What is analytics?",
+  "old_gold_answer": "the use of mathematics, statistics, predictive modeling, and machine learning",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   36
+  ],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 48,
+  "global_qid": 148,
+  "course": "MGMT",
+  "question": "Why not rely entirely on AI for unstructured decisions?",
+  "gold_answer": "take advantage of the strengths of both approaches while mitigating the risks of relying on either",
+  "full_answer": "Combining human judgment with AI can use the strengths of both and reduce the risks of relying on either alone.",
+  "source_slide": 37,
+  "source_slides": [
+   37
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "must_fix",
+  "correction_note": "Hasnain full is supported paraphrase (slide: integrate human judgment and AI; strengths of both; mitigating risks of relying on either); verbatim span kept as gold_answer.",
+  "old_question": "Why not rely entirely on AI for unstructured decisions?",
+  "old_gold_answer": "not wise for companies to rely entirely on AI",
+  "verbatim_status": "verbatim_span_gold_full_expanded",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   37
+  ],
+  "full_answer_in_source_chunk": false
+ },
+ {
+  "qid": 49,
+  "global_qid": 149,
+  "course": "MGMT",
+  "question": "What approach integrates human judgment and AI?",
+  "gold_answer": "Using AI to augment decisions",
+  "full_answer": "Using AI to augment decisions",
+  "source_slide": 37,
+  "source_slides": [
+   37
+  ],
+  "type": "why",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What approach integrates human judgment and AI?",
+  "old_gold_answer": "Using AI to augment decisions",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   37
+  ],
+  "full_answer_in_source_chunk": true
+ },
+ {
+  "qid": 50,
+  "global_qid": 150,
+  "course": "MGMT",
+  "question": "What is satisficing?",
+  "gold_answer": "accept solutions that are good enough",
+  "full_answer": "accept solutions that are good enough",
+  "source_slide": 40,
+  "source_slides": [
+   40
+  ],
+  "type": "definition",
+  "authored_by": "Muse (AI) from slides; not students/instructor",
+  "correction_category": "unchanged_reviewed_correct",
+  "correction_note": "Reviewed by Hasnain 24 Dec 2026 vs original slides: correct, unchanged.",
+  "old_question": "What is satisficing?",
+  "old_gold_answer": "accept solutions that are good enough",
+  "verbatim_status": "verbatim",
+  "gold_in_source_chunk": true,
+  "gold_in_any_chunk_slides": [
+   40
+  ],
+  "full_answer_in_source_chunk": true
+ }
+]
