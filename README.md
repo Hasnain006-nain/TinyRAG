@@ -1,229 +1,325 @@
-# TinyRAG
+<div align="center">
 
-**When is generation worth its cost? A component study of retrieval-augmented
-question answering for a CPU-only laptop.**
+# 🔎 TinyRAG
 
-TinyRAG is a small offline RAG system — `all-MiniLM-L6-v2` dense retrieval
-(with BM25 and reciprocal-rank-fusion hybrid variants) plus a small reader —
-studied through controlled component comparisons rather than one system
-score. The full manuscript is in [`paper/paper-final.md`](paper/paper-final.md).
+### When is generation worth its cost?
 
-The central finding, bounded to extractive-style factual questions in the
-settings tested: retrieval is cheap and effective, while small-model
-generation is the stage whose measured cost is hardest to justify against a
-lightweight extractive reader. That conclusion is qualified throughout —
-see *Limitations* below and Sections 7–8 of the paper.
+**A component study of retrieval-augmented question answering on a CPU-only laptop — no GPU, no cloud, no hand-waving.**
 
-## Hardware labels (read this first)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+![Python](https://img.shields.io/badge/Python-3.x-blue.svg)
+![CPU only](https://img.shields.io/badge/Hardware-CPU--only-success.svg)
+![No GPU required](https://img.shields.io/badge/GPU-not%20required-brightgreen.svg)
+![Status](https://img.shields.io/badge/Paper-manuscript%20in%20preparation-orange.svg)
 
-Every result in this repository is labelled by the hardware it was measured
-on. Quality results from a GPU are never reported as CPU latency or memory.
+[📄 Read the paper](paper/paper-final.md) ·
+[🧪 Experiments](#-experiments) ·
+[📊 Results](#-results) ·
+[🌳 Repository tree](#-repository-tree) ·
+[⚠️ Limitations](#️-limitations-read-these)
 
-| Label | Hardware | Used for |
+</div>
+
+---
+
+Everyone building RAG on a laptop asks *"can it run?"* — that part is
+already established. TinyRAG asks the harder, more useful question:
+
+> **On a fixed CPU budget, which components actually earn their cost —
+> and which ones can a simpler, cheaper alternative replace?**
+
+So instead of reporting one system score, this project takes a small
+offline RAG stack apart piece by piece — dense retrieval, BM25, hybrid
+fusion, a lightweight extractive reader, multi-span sentence selection,
+and small-model generation — and measures **answer quality and measured
+cost side by side**, on benchmarks *and* on real course slides.
+
+## ⚡ TL;DR — the answer in 30 seconds
+
+| Question type | Winner | Evidence |
 |---|---|---|
-| **i7 laptop** | Intel i7-10610U laptop, 16 GB RAM class (original TinyRAG machine) | Original end-to-end CPU run; extractive-reader profiling (n=50) |
-| **VM CPU** | Shared VM, AMD EPYC vCPUs (4 threads used), 7.8 GB RAM | Stage-wise CPU profiling, 4-bit quantised generation, course-material pilot readers, corpus scaling |
-| **GPU (Colab T4)** | NVIDIA Tesla T4 | Diagnostic, experiment 2 and experiment 3 answer-quality comparisons only — **not** CPU latency/memory evidence |
+| 📌 Factoid question, answer stated in the passage | **Extractive reader** — more accurate *and* ~80 ms on the target laptop | SQuAD EM **58.2%** vs generation 37.2%¹; course slides **32.6%** vs 8.0% |
+| 🧩 Explanation / synthesis / comparison | **Generation — but only just** | Key-point coverage **0.574** vs 0.172 single-span, yet only **+0.083** over near-free multi-span sentence selection (0.492) |
+| 🚫 Answer not in the documents | **Neither — this is the deployment blocker** | Abstention **0 / 25**, even under an explicit refusal instruction |
 
-## Key results
+¹ Bounded: the extractive reader is supervised on SQuAD-style data, the
+generator is zero-shot, and SQuAD answers are spans by construction.
+The SciQ replication (reader *not* fine-tuned there) and the course
+pilots exist precisely to bound that caveat. See
+[Limitations](#️-limitations-read-these).
 
-All numbers below are taken from `paper/paper-final.md` and the result files
-in `experiments/`.
+**The one-line takeaway:** retrieval is cheap and effective; generation
+is the stage whose cost is hardest to justify for extractive questions,
+earns a modest residual for non-extractive ones, and must never ship
+without a refusal/grounding mechanism this stack does not yet have.
 
-### SQuAD, original system and diagnostics (500 validation questions, closed corpus of 447 passages / 529 chunks)
+## ✨ Key findings
 
-| Condition | Hardware | Exact Match | Notes |
+- 🎯 **Retrieval works, reading is the bottleneck.** On 500 SQuAD
+  questions, TinyRAG reaches Recall@1 **80.2%** and EM **37.2%** vs
+  **5.4%** with no retrieval — yet even with the *gold* passage supplied,
+  EM is only **43.8%**. Retrieval costs ~6.6 points; ~56 points are lost
+  at the reading stage.
+- 🔀 **BM25 ≈ dense, hybrid ≈ both.** BM25 top-1 generation scores 39.0%
+  (no detected difference from dense, not significant); RRF hybrid
+  reaches 39.4%, **not significant after Holm correction** (adjusted
+  p = 0.106). No equivalence is claimed.
+- ✂️ **Extraction beats generation where answers are spans** — SQuAD
+  58.2% vs 37.2% on identical evidence, and SciQ **64.2% vs 49.0%**
+  where the reader had no in-domain fine-tuning.
+- 🤖 **Generator choice matters.** Qwen2.5-1.5B-Instruct scores 51.4% on
+  the same SQuAD sample (paired **+14.2 points** vs SmolLM2-1.7B,
+  95% CI 10.2–18.2) — part of the reading loss is generator-specific.
+- ⏱️ **Priced on the actual laptop.** The same extractive implementation
+  behind the 58.2% reran on the target Intel i7-10610U: **79.9 ms**
+  median reader latency, **250 MB** peak reader memory, 500/500
+  predictions identical — against a **10.98 s** mean generation time for
+  the original FP32 generator on the same machine (an indicative
+  ~133-fold mean contrast across different stages/precisions, *not* a
+  clean same-scope speed-up).
+- 🎓 **Same ordering on real course slides.** 175 author-reviewed
+  questions over four slide decks: extractive EM **32.6%** vs 4-bit
+  quantised generation **8.0%** on identical evidence.
+- 🔄 **The ordering reverses for non-extractive questions** — generation
+  covers **0.574** of key points vs 0.172 for a single span. But a
+  length-matched, model-free multi-span sentence-selection baseline
+  reaches **0.492**: most of the headline gap is output structure, and
+  generation's residual advantage is **+0.083** (95% CI 0.007–0.159).
+- 👤 **A blind human check confirms the AI judge.** One independent
+  human evaluator scored 30 anonymised question pairs: generation
+  **0.525** vs extraction **0.110** (27 wins / 3 ties / 0 losses),
+  human–AI-judge correlation **r = 0.96** — while flagging **19 factual
+  errors in 8 of 30** generation answers and none in the extractive spans.
+- 🚨 **It never says "I don't know."** On 25 unanswerable course
+  questions the system abstained **0 times**, even when explicitly
+  instructed to refuse, answering unsupported by the slides every time.
+
+## 🏗️ Architecture
+
+```mermaid
+flowchart LR
+    Q["❓ Question"] --> R{"🔎 Hybrid retrieval<br/>BM25 + all-MiniLM-L6-v2<br/>(RRF fusion)"}
+    R -->|"top-1 / top-3 chunks"| C{"🧭 Reader choice<br/>(the studied decision)"}
+    C -->|"factoid, span answer"| E["✂️ Extractive reader<br/>58.2% EM · ~80 ms on i7"]
+    C -->|"near-free baseline"| M["🧩 Multi-span sentence<br/>selection · 0.492 coverage"]
+    C -->|"explain / synthesise / compare"| G["🤖 Small-model generation<br/>SmolLM2-1.7B / Qwen2.5-1.5B<br/>0.574 coverage · seconds"]
+    E --> A["✅ Answer"]
+    M --> A
+    G --> A
+    G -.->|"⚠️ 0/25 abstention:<br/>refusal mechanism required"| A
+```
+
+**Stack:** `all-MiniLM-L6-v2` dense retrieval (384-d) + BM25 + reciprocal
+rank fusion · extractive reader `deepset/minilm-uncased-squad2`
+(sliding-window span decoding, ONNX on CPU) · generators
+`SmolLM2-1.7B-Instruct` (original system; Q4_K_M in the course pilot)
+and `Qwen2.5-1.5B-Instruct` (second-generator arm) · 1,024-character
+chunks, 128 overlap · greedy decoding, verbatim shortest-answer prompt.
+
+> 🧭 **Hardware labels matter here.** Every number is labelled by where
+> it was measured — **i7 laptop** (target machine), **VM CPU** (shared,
+> contended), or **GPU / Colab T4** (answer quality only, *never* CPU
+> latency or memory evidence). GPU quality is never dressed up as CPU
+> cost.
+
+## 📊 Results
+
+### Benchmarks — SQuAD & SciQ (n = 500 each, closed corpora)
+
+| Condition | Hardware | Exact Match | Note |
 |---|---|---:|---|
-| No retrieval (SmolLM2-1.7B-Instruct) | i7 laptop / GPU diagnostic | 5.4% | Baseline |
-| MiniLM top-1 → SmolLM2 generation | i7 laptop (original run) | **37.2%** | Recall@1 80.2%; mean generation 10.98 s/question |
-| BM25 top-1 → SmolLM2 | GPU, quality only | 39.0% | No detected difference from dense (not significant; not proven equivalent) |
-| Hybrid (RRF) top-1 → SmolLM2 | GPU, quality only | 39.4% | +2.2 points; not significant after Holm correction (adjusted p = 0.106) |
-| Gold passage → SmolLM2 (oracle) | GPU, quality only | 43.8% | Retrieval accounts for about 6.6 points of loss |
-| MiniLM top-1 → extractive reader | GPU, quality only | **58.2%** | Reader is supervised on SQuAD-style training data; generator is zero-shot — a bounded deployment observation, not a general verdict |
-| MiniLM top-1 → Qwen2.5-1.5B-Instruct | GPU, quality only | **51.4%** | Second generator; paired +14.2 points vs SmolLM2 (95% CI 10.2 to 18.2; Holm-adjusted p = 6.7 × 10⁻¹¹) |
+| No retrieval (SmolLM2) | i7 / GPU diagnostic | 5.4% | Retrieval is doing the heavy lifting |
+| MiniLM top-1 → SmolLM2 | **i7 laptop** | **37.2%** | Recall@1 80.2%; mean generation 10.98 s/q |
+| BM25 top-1 → SmolLM2 | GPU, quality only | 39.0% | No detected difference (ns) |
+| Hybrid RRF top-1 → SmolLM2 | GPU, quality only | 39.4% | +2.2 pts, Holm-adjusted p = 0.106 (ns) |
+| Gold passage → SmolLM2 (oracle) | GPU, quality only | 43.8% | Retrieval ≈ 6.6 pts of loss; reading ≈ 56 |
+| MiniLM top-1 → extractive reader | GPU, quality only | **58.2%** | Supervised reader vs zero-shot generator¹ |
+| MiniLM top-1 → Qwen2.5-1.5B | GPU, quality only | **51.4%** | Paired +14.2 pts vs SmolLM2 |
+| SciQ: SmolLM2 top-1 | GPU, quality only | 49.0% | Reader not fine-tuned on SciQ ↓ |
+| SciQ: extractive, same chunk | GPU, quality only | **64.2%** | Holm-adjusted p = 1.8 × 10⁻⁹ vs generation |
 
-Corpus scaling (VM CPU, retrieval only): growing the corpus from 447 to
-20,958 passages drops MiniLM Recall@1 from 80.2% to 55.6%, BM25 from 84.2%
-to 70.0%, and hybrid RRF from 87.8% to 70.8%.
+Corpus scaling (VM CPU, retrieval only): growing 447 → 20,958 passages
+drops Recall@1 from 80.2% → 55.6% (MiniLM), 84.2% → 70.0% (BM25),
+87.8% → ~70.6% (hybrid). Dense retrieval degrades fastest; BM25's
+strength partly reflects SQuAD's lexical overlap.
 
-### SciQ replication (experiment 3, GPU, quality only; 500 sampled validation questions)
+### Course material — four slide decks, author-reviewed questions
 
-The extractive reader was **not** fine-tuned on SciQ, which removes the
-in-domain training advantage present in the SQuAD comparison (backbone
-pretraining exposure cannot be ruled out, and SciQ answers are verbatim
-spans in 92.4% of sampled questions, so it remains extractive-friendly).
+| Pilot | Extractive | Generation | No retrieval |
+|---|---:|---:|---:|
+| 📌 Extractive-style, 175 questions (EM) | **32.6%** | 8.0% (Q4) | 2.3% |
+| 🧩 Non-extractive, 75 answerable (key-point coverage) | 0.172 single-span · **0.492 multi-span** | **0.574** | 0.428 |
+| 👤 Blind human scoring, 30 of the 75 (coverage) | 0.110 | **0.525** | — |
+| 🚫 Unanswerable, 25 questions (abstention) | — | **0 / 25** | 0 / 25 |
 
-| Condition | Exact Match | Token F1 |
-|---|---:|---:|
-| SmolLM2, MiniLM top-1 | **49.0%** | 0.6331 |
-| Extractive reader, same MiniLM top-1 chunk | **64.2%** | 0.7529 |
-| SmolLM2, gold support | 53.2% | 0.6791 |
-| SmolLM2, no retrieval | 20.4% | 0.2981 |
-| Qwen2.5-1.5B, SQuAD MiniLM top-1 | 51.4% | 0.6308 |
-| Qwen2.5-1.5B, SQuAD gold passage | 62.8% | 0.7538 |
+Hybrid strict Recall@1 on the 175-question pilot: **70.9%** pooled
+(81.0% among the 153 strict-answerable questions). Questions were
+AI-drafted, then **all** reviewed by the author against the slides
+(175-question set: 29 revised; 100-question non-extractive set: 15
+corrected) — they are not student questions, and no learner benefit is
+claimed.
 
-SciQ retrieval Recall@1: BM25 94.0%, hybrid RRF 90.8%, MiniLM 84.8%.
-Extractive vs generative on identical SciQ evidence: Holm-adjusted
-p = 1.8 × 10⁻⁹ (paper, Section 6.7).
-Split by whether the normalised answer string was in the retrieved chunk:
-SciQ available (n=416) extractive 77.2% vs generation 57.0%; unavailable
-(n=84) extractive 0.0% (near-tautological verbatim-span ceiling) vs
-generation 9.5% (no-retrieval 15.5% on the same 84; most successes
-parametric). SQuAD: available (n=410) 71.0% / 44.4% SmolLM2 / 62.2% Qwen;
-unavailable (n=90) 0.0% / 4.4% / 2.2%. The chunk-size/retriever selection
-check is a question-disjoint retrospective replication (0 common question
-IDs; 89/452 passages shared, 101/500 selection questions on a shared
-passage) — not passage-disjoint or unseen-passage validation.
-
-### Course-material pilot (VM CPU; four slide decks, 175 AI-drafted, author-reviewed questions)
-
-Four decks from the author's own courses (operating systems, software
-engineering, entrepreneurship, management; 47 + 28 + 18 + 44 slide units).
-Questions were drafted by an AI system from extracted slide text, then all
-175 were reviewed by the author against the slides on 24 December 2026
-(29 revised: 9 corrections, 14 completeness, 5 wording, 1 multi-slide label)
-and the pilot was rerun after revision — they are **not** student or
-instructor questions, and no learner was involved. Retrieval credit in the
-rerun is strict gold-containing-chunk (the earlier source-slide fallback is
-reported only for comparability); 22 list/interleaved gold answers are
-strict-impossible, capping strict Recall@k at 87.4%. This
-is pilot evidence about components on course material, not evidence of
-learner benefit. Slide decks themselves are not redistributed in this
-repository; only the authored questions, short gold answer spans, scripts
-and results are included.
-
-| Measure (pooled, n=175) | Result |
-|---|---:|
-| Hybrid strict Recall@1 / @3 / @5 | **70.9% / 85.1% / 86.3%** (dense strict R@1 65.7%, BM25 64.6%; strict-answerable-only n=153 hybrid 81.0% / 97.4% / 98.7%; source-slide hybrid R@1 82.3%) |
-| Extractive reader Exact Match / Token F1 | **32.6% / 0.5364** (vs full_answer 29.7% / 0.5198) |
-| SmolLM2 Q4_K_M generation, same top-1 slide | **8.0% / 0.2539** (vs full_answer 6.3% / 0.2455) |
-| Q4 generation without retrieval | 2.3% / 0.1006 |
-
-### CPU cost profile
+### ⏱️ Measured cost
 
 | Stage | Hardware | Median latency | Peak memory |
 |---|---|---:|---:|
-| Query embedding | VM CPU | 2.29–2.68 ms | — |
-| Dense retrieval (529 chunks) | VM CPU | 0.05 ms | — |
-| BM25 retrieval | VM CPU | 1.94–2.20 ms | — |
-| Extractive reader, same-implementation sliding-window decoder (n=500, reader only; reproduces EM 58.2% / F1 0.6993, 500/500 predictions identical to GPU) | VM CPU (shared, contended — not i7, not clean latency) | 287.9 ms median | 322.5 MB (reader-only process; not comparable with full-pipeline figures) |
-| Extractive reader, simplified argmax decoder (EM 50.0% on same inputs, −8.2 points vs sliding-window) | VM CPU | 82.78 ms | ~0.93 GB (full pipeline) |
-| SmolLM2 Q4_K_M generation | VM CPU (separate run, n=50) | 6,555 ms | ~2.25 GB (combined embedder+generator process) |
-| Extractive reader, same-implementation sliding-window decoder (n=500, reader only, pre-retrieved chunks; EM 58.2% / F1 0.6993 reproduced exactly, 500/500 predictions identical to GPU) | **i7 laptop** (4 threads, Windows 11) | **79.88 ms** median (mean 82.52 ms, p95 133.44 ms) | **250.4 MB** peak RSS (reader-only process) |
-| Extractive reader, simplified argmax decoder (n=500, reader only; EM 50.0% / F1 0.6211, −8.2 points vs sliding-window at similar latency) | **i7 laptop** (4 threads) | 84.43 ms median (mean 87.49 ms, p95 141.13 ms) | 257.9 MB peak RSS (reader-only process) |
-| Extractive reader only, simplified argmax decoder (earlier run) | i7 laptop (n=50, 4 threads) | 133.62 ms (p95 222.01 ms) | 949.6 MB peak RSS (full pipeline; not comparable with reader-only figures) |
-| Extractive end-to-end, simplified argmax decoder | i7 laptop (n=50) | 142.14 ms | (same process) |
+| Query embedding + retrieval | VM CPU | low single-digit ms | — |
+| Extractive reader, sliding-window (n = 500, reader only) | **i7 laptop** | **79.9 ms** (p95 133.4 ms) | **250 MB** |
+| Extractive reader, simplified argmax (n = 500) | i7 laptop | 84.4 ms — but EM 50.0%, −8.2 pts | 258 MB |
+| SmolLM2 Q4_K_M generation (n = 50) | VM CPU | 6,555 ms | ~2.25 GB combined process |
+| SmolLM2 FP32 generation (n = 500, mean) | **i7 laptop** | **10.98 s mean** | unmeasured (see paper §6.8) |
 
-FP32 generation peak memory on the i7 laptop remains unmeasured (see
-`experiments/cpu_profiling/results_i7.json` for why); Q4 generation numbers
-are VM-CPU labelled, not laptop numbers.
+Reader-only, full-pipeline and combined-process memory figures measure
+different scopes and are **not** directly comparable; the paper keeps
+every caveat attached to its number.
 
-### Error analysis
+## 🧪 Experiments
 
-Automatic pre-coding of 314 Exact Match failures, with independent AI
-second coding of a stratified 100-failure sample: 85% agreement,
-Cohen's kappa = 0.79. This is **not** human validation; the taxonomy is
-exploratory. See `experiments/diagnostic_gpu/second-coding-summary.md`.
+| Folder | What it answers | Hardware |
+|---|---|---|
+| [`experiments/diagnostic_gpu/`](experiments/diagnostic_gpu/) | Where is quality lost — retrieval or reading? Error taxonomy + AI second coding | GPU, quality only |
+| [`experiments/experiment3_gpu/`](experiments/experiment3_gpu/) | Does it replicate? SciQ + Qwen second generator | GPU, quality only |
+| [`experiments/cpu_profiling/`](experiments/cpu_profiling/) | What does each stage actually cost? incl. `results_i7_v3.json` | VM CPU + **i7 laptop** |
+| [`experiments/course_pilot/`](experiments/course_pilot/) | Does the ordering hold on real course slides? (175 questions) | VM CPU |
+| [`experiments/course_nonextractive/`](experiments/course_nonextractive/) | What if answers can't be copied? Multi-span baseline + blind human eval | VM CPU |
+| [`figures/`](figures/) | Journal figure sources (`.drawio`) + generation script | — |
+| [`paper/`](paper/) | 📄 The manuscript — every claim, bound and caveat | — |
 
-## Repository layout
+## 🌳 Repository tree
 
+```text
+TinyRAG/
+├── 📄 README.md                  ← you are here
+├── 📄 MANIFEST.md                ← file-by-file inventory
+├── 📚 paper/
+│   └── paper-final.md            ← the manuscript (start here for claims)
+├── 🧪 experiments/
+│   ├── diagnostic_gpu/           ← SQuAD diagnostics + error second-coding
+│   ├── experiment3_gpu/          ← SciQ replication + Qwen arm
+│   │   └── tinyrag_experiment3_lane1_lane2.py
+│   ├── cpu_profiling/            ← latency / memory, VM CPU + i7 laptop
+│   │   ├── cpu_profiling.py
+│   │   ├── gen_profiling.py
+│   │   └── results_i7_v3.json    ← same-implementation i7 benchmark
+│   ├── course_pilot/             ← 175-question slide pilot (v2 = author-reviewed)
+│   │   ├── qa_authored*.py       ← authored questions
+│   │   └── run_pilot_v2.py       ← retrieval + both readers
+│   └── course_nonextractive/     ← 100-question non-extractive pilot
+│       ├── qa_nonextractive_100.json
+│       ├── score_and_analyse.py
+│       ├── multispan_judgements.json
+│       └── human_eval_30_scores.csv   ← blind human scoring (anonymous)
+└── 🎨 figures/
+    ├── Figure1…Figure5 *.drawio  ← editable figure sources
+    └── make_figures_journal_v9.py
 ```
-paper/                              Manuscript (paper-final.md)
-experiments/
-  diagnostic_gpu/                   SQuAD diagnostics (GPU, quality only) + second coding
-  experiment2_gpu/                  Top-k, hybrid, extractive reader (GPU, quality only)
-  experiment3_gpu/                  SciQ replication + Qwen second generator (GPU, quality only)
-  corpus_scaling_cpu/               Retrieval vs corpus size (VM CPU)
-  cpu_profiling/                    Stage latency / peak memory (VM CPU + i7 laptop)
-  course_pilot/                     Four-deck course-material pilot (VM CPU)
-figures/                            Figure sources (.drawio) and generation script
+
+## 🚀 Quickstart / reproduce
+
+```bash
+git clone https://github.com/Hasnain006-nain/TinyRAG.git
+cd TinyRAG
 ```
 
-## How to reproduce
+1. **Read first:** [`paper/paper-final.md`](paper/paper-final.md) — setup,
+   seeds, statistics and bounds for every number above.
+2. **Inspect results without running anything:** each `experiments/*/`
+   folder ships its summary/result JSON and CSV files next to the script
+   that produced them, with hardware and caveats stated in its README or
+   analysis note.
+3. **Rerun an arm:** entry points are
+   `experiments/experiment3_gpu/tinyrag_experiment3_lane1_lane2.py`
+   (designed for a Colab T4; quality evidence only),
+   `experiments/cpu_profiling/cpu_profiling.py` and `gen_profiling.py`
+   (the latter needs the official SmolLM2 Q4_K_M GGUF, not redistributed
+   here), `experiments/course_pilot/run_pilot_v2.py`, and
+   `experiments/course_nonextractive/score_and_analyse.py`.
+   Install the Python packages each script imports (NumPy, psutil,
+   ONNX Runtime, Transformers / llama.cpp where used); public models and
+   datasets are downloaded from their original sources by the scripts.
+4. **Course pilots:** scripts expect locally extracted slide text. The
+   decks are course material and are intentionally **not** included, so
+   those arms are reproducible in method and results, not turnkey
+   without equivalent decks.
 
-Each experiment folder contains its script(s), result files and a README or
-analysis note stating hardware, sample, seed and caveats. In outline:
+**Datasets & licences:** SQuAD (CC BY-SA) and SciQ (CC BY-NC 3.0) are
+**not** redistributed here — obtain them from their official sources
+with attribution. Model weights and slide decks are likewise not
+included; third-party models/datasets remain under their own licences.
 
-1. **SQuAD sample**: 500 validation questions, seed 42, closed corpus of
-   447 passages, chunked at 1,024 characters with 128 overlap (529 chunks).
-   The diagnostic and experiment-2 scripts under `experiments/diagnostic_gpu/`
-   and `experiments/experiment2_gpu/` reproduce the quality comparisons
-   (run on a GPU for speed; timings from those runs are GPU timings).
-2. **Experiment 3**: `experiments/experiment3_gpu/tinyrag_experiment3_lane1_lane2.py`
-   (SciQ lane + Qwen lane; see its README for sampling, pinned revisions,
-   checkpointing and statistics). Designed for a Colab T4; quality evidence
-   only.
-3. **Corpus scaling**: `experiments/corpus_scaling_cpu/scaling_experiment.py`
-   (retrieval only; CPU).
-4. **CPU profiling**: `experiments/cpu_profiling/cpu_profiling.py` and
-   `gen_profiling.py` (the latter needs the official SmolLM2 Q4_K_M GGUF
-   file, which is not redistributed here). `results_i7.json` records the earlier
-   simplified-decoder laptop run; `results_i7_v3.json` records the
-   same-implementation sliding-window + argmax benchmark (n=500,
-   reader only) on the i7.
-5. **Course pilot**: `experiments/course_pilot/qa_authored*.py` hold the
-   authored questions; `run_pilot*.py` run retrieval and both readers.
-   These scripts expect locally extracted slide text as input — the decks
-   are course material and are intentionally **not** included, so this arm
-   is reproducible in method and results, not turnkey without equivalent
-   decks.
-6. **Figures**: `.drawio` sources in `figures/` plus
-   `make_figures_journal_v9.py`.
+## ⚠️ Limitations (read these)
 
-Model weights, datasets and slide decks are not redistributed; scripts
-download public models/datasets (MiniLM, SmolLM2, Qwen2.5, the extractive
-reader, SQuAD, SciQ) from their original sources.
+- **Closed, small corpora** sampled from the questions' own supports;
+  retrieval is easier than over a real document collection. One
+  500-question sample per benchmark arm limits power — non-significant
+  contrasts are "no detected difference", never equivalence.
+- **Training asymmetry** in the headline extractive comparison
+  (SQuAD-supervised reader vs zero-shot generator on span-answer
+  questions). SciQ and the course pilots bound it; they do not erase
+  span-answer favourability.
+- **Non-extractive coverage is AI-judged** on AI-authored,
+  author-reviewed questions; the blind human check (one evaluator,
+  30/75 questions, generation vs single-span only) confirms the ordering
+  but is not inter-rater reliability, and the multi-span residual
+  (+0.083) is not human-scored.
+- **No learners were studied.** Course pilots are component evidence on
+  slide material, not evidence of learning benefit. One university,
+  four decks, one topic each; diagram content was lost in text extraction.
+- **Cost scopes differ.** Reader-only vs full-pipeline vs combined
+  process; VM CPU values are contention-inflated; FP32 generation peak
+  memory on the laptop is unmeasured; no end-to-end sliding-window
+  latency is claimed.
+- **Error taxonomy** is automatic pre-coding with AI second coding
+  (85% agreement, κ = 0.79) — exploratory, not human-validated.
+- The chunk/retriever selection check is a **question-disjoint**
+  retrospective replication, not passage-disjoint validation
+  (89/452 passages shared).
 
-## Limitations
+## 📝 Paper status & AI-use disclosure
 
-- Closed, small corpora sampled from the questions' own supports (SQuAD,
-  SciQ); retrieval is easier than over a real document collection. Scaling
-  uses same-distribution distractors.
-- One 500-question sample per benchmark arm limits power for small
-  differences; non-significant contrasts are reported as "no detected
-  difference", not equivalence. The hybrid end-to-end gain is not
-  significant after Holm correction.
-- The SQuAD extractive comparison has a training asymmetry (supervised
-  reader vs zero-shot generator, span-answer benchmark); the SciQ arm
-  bounds it without removing span-answer favourability.
-- The Qwen-vs-SmolLM2 comparison is paired on the same 500 questions,
-  but each generator used its native chat template, so template
-  differences are part of the measured contrast.
-- Error taxonomy is automatic pre-coding with AI second coding only — no
-  human evaluation has been done.
-- Some absolute CPU costs come from a shared contended VM CPU, not the
-  target laptop; on the i7 only the simplified argmax decoder has been
-  measured (133.62 ms reader median, n=50), which scores 8.2 EM points below
-  the sliding-window implementation behind the 58.2% quality figure, so an
-  i7 sliding-window measurement is pending and laptop latency must not be
-  paired with headline quality. FP32 generation peak memory on the laptop
-  is unmeasured. Peak-memory figures across reader-only, full-pipeline and
-  combined-generator processes are not directly comparable.
-- The chunk/retriever selection check is a question-disjoint retrospective
-  replication, not passage-disjoint validation (89/452 passages shared).
-- The course pilot used AI-drafted, author-reviewed questions on four
-  single-topic decks with diagram content lost in text extraction; no
-  learners or learning outcomes were studied.
-- Datasets are not redistributed: SQuAD is CC BY-SA and SciQ is
-  CC BY-NC 3.0 (attribution required); obtain both from official sources.
-  The supplementary archive excludes datasets and slide text.
-
-## AI-use disclosure
+The manuscript in [`paper/paper-final.md`](paper/paper-final.md) —
+*"When Is Generation Worth Its Cost? A Component Study of
+Retrieval-Augmented Question Answering for a CPU-Only Laptop"* — is a
+**manuscript in preparation**. It has not been published; no venue
+acceptance is claimed anywhere in this repository.
 
 Generative AI tools assisted with literature organisation, experiment
-scripting, figure preparation and draft editing, performed the labelled AI
-second coding and answer audit, and drafted the course-pilot questions
-(author-reviewed against the slides before the rerun).
-All experiments were run as described and numbers checked against the
-underlying outputs. See the disclosure in `paper/paper-final.md`.
+scripting, figure preparation and draft editing, performed the labelled
+AI second coding / judging, and drafted the course-pilot questions
+(author-reviewed against the slides before reruns). All experiments were
+run as described and numbers checked against the underlying outputs.
+Full disclosure: see the paper.
 
-## Citation
+## 📚 Citation
 
-If you use this work, please cite the manuscript in `paper/paper-final.md`
-(title above). A formal citation will be added if/when the paper is
-published.
+```bibtex
+@misc{haider2026tinyrag,
+  author       = {Hasnain Haider},
+  title        = {When Is Generation Worth Its Cost? A Component Study of
+                  Retrieval-Augmented Question Answering for a CPU-Only Laptop},
+  year         = {2026},
+  howpublished = {Manuscript in preparation},
+  url          = {https://github.com/Hasnain006-nain/TinyRAG}
+}
+```
 
-## License
+## 👤 Author
 
-See `LICENSE` in the repository root. Third-party models and datasets
-remain under their own licenses; course slide material is not included.
+**Hasnain Haider** — Albukhary International University, Alor Setar, Malaysia
+
+[GitHub](https://github.com/Hasnain006-nain) ·
+[LinkedIn](https://www.linkedin.com/in/hasnain-machinelearning-engineer/) ·
+[Portfolio](https://hasnain-portfolio-snowy.vercel.app)
+
+## 📜 Licence
+
+MIT — see [`LICENSE`](LICENSE). Third-party models and datasets remain
+under their own licences; course slide material is not included.
+
+---
+
+<div align="center">
+
+*Retrieval is cheap. Generation is a budget decision. Measure both.* 🔎
+
+</div>
